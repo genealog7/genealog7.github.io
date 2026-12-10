@@ -1,0 +1,82 @@
+:root {
+  color-scheme: light dark;
+  --fond: #ffffff;
+  --texte: #1d2329;
+  --discret: #5a6672;
+  --trait: #d9dee3;
+  --lien: #1a5f99;
+  --entete: #f3f5f7;
+  --barre: #2f6f9f;
+  --accent-fond: #e8eef4;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #14181c;
+    --texte: #e3e7ea;
+    --discret: #9aa6b0;
+    --trait: #2d353c;
+    --lien: #7db8ea;
+    --entete: #1b2127;
+    --barre: #6fb1e0;
+    --accent-fond: #222b33;
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--lien); }
+main, .entete, .pied { max-width: 70rem; margin: 0 auto; padding: 0 1rem; }
+.entete { display: flex; align-items: baseline; gap: .75rem; flex-wrap: wrap; padding-block: .75rem; border-bottom: 1px solid var(--trait); }
+.slogan { color: var(--discret); font-size: .875rem; }
+.entete h1 { margin: 0; font-size: 1rem; line-height: inherit; }
+.entete a { color: inherit; text-decoration: none; font-weight: 600; }
+.entete a:hover, .entete a:focus-visible { text-decoration: underline; }
+main { padding-block: 1.5rem 2rem; }
+/* Titre de page (h2, le h1 est le titre du site) puis titres de section (h3) */
+main h2 { margin: 0 0 .5rem; font-size: 1.8rem; line-height: 1.2; }
+main h3 { margin: 2.5rem 0 .75rem; font-size: 1.3rem; }
+.periode { color: var(--discret); font-weight: 400; }
+.discret { color: var(--discret); font-size: .9rem; }
+.pied { padding-block: 1.5rem; border-top: 1px solid var(--trait); color: var(--discret); font-size: .875rem; }
+.pied p { margin: .25rem 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Filtre : groupe de champs (libellé + saisie + compteur) collés, comme un "input group" */
+.filtre { display: flex; align-items: stretch; margin: 1rem 0; border: 1px solid var(--trait); border-radius: 6px; overflow: hidden; }
+.filtre:focus-within { border-color: var(--lien); box-shadow: 0 0 0 3px color-mix(in srgb, var(--lien) 30%, transparent); }
+.filtre label, .compteur { display: flex; align-items: center; padding: .4rem .75rem; background: var(--entete); }
+.filtre label { border-right: 1px solid var(--trait); }
+.filtre input { flex: 1; min-width: 0; padding: .4rem .75rem; font: inherit; color: inherit; background: var(--fond); border: 0; outline: 0; }
+.compteur { min-width: 3.5rem; justify-content: center; border-left: 1px solid var(--trait); font-variant-numeric: tabular-nums; }
+
+/* Tableau des mariages */
+.tableau { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+th, td { padding: .3rem .6rem; text-align: left; border-bottom: 1px solid var(--trait); vertical-align: top; }
+thead th { background: var(--entete); position: sticky; top: 0; white-space: nowrap; }
+tbody tr:hover { background: var(--accent-fond); }
+td:nth-child(1), td:nth-child(2) { white-space: nowrap; }
+th[data-sort] { cursor: pointer; user-select: none; }
+th[aria-sort="ascending"]::after { content: " ▲"; font-size: .7em; }
+th[aria-sort="descending"]::after { content: " ▼"; font-size: .7em; }
+.badge { display: inline-block; padding: 0 .4rem; font-size: .75rem; color: var(--discret); border: 1px solid var(--trait); border-radius: 3px; }
+
+/* Graphique : défilement horizontal sur petit écran plutôt que du texte minuscule */
+.graphique-defilant { overflow-x: auto; }
+.graphique { display: block; width: 100%; min-width: 600px; height: auto; }
+.g-grille { stroke: var(--trait); stroke-width: 1; }
+.g-base { stroke: var(--discret); stroke-width: 1; }
+.g-barre { fill: var(--barre); }
+.g-axe { fill: var(--discret); font-size: 11px; }
+.g-valeur { fill: var(--texte); font-size: 12px; font-variant-numeric: tabular-nums; }
+.g-colonne:hover .g-barre { opacity: .8; }
+
+details { margin-top: 1rem; }
+summary { cursor: pointer; color: var(--lien); }
+.valeurs { width: auto; margin-top: .5rem; }
+.valeurs td:last-child { text-align: right; font-variant-numeric: tabular-nums; }

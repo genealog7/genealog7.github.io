@@ -1,0 +1,44 @@
+# Construit le site Eleventy et le publie sur GitHub Pages à chaque push sur "main".
+# Réglage à faire une fois : Settings > Pages > Source = "GitHub Actions".
+name: Publier le site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # relance manuelle possible depuis l'onglet Actions
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Une seule publication à la fois ; une plus récente remplace celle en cours
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test # données illisibles ou calculs cassés : on ne publie pas
+      - run: npx eleventy
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,89 @@
+---
+layout: layout.njk
+pagination:
+  data: mariages
+  resolve: values
+  size: 1
+  alias: donnees
+permalink: "/{{ donnees.commune.slug }}/mariages/"
+scripts:
+  - /js/js-table-filter-v2.js
+  - /js/js-table-sorter-v2.js
+eleventyComputed:
+  title: "Mariages à {{ donnees.commune.nom }} – Genealog7"
+  description: "Liste des mariages à {{ donnees.commune.nom }} (Ardèche), relevés dans les registres d'état civil."
+  miseAJour: "{{ donnees.misAJourLe }}"
+---
+{%- set a = donnees | analyser -%}
+<h2>Mariages à {{ donnees.commune.nom }} <span class="periode">({{ a.premiereAnnee }}–{{ a.derniereAnnee }})</span></h2>
+
+<div class="filtre">
+  <label for="filtre">Filtrer</label>
+  <input id="filtre" type="search" data-table="#mariages" data-count="#compteur" placeholder="Nom, prénom, année…" autocomplete="off">
+  <span id="compteur" class="compteur" aria-live="polite">{{ a.nbMariages }}</span>
+</div>
+
+<div class="tableau">
+<table id="mariages" class="table-sorter">
+  <thead>
+    <tr>
+      <th scope="col">N°</th>
+      <th scope="col" data-sort="date">Date</th>
+      <th scope="col" data-sort="string">Époux</th>
+      <th scope="col" data-sort="string">Prénoms</th>
+      <th scope="col" data-sort="string">Épouse</th>
+      <th scope="col" data-sort="string">Prénoms</th>
+      <th scope="col">Notes</th>
+      <th scope="col"><span class="sr-only">Acte</span></th>
+    </tr>
+  </thead>
+  <tbody>
+  {%- for registre in donnees.registres %}{% for m in registre.mariages %}
+    <tr>
+      <td>{{ m.acte }}</td>
+      <td>{{ m.date | dateFr }}</td>
+      <td>{{ m.nom1 }}</td>
+      <td>{{ m.prenoms1 }}</td>
+      <td>{{ m.nom2 }}</td>
+      <td>{{ m.prenoms2 }}</td>
+      <td>{% if not registre.complet %}<span class="badge" title="Registre pas encore relu">à vérifier</span> {% endif %}{{ m.notes }}</td>
+      <td>{% set lien = registre.url | lienActe(m.scan) %}{% if lien %}<a href="{{ lien }}" target="_blank" rel="noopener noreferrer" aria-label="Voir l'acte n° {{ m.acte }} de {{ registre.annee }} sur le site des Archives">⬈</a>{% endif %}</td>
+    </tr>
+  {%- endfor %}{% endfor %}
+  </tbody>
+</table>
+</div>
+
+<section>
+  <h3>{% if a.sansMariage.length == 0 %}Aucune année sans mariage{% elif a.sansMariage.length == 1 %}Une année sans mariage{% else %}{{ a.sansMariage.length }} années sans mariage{% endif %}</h3>
+  {% if a.sansMariage.length %}
+  <p>Ces années ont été relues en entier et ne contiennent aucun acte de mariage :</p>
+  <ul>
+    {% for r in a.sansMariage %}<li><strong>{% if r.url %}<a href="{{ r.url }}" target="_blank" rel="noopener noreferrer" title="Ouvrir le registre de {{ r.annee }} sur le site des Archives">{{ r.annee }}</a>{% else %}{{ r.annee }}{% endif %}</strong>{% if r.notes %} – {{ r.notes }}{% endif %}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  {% if a.nonVerifies.length %}
+  <p class="discret">{{ a.nonVerifies.length }} années ({{ a.nonVerifies | join(", ") }}) sont signalées « à vérifier » : leur relecture n'est pas terminée.</p>
+  {% endif %}
+</section>
+
+<section>
+  <h3>Mariages par table décennale</h3>
+  <div class="graphique-defilant">
+    {{ a.decennies | graphiqueDecennal("Nombre de mariages à " + donnees.commune.nom + " par table décennale") | safe }}
+  </div>
+  <p class="discret">
+    Mariages comptés par année, y compris les années « à vérifier ».
+  </p>
+  <details>
+    <summary>Voir les valeurs</summary>
+    <table class="valeurs">
+      <thead><tr><th scope="col">Période</th><th scope="col">Mariages</th></tr></thead>
+      <tbody>
+        {% for t in a.decennies %}<tr><td>{{ t.label }}</td><td>{{ t.mariages }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </details>
+</section>

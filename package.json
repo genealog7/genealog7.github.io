@@ -1,0 +1,15 @@
+{
+  "name": "registres-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site statique (Eleventy) des registres d'état civil : mariages de Dornas",
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "serve": "eleventy --serve",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}

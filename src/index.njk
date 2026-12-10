@@ -1,0 +1,12 @@
+---
+layout: layout.njk
+title: Dornas – Genealog7, registres d'état civil de l'Ardèche
+description: Mariages à Dornas (Ardèche) de 1803 à 1932, relevés dans les registres d'état civil.
+permalink: /
+eleventyComputed:
+  miseAJour: "{{ mariages.dornas.misAJourLe }}"
+---
+{%- set a = mariages.dornas | analyser -%}
+<h2>Dornas</h2>
+
+<p><a href="{{ ('/dornas/mariages/') | url }}">Liste des mariages à Dornas entre {{ a.premiereAnnee }} et {{ a.derniereAnnee }}</a></p>

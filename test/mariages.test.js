@@ -1,0 +1,58 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { analyser, dateFr, decennies, lienActe, graphiqueDecennal } from "../lib/mariages.js";
+import { readFileSync } from "node:fs";
+
+const reg = (annee, n, extra = {}) => ({
+  annee,
+  complet: true,
+  url: "",
+  notes: "",
+  mariages: Array.from({ length: n }, (_, i) => ({ acte: i + 1, scan: i + 2 })),
+  ...extra,
+});
+
+test("dateFr", () => {
+  assert.equal(dateFr("1900-02-24"), "24/02/1900");
+});
+
+test("lienActe remplace le 1 final par le n° de scan", () => {
+  const url = "https://archives.ardeche.fr/ark:/39673/abc/daogrp/0/1/";
+  assert.equal(lienActe(url, 7), "https://archives.ardeche.fr/ark:/39673/abc/daogrp/0/7/");
+  assert.equal(lienActe("", 7), "");
+  assert.equal(lienActe("https://exemple.fr/sans-fin", 7), "");
+  assert.equal(lienActe("javascript:alert(1)//1/", 7), "");
+});
+
+test("décennies : 1803-1812, 1813-1822, ..., 1923-1932", () => {
+  const registres = [];
+  for (let a = 1803; a <= 1932; a++) registres.push(reg(a, 1));
+  const t = decennies(registres);
+  assert.equal(t.length, 13);
+  assert.deepEqual([t[0].label, t[0].mariages], ["1803–1812", 10]);
+  assert.deepEqual([t[12].label, t[12].mariages], ["1923–1932", 10]);
+});
+
+test("analyser : années sans mariage = registres complets vides", () => {
+  const donnees = {
+    registres: [
+      reg(1840, 6),
+      reg(1841, 0, { notes: "0 mariage", url: "https://archives.ardeche.fr/ark:/1/daogrp/0/1/" }),
+      reg(1842, 0, { complet: false }), // pas encore saisi : ce n'est pas une année sans mariage
+      reg(1843, 3),
+    ],
+  };
+  const a = analyser(donnees);
+  assert.deepEqual(a.sansMariage, [
+    { annee: 1841, notes: "0 mariage", url: "https://archives.ardeche.fr/ark:/1/daogrp/0/1/" },
+  ]);
+  assert.deepEqual(a.nonVerifies, [1842]);
+  assert.equal(a.nbMariages, 9);
+});
+
+test("les données exportées par l'application MVC se lisent", () => {
+  const dornas = JSON.parse(readFileSync(new URL("../src/_data/mariages/dornas.json", import.meta.url), "utf8"));
+  const a = analyser(dornas);
+  assert.equal(a.nbMariages, a.decennies.reduce((n, t) => n + t.mariages, 0));
+  assert.match(graphiqueDecennal(a.decennies), /^<svg[\s\S]*<\/svg>$/);
+});
