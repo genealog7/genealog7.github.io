@@ -1,0 +1,381 @@
+{
+  "commune": {
+    "id": "07049",
+    "nom": "Le Chambon",
+    "slug": "le-chambon"
+  },
+  "misAJourLe": "2026-12-11",
+  "registres": [
+    {
+      "annee": 1904,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1091437/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 1,
+          "date": "1904-11-30",
+          "nom1": "PASCAL",
+          "prenoms1": "Jean Louis Jérémie",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Phanie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1905,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1091439/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1905-02-03",
+          "nom1": "FAURE",
+          "prenoms1": "Joseph Henri Gatien",
+          "nom2": "COTTA",
+          "prenoms2": "Philomène Marie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1905-02-03",
+          "nom1": "COTTA",
+          "prenoms1": "Jean François Régis",
+          "nom2": "SOULIER",
+          "prenoms2": "Marie Phanie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1905-02-03",
+          "nom1": "BOURDELY",
+          "prenoms1": "Joseph Joichin",
+          "nom2": "COURTIAL",
+          "prenoms2": "Marie Fany Virginie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1905-03-03",
+          "nom1": "DESSUS",
+          "prenoms1": "Félix Louis",
+          "nom2": "CURINIER",
+          "prenoms2": "Marie Justine",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1905-09-08",
+          "nom1": "VIALLE",
+          "prenoms1": "Louis",
+          "nom2": "CHANUT",
+          "prenoms2": "Marie Henriette Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1905-09-29",
+          "nom1": "COURTIAL",
+          "prenoms1": "Marius Rémy",
+          "nom2": "CHANÉAC",
+          "prenoms2": "Judith Marie Victorine",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1906,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1091441/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1906-02-24",
+          "nom1": "CURINIER",
+          "prenoms1": "Célestin Régis",
+          "nom2": "FAURE",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1906-02-24",
+          "nom1": "PLANCHON",
+          "prenoms1": "Eugène Louis",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Joséphine Maria",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1906-06-09",
+          "nom1": "ARNAUD",
+          "prenoms1": "Pierre",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Justine Judith",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 6,
+          "date": "1906-10-11",
+          "nom1": "BOUCHET",
+          "prenoms1": "Jean François Régis Louis",
+          "nom2": "BOUCHET",
+          "prenoms2": "Marie",
+          "notes": "Non scanné ?"
+        }
+      ]
+    },
+    {
+      "annee": 1907,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1091443/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1907-03-12",
+          "nom1": "GAUIN",
+          "prenoms1": "Louis Eugène",
+          "nom2": "PEYRONNET",
+          "prenoms2": "Justine Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1907-04-19",
+          "nom1": "FAURE",
+          "prenoms1": "Louis Joseph Marius",
+          "nom2": "CHAMBA",
+          "prenoms2": "Marie Fany",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1907-04-27",
+          "nom1": "VOLLE",
+          "prenoms1": "Marius",
+          "nom2": "SAUREL",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1907-08-31",
+          "nom1": "CHAMPANHET",
+          "prenoms1": "Jean Pierre",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Victorine Constance",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1908,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1091445/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1908-09-24",
+          "nom1": "FRAYSSE",
+          "prenoms1": "Emile Hyppolite",
+          "nom2": "DESCOURS",
+          "prenoms2": "Agathe Virginie Emilie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1908-10-16",
+          "nom1": "BRIOUDE",
+          "prenoms1": "Marius Louis",
+          "nom2": "CHARRE",
+          "prenoms2": "Félicité Victorine",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1908-10-29",
+          "nom1": "SOREL",
+          "prenoms1": "Victorin Fabien Eugène",
+          "nom2": "FAURE",
+          "prenoms2": "Maria Joséphine",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1908-11-28",
+          "nom1": "GUIGON",
+          "prenoms1": "Adrien",
+          "nom2": "NURY",
+          "prenoms2": "Marie Eugénie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1909,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1091447/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1909-01-23",
+          "nom1": "DALLARD",
+          "prenoms1": "Henri Régis",
+          "nom2": "FAURE",
+          "prenoms2": "Noémie Louise Agathe",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1909-02-19",
+          "nom1": "CHANÉAC",
+          "prenoms1": "Louis Gustave",
+          "nom2": "VILLE",
+          "prenoms2": "Marie Judith Anasthasie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1909-10-09",
+          "nom1": "RAVAUD",
+          "prenoms1": "Joseph Emile",
+          "nom2": "FAURE",
+          "prenoms2": "Marie Rosalie Justine",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1910,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1091449/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1910-02-05",
+          "nom1": "HILAIRE",
+          "prenoms1": "Louis Jean",
+          "nom2": "BOUCHET",
+          "prenoms2": "Marie Mélanie Matilde",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1910-02-07",
+          "nom1": "CHAREYRE",
+          "prenoms1": "Charle Gustave",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Marie Victorine Appolonie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1910-04-04",
+          "nom1": "IMBERT",
+          "prenoms1": "Batiste Elie Joseph",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Victorine Félicité",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1911,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1091451/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1911-02-10",
+          "nom1": "FAURE",
+          "prenoms1": "Régis Henri Marius",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Félicité",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1911-02-27",
+          "nom1": "VINCENT",
+          "prenoms1": "Louis Adrien",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Justine Irma",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1911-10-27",
+          "nom1": "DORNE",
+          "prenoms1": "Régis Gustave",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Eugénie Marie Horthense",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1912,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1091453/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1912-11-08",
+          "nom1": "CHANÉAC",
+          "prenoms1": "Pierre Jean François Régis",
+          "nom2": "CHANEAC",
+          "prenoms2": "Marie Rosalie Victorine",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}
