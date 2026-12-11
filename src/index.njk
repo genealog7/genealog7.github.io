@@ -1,12 +1,23 @@
 ---
 layout: layout.njk
-title: Dornas – Genealog7, registres d'état civil de l'Ardèche
-description: Mariages à Dornas (Ardèche) de 1803 à 1932, relevés dans les registres d'état civil.
+title: Genealog7 – Registres d'état civil de l'Ardèche
+description: Mariages relevés dans les registres d'état civil de l'Ardèche, commune par commune.
 permalink: /
 eleventyComputed:
-  miseAJour: "{{ mariages.dornas.misAJourLe }}"
+  miseAJour: "{{ (mariages | communes).misAJourLe }}"
 ---
-{%- set a = mariages.dornas | analyser -%}
-<h2>Dornas</h2>
+{%- set accueil = mariages | communes -%}
+<h2>Registres d'état civil de l'Ardèche</h2>
 
-<p><a href="{{ ('/dornas/mariages/') | url }}">Liste des mariages à Dornas entre {{ a.premiereAnnee }} et {{ a.derniereAnnee }}</a></p>
+{% for c in accueil.liste %}
+<h3>{{ c.nom }}</h3>
+<ul>
+  <li><a href="{{ ('/' + c.slug + '/mariages/') | url }}">Liste des mariages entre {{ c.premiereAnnee }} et {{ c.derniereAnnee }}</a></li>
+</ul>
+{% endfor %}
+
+<h3 id="sources">Sources</h3>
+<ul>
+  <li>Les registres d'état civil numérisés par les <a href="https://archives.ardeche.fr/" target="_blank" rel="noopener">Archives départementales de l'Ardèche</a></li>
+  <li>Les tables décennales du site <a href="http://marylb.free.fr/ardecheaufildutemps/" target="_blank" rel="noopener">L'Ardèche au fil du temps</a> (corrigées et complétées à partir des Archives de l'Ardèche)</li>
+</ul>

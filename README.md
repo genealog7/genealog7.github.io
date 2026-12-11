@@ -22,7 +22,7 @@ Application MVC (local, SQLite)  --Exporter vers Eleventy-->  src/_data/mariages
 | `/<commune>/mariages/` | `src/mariages.njk` : une page par fichier JSON de `src/_data/mariages/` |
 
 Ajouter une commune = exporter son JSON : la page `/<slug>/mariages/` apparaît toute seule
-(la page d'accueil reste à compléter à la main).
+et la page d'accueil la liste automatiquement.
 
 ## Publication (GitHub Pages)
 

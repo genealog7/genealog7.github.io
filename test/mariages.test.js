@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { analyser, estDivorce, dateFr, decennies, lienActe, graphiqueDecennal } from "../lib/mariages.js";
+import { analyser, communes, estDivorce, dateFr, decennies, lienActe, graphiqueDecennal } from "../lib/mariages.js";
 import { readFileSync } from "node:fs";
 
 const reg = (annee, n, extra = {}) => ({
@@ -74,4 +74,21 @@ test("les données exportées par l'application MVC se lisent", () => {
   assert.equal(a.nbMariages, a.decennies.reduce((n, t) => n + t.mariages, 0));
   assert.ok(a.nbLignes >= a.nbMariages);
   assert.match(graphiqueDecennal(a.decennies), /^<svg[\s\S]*<\/svg>$/);
+});
+
+test("communes : liste alphabétique avec la période couverte et la dernière mise à jour", () => {
+  const donnees = (nom, slug, annees, misAJourLe) => ({
+    commune: { id: slug, nom, slug },
+    misAJourLe,
+    registres: annees.map((a) => reg(a, 1)),
+  });
+  const c = communes({
+    dornas: donnees("Dornas", "dornas", [1803, 1804, 1932], "2026-12-10"),
+    "saint-martial": donnees("Saint-Martial", "saint-martial", [1913, 1932], "2026-12-11"),
+    ancien: donnees("Alboussière", "alboussiere", [1850], "2026-01-01"),
+  });
+  assert.deepEqual(c.liste.map((x) => x.nom), ["Alboussière", "Dornas", "Saint-Martial"]);
+  assert.deepEqual([c.liste[1].premiereAnnee, c.liste[1].derniereAnnee], [1803, 1932]);
+  assert.equal(c.liste[2].slug, "saint-martial");
+  assert.equal(c.misAJourLe, "2026-12-11");
 });

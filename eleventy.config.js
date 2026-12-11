@@ -1,4 +1,4 @@
-import { analyser, dateFr, lienActe, graphiqueDecennal } from "./lib/mariages.js";
+import { analyser, communes, dateFr, lienActe, graphiqueDecennal } from "./lib/mariages.js";
 
 export default function (eleventyConfig) {
   // Fichiers recopiés tels quels dans _site/
@@ -6,6 +6,7 @@ export default function (eleventyConfig) {
 
   // Calculs sur les données JSON exportées par l'application MVC (voir lib/mariages.js)
   eleventyConfig.addFilter("analyser", analyser);
+  eleventyConfig.addFilter("communes", communes);
   eleventyConfig.addFilter("dateFr", dateFr);
   eleventyConfig.addFilter("lienActe", lienActe);
   eleventyConfig.addFilter("graphiqueDecennal", graphiqueDecennal);

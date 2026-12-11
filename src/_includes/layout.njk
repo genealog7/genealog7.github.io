@@ -18,7 +18,6 @@
     {{ content | safe }}
   </main>
   <footer class="pied">
-    <p>Les données des années 1803 à 1902 sont issues du site <a href="http://marylb.free.fr/ardecheaufildutemps/" target="_blank" rel="noopener">L'Ardèche au fil du temps</a>, corrigées et complétées à partir des registres d'état civil numérisés par les <a href="https://archives.ardeche.fr/" target="_blank" rel="noopener">Archives départementales de l'Ardèche</a>. Celles de 1903 à 1932 ont été relevées directement dans ces registres.</p>
     {% if miseAJour %}<p>Dernière mise à jour des données : {{ miseAJour | dateFr }}.</p>{% endif %}
   </footer>
   {% if scripts %}{% for s in scripts %}<script src="{{ s | url }}" defer></script>
