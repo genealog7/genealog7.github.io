@@ -4,7 +4,7 @@
     "nom": "Dornas",
     "slug": "dornas"
   },
-  "misAJourLe": "2026-12-10",
+  "misAJourLe": "2026-12-11",
   "registres": [
     {
       "annee": 1803,
@@ -7601,7 +7601,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta7cc40ae70b04f32f/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-10",
+      "modifieLe": "2026-12-11",
       "mariages": [
         {
           "acte": 1,
@@ -7681,7 +7681,7 @@
           "prenoms1": "Jean Pierre Louis",
           "nom2": "MAZENCIEUX",
           "prenoms2": "Suzanne",
-          "notes": ""
+          "notes": "Divorce le 12/05/15"
         }
       ]
     },
@@ -9347,9 +9347,20 @@
       "annee": 1915,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1209080/daogrp/0/1/",
-      "notes": "0 mariage mais 1 divorce",
-      "modifieLe": "2026-12-10",
-      "mariages": []
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1915-05-12",
+          "nom1": "PARIS",
+          "prenoms1": "Jean Pierre Louis",
+          "nom2": "MAZENCIEUX",
+          "prenoms2": "Suzanne",
+          "notes": "Divorce"
+        }
+      ]
     },
     {
       "annee": 1916,

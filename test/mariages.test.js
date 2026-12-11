@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { analyser, dateFr, decennies, lienActe, graphiqueDecennal } from "../lib/mariages.js";
+import { analyser, estDivorce, dateFr, decennies, lienActe, graphiqueDecennal } from "../lib/mariages.js";
 import { readFileSync } from "node:fs";
 
 const reg = (annee, n, extra = {}) => ({
@@ -50,9 +50,28 @@ test("analyser : années sans mariage = registres complets vides", () => {
   assert.equal(a.nbMariages, 9);
 });
 
+test("les divorces (notes = \"Divorce\") ne sont pas comptés comme des mariages", () => {
+  assert.ok(estDivorce({ notes: "Divorce" }));
+  assert.ok(!estDivorce({ notes: "Divorce le 23/05/1925" })); // note sur un mariage : reste un mariage
+  assert.ok(!estDivorce({ notes: "" }));
+  const divorce = { acte: 9, scan: 9, notes: "Divorce" };
+  const donnees = {
+    registres: [
+      reg(1925, 2, { mariages: [{ acte: 1, scan: 2, notes: "Divorce le 23/05/1925" }, { acte: 2, scan: 3, notes: "" }] }),
+      reg(1926, 1, { notes: "0 mariage", mariages: [divorce] }),
+    ],
+  };
+  const a = analyser(donnees);
+  assert.equal(a.nbMariages, 2);
+  assert.equal(a.nbLignes, 3);
+  assert.equal(a.decennies[a.decennies.length - 1].mariages, 2);
+  assert.deepEqual(a.sansMariage.map((r) => r.annee), [1926]);
+});
+
 test("les données exportées par l'application MVC se lisent", () => {
   const dornas = JSON.parse(readFileSync(new URL("../src/_data/mariages/dornas.json", import.meta.url), "utf8"));
   const a = analyser(dornas);
   assert.equal(a.nbMariages, a.decennies.reduce((n, t) => n + t.mariages, 0));
+  assert.ok(a.nbLignes >= a.nbMariages);
   assert.match(graphiqueDecennal(a.decennies), /^<svg[\s\S]*<\/svg>$/);
 });
