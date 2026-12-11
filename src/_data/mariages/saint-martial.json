@@ -1,0 +1,2319 @@
+{
+  "commune": {
+    "id": "07267",
+    "nom": "Saint-Martial",
+    "slug": "saint-martial"
+  },
+  "misAJourLe": "2026-12-11",
+  "registres": [
+    {
+      "annee": 1913,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1314607/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1913-01-29",
+          "nom1": "LÉVÊQUE",
+          "prenoms1": "Marius Célestin",
+          "nom2": "CHARRE",
+          "prenoms2": "Fanny Anaïs Célie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1913-01-29",
+          "nom1": "LÉVÊQUE",
+          "prenoms1": "Régis Rémy",
+          "nom2": "TEYSSIER",
+          "prenoms2": "Anaïs Victoire Judith",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1913-01-29",
+          "nom1": "SOUBEYRAND",
+          "prenoms1": "Célestin Charles",
+          "nom2": "REYNAUD",
+          "prenoms2": "Eugénie Noémie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1913-01-31",
+          "nom1": "VIALLE",
+          "prenoms1": "Henri Firmin Adrien",
+          "nom2": "CRESPY",
+          "prenoms2": "Anaïs",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1913-04-08",
+          "nom1": "ROCHETTE",
+          "prenoms1": "Pierre Louis",
+          "nom2": "TEYSSIER",
+          "prenoms2": "Sophie Virginie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1913-04-09",
+          "nom1": "CHEVALIER",
+          "prenoms1": "Hélie Séraphin",
+          "nom2": "CHANAL",
+          "prenoms2": "Marie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1913-04-16",
+          "nom1": "DALLARD",
+          "prenoms1": "Louis Rémy",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Célie Mathilde Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1913-08-07",
+          "nom1": "FAURE",
+          "prenoms1": "Etienne Séraphin",
+          "nom2": "TEYSSIER",
+          "prenoms2": "Mélanie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1913-09-13",
+          "nom1": "ANTOINE",
+          "prenoms1": "Aimé Edoir Désiré",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1913-10-23",
+          "nom1": "REYNAUD",
+          "prenoms1": "Henri Pierre",
+          "nom2": "DEBARD",
+          "prenoms2": "Marguerite Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1913-11-06",
+          "nom1": "SASSIER",
+          "prenoms1": "Marcel",
+          "nom2": "SAVY",
+          "prenoms2": "Marie Ludovie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1914,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1314609/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1914-01-06",
+          "nom1": "CHAMBON",
+          "prenoms1": "Régis Ernest",
+          "nom2": "NURY",
+          "prenoms2": "Marie Célie Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1914-01-09",
+          "nom1": "DUGUA",
+          "prenoms1": "Louis Adrien Régis",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Anaïs Marie Célie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1914-02-05",
+          "nom1": "BERTRAND",
+          "prenoms1": "Pierre Xavier Séraphin",
+          "nom2": "EXBRAYAT",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1914-02-19",
+          "nom1": "BESSON",
+          "prenoms1": "Jean Henri",
+          "nom2": "FIALON",
+          "prenoms2": "Marie Judith Antonia",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1914-02-24",
+          "nom1": "REDON",
+          "prenoms1": "Julien Régis",
+          "nom2": "DIDIER",
+          "prenoms2": "Valaure Marie Sophie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1914-03-14",
+          "nom1": "ROUX",
+          "prenoms1": "Louis Marie Joseph",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Juliette Rose Joséphine",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1914-05-29",
+          "nom1": "CHAMBON",
+          "prenoms1": "Adrien Joseph",
+          "nom2": "TALARON",
+          "prenoms2": "Marie Léonie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1914-07-14",
+          "nom1": "JOURDAN",
+          "prenoms1": "Calixte",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Louise Elisa",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1915,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1314611/daogrp/0/1/",
+      "notes": "0 mariage",
+      "modifieLe": "2026-12-11",
+      "mariages": []
+    },
+    {
+      "annee": 1916,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1314613/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1916-01-13",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Henri Désiré",
+          "nom2": "AUBERT",
+          "prenoms2": "Victoire Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1916-12-04",
+          "nom1": "MOULIN",
+          "prenoms1": "Rémy",
+          "nom2": "COURTY",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1917,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1314615/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1917-03-02",
+          "nom1": "BESSON",
+          "prenoms1": "Henri Marius",
+          "nom2": "MARION",
+          "prenoms2": "Marie Louise Joséphine",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1917-09-27",
+          "nom1": "CHAREYRE",
+          "prenoms1": "Julien Henri",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Fanny Eugénie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1918,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1314617/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1918-01-03",
+          "nom1": "NOHARET",
+          "prenoms1": "Elie",
+          "nom2": "BLANC",
+          "prenoms2": "Célie Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1918-02-11",
+          "nom1": "VILLE",
+          "prenoms1": "Louis Firmin",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Noémie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1918-05-15",
+          "nom1": "MOUNARD",
+          "prenoms1": "Elie Joseph Frédéric",
+          "nom2": "ARNAUD",
+          "prenoms2": "Maria Justine",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1918-07-12",
+          "nom1": "SERRE",
+          "prenoms1": "Louis Joseph Henri",
+          "nom2": "COTTA",
+          "prenoms2": "Marie Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1918-07-17",
+          "nom1": "CHAREYRE",
+          "prenoms1": "Philipe Zéphirin Marius",
+          "nom2": "LÉVÊQUE",
+          "prenoms2": "Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1918-11-29",
+          "nom1": "DABERT",
+          "prenoms1": "Léonce Louis",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Marie Fanny Eugénie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1919,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1314619/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1919-01-15",
+          "nom1": "CHAREYRON",
+          "prenoms1": "Marius Jules Régis",
+          "nom2": "NICOLAS",
+          "prenoms2": "Marie Judith Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1919-02-04",
+          "nom1": "AYMARD",
+          "prenoms1": "Paul Joseph Marius",
+          "nom2": "REYNAUD",
+          "prenoms2": "Sylvie Augusta Résia",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1919-02-07",
+          "nom1": "PEYRONNET",
+          "prenoms1": "Paul Firmin",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Marie Noémie Hélène",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1919-06-09",
+          "nom1": "BOBICHON",
+          "prenoms1": "Joseph Lucien André",
+          "nom2": "ROUX",
+          "prenoms2": "Marie Séraphie Phanie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1919-06-11",
+          "nom1": "CHARRE",
+          "prenoms1": "Marius Martin",
+          "nom2": "MARION",
+          "prenoms2": "Marie Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1919-08-11",
+          "nom1": "COURSAULT",
+          "prenoms1": "Onésiph Ernest Raphaël",
+          "nom2": "LOMBARD",
+          "prenoms2": "Mathilde Marie",
+          "notes": "Divorce le 20/10/26"
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1919-08-25",
+          "nom1": "FAURE",
+          "prenoms1": "Félix Jules",
+          "nom2": "ARNAUD",
+          "prenoms2": "Eugénie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1919-10-28",
+          "nom1": "DEBARD",
+          "prenoms1": "Régis Henri Adrien",
+          "nom2": "REDON",
+          "prenoms2": "Anastasie Louise Marguerite",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1919-11-19",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Ernest Félix",
+          "nom2": "MARION",
+          "prenoms2": "Marie Victoire Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1919-11-21",
+          "nom1": "HILAIRE",
+          "prenoms1": "Jean Pierre Marius Charles",
+          "nom2": "CHANUT",
+          "prenoms2": "Marie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1919-11-27",
+          "nom1": "FONTANEL",
+          "prenoms1": "Marius Désiré Antonin",
+          "nom2": "COURTY",
+          "prenoms2": "Sophie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1919-12-27",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Prosper Calixte Désiré",
+          "nom2": "TEYSSIER",
+          "prenoms2": "Victoire Marie Irma",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1917-11-21",
+          "nom1": "CHARRE",
+          "prenoms1": "Régis",
+          "nom2": "MOUNIER",
+          "prenoms2": "Maria",
+          "notes": "Divorce"
+        }
+      ]
+    },
+    {
+      "annee": 1920,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1314621/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1920-01-05",
+          "nom1": "ARNAUD",
+          "prenoms1": "Jean Baptiste",
+          "nom2": "AULAGNIT",
+          "prenoms2": "Anaïs Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1920-01-10",
+          "nom1": "PEYRONNET",
+          "prenoms1": "Louis",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Marie Sophie Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1920-01-10",
+          "nom1": "CHARRE",
+          "prenoms1": "Adrien Zéphirin",
+          "nom2": "JUILLARD",
+          "prenoms2": "Marie Françoise",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1920-01-10",
+          "nom1": "BLANCHARD",
+          "prenoms1": "Pascal Joseph Henri",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Marie Victorine Célie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1920-01-16",
+          "nom1": "EXBRAYAT",
+          "prenoms1": "Baptiste Julien Henri",
+          "nom2": "SOULIER",
+          "prenoms2": "Marie Philomène Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1920-01-23",
+          "nom1": "VIALLE",
+          "prenoms1": "Marius Rémy Julien",
+          "nom2": "CRESPY",
+          "prenoms2": "Anaïs",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1920-01-23",
+          "nom1": "ARNISSOLLE",
+          "prenoms1": "Frédéric Joseph Adrien",
+          "nom2": "VINSON",
+          "prenoms2": "Marie Léonie",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1920-01-28",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Firmin Léon",
+          "nom2": "TALARON",
+          "prenoms2": "Marie Julie Célie",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1920-01-29",
+          "nom1": "SUREL",
+          "prenoms1": "Joseph Pierre Cyprien",
+          "nom2": "PÉREL",
+          "prenoms2": "Marie Sophie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1920-01-30",
+          "nom1": "JOURDAN",
+          "prenoms1": "Adrien Baptiste",
+          "nom2": "TEYSSIER",
+          "prenoms2": "Anne Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1920-01-30",
+          "nom1": "IMBERT",
+          "prenoms1": "Joseph Henri",
+          "nom2": "MARION",
+          "prenoms2": "Marie Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1920-02-10",
+          "nom1": "CHAMBON",
+          "prenoms1": "Marius Firmin",
+          "nom2": "TALARON",
+          "prenoms2": "Marie Léonie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1920-02-10",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Marius Adrien Joseph",
+          "nom2": "AUBERT",
+          "prenoms2": "Anna Célie",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 15,
+          "date": "1920-02-14",
+          "nom1": "RIOU",
+          "prenoms1": "Louis Henri",
+          "nom2": "CRESPY",
+          "prenoms2": "Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 16,
+          "date": "1920-02-14",
+          "nom1": "CRESPY",
+          "prenoms1": "Marius Joseph",
+          "nom2": "RIOU",
+          "prenoms2": "Marie Célie Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 17,
+          "date": "1920-04-05",
+          "nom1": "GHILARDI",
+          "prenoms1": "Louis Albin",
+          "nom2": "FAURE",
+          "prenoms2": "Victorine Joséphine",
+          "notes": ""
+        },
+        {
+          "acte": 17,
+          "scan": 18,
+          "date": "1920-04-12",
+          "nom1": "MOUNIER",
+          "prenoms1": "Adrien Marius",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Célie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 18,
+          "scan": 19,
+          "date": "1920-04-14",
+          "nom1": "CHANUT",
+          "prenoms1": "Martin Marius Joseph",
+          "nom2": "REDON",
+          "prenoms2": "Marie Jérémia",
+          "notes": ""
+        },
+        {
+          "acte": 19,
+          "scan": 20,
+          "date": "1920-05-02",
+          "nom1": "VINSON",
+          "prenoms1": "Marie Joseph Prosper",
+          "nom2": "JOURDAN",
+          "prenoms2": "Marie Mathilde",
+          "notes": ""
+        },
+        {
+          "acte": 20,
+          "scan": 21,
+          "date": "1920-05-05",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Martin Jean Baptiste",
+          "nom2": "FAURE",
+          "prenoms2": "Célie Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 21,
+          "scan": 22,
+          "date": "1920-05-14",
+          "nom1": "FAURE",
+          "prenoms1": "Fernand Xavier Frédéric",
+          "nom2": "MASSON",
+          "prenoms2": "Euphrasie",
+          "notes": ""
+        },
+        {
+          "acte": 22,
+          "scan": 23,
+          "date": "1920-05-19",
+          "nom1": "VINSON",
+          "prenoms1": "Casimir Régis",
+          "nom2": "MARION",
+          "prenoms2": "Marie Sophie Julie",
+          "notes": ""
+        },
+        {
+          "acte": 23,
+          "scan": 24,
+          "date": "1920-05-22",
+          "nom1": "DESCOURS",
+          "prenoms1": "Gabriel Fernand",
+          "nom2": "MARION",
+          "prenoms2": "Léonie Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 24,
+          "scan": 25,
+          "date": "1920-05-31",
+          "nom1": "BESSON",
+          "prenoms1": "Désiré Jean Antoine Clément",
+          "nom2": "CHANUT",
+          "prenoms2": "Marie Sophie Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 25,
+          "scan": 26,
+          "date": "1920-06-26",
+          "nom1": "NICOLAS",
+          "prenoms1": "Henri Firmin",
+          "nom2": "RIOU",
+          "prenoms2": "Eugénie Marie",
+          "notes": ""
+        },
+        {
+          "acte": 26,
+          "scan": 27,
+          "date": "1920-07-24",
+          "nom1": "SOULIER",
+          "prenoms1": "Adrien Marius",
+          "nom2": "ARNAUD",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 27,
+          "scan": 28,
+          "date": "1920-09-01",
+          "nom1": "BESSON",
+          "prenoms1": "Louis",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Judith Célie",
+          "notes": ""
+        },
+        {
+          "acte": 28,
+          "scan": 29,
+          "date": "1920-09-11",
+          "nom1": "RIOU",
+          "prenoms1": "Louis Marius Rémy",
+          "nom2": "SAVY",
+          "prenoms2": "Maria Jeanne Augusta",
+          "notes": ""
+        },
+        {
+          "acte": 29,
+          "scan": 30,
+          "date": "1920-09-22",
+          "nom1": "VIGNE",
+          "prenoms1": "Henri Hély",
+          "nom2": "AULAGNIT",
+          "prenoms2": "Marie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 30,
+          "scan": 31,
+          "date": "1920-11-13",
+          "nom1": "TROUILLET",
+          "prenoms1": "Philibert Francisque",
+          "nom2": "PARLANGE",
+          "prenoms2": "Ernestine Eugénie Mathilde",
+          "notes": "Divorce le 16/05/27"
+        },
+        {
+          "acte": 31,
+          "scan": 32,
+          "date": "1920-11-18",
+          "nom1": "REY",
+          "prenoms1": "Victor Rémy",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Henriette Augusta",
+          "notes": ""
+        },
+        {
+          "acte": 32,
+          "scan": 33,
+          "date": "1920-11-24",
+          "nom1": "CHARRE",
+          "prenoms1": "Calixte Régis Aimé",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Louise Fanny",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1921,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1314623/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1921-01-06",
+          "nom1": "ARNAUD",
+          "prenoms1": "Louis",
+          "nom2": "SOULIER",
+          "prenoms2": "Marie Fanny Célie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1921-01-27",
+          "nom1": "DALLARD",
+          "prenoms1": "Pierre Henri",
+          "nom2": "VIGNE",
+          "prenoms2": "Anne Marie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1921-02-04",
+          "nom1": "NOYER",
+          "prenoms1": "Régis Marius",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Louise Joséphine",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1921-04-11",
+          "nom1": "AUBERT",
+          "prenoms1": "Noël Louis Joseph",
+          "nom2": "VINSON",
+          "prenoms2": "Marie Adèle",
+          "notes": "Divorce le 23/05/22"
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1921-04-11",
+          "nom1": "DIEL",
+          "prenoms1": "Rémy Louis",
+          "nom2": "AUBERT",
+          "prenoms2": "Marie Julia",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1921-04-28",
+          "nom1": "VIALLE",
+          "prenoms1": "Régis Louis",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Marie Victoire Judith",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1921-05-07",
+          "nom1": "CHANUT",
+          "prenoms1": "Camille Séraphin",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Marie Elisa Judith",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1921-06-17",
+          "nom1": "MATHON",
+          "prenoms1": "Joseph Léon",
+          "nom2": "FARGE",
+          "prenoms2": "Marie Léonie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1921-07-08",
+          "nom1": "BESSON",
+          "prenoms1": "Henri Marius",
+          "nom2": "TEYSSIER",
+          "prenoms2": "Marie Célie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1921-07-22",
+          "nom1": "TALARON",
+          "prenoms1": "Adrien Ernest Séraphin",
+          "nom2": "RIBEYRE",
+          "prenoms2": "Maria Anaïs Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1921-08-13",
+          "nom1": "MARION",
+          "prenoms1": "Régis Ernest",
+          "nom2": "LAVIS",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1921-08-31",
+          "nom1": "FRAYSSE",
+          "prenoms1": "Henri Firmin",
+          "nom2": "MOUNIER",
+          "prenoms2": "Marie Marguerite Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1921-09-02",
+          "nom1": "CLAUZIER",
+          "prenoms1": "Pierre Henri",
+          "nom2": "CROZE",
+          "prenoms2": "Marie Sophie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 15,
+          "date": "1921-11-25",
+          "nom1": "FRAYSSE",
+          "prenoms1": "Firmin Marius",
+          "nom2": "BERTRAND",
+          "prenoms2": "Marie Delphine",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1922,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1314625/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1922-01-02",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Rémy Prosper Marius",
+          "nom2": "AULAGNER",
+          "prenoms2": "Marie Louise Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1922-01-20",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Adrien Victorin",
+          "nom2": "CRESPY",
+          "prenoms2": "Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1922-02-10",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Elie Adrien",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Louise",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1922-02-18",
+          "nom1": "BLANCHARD",
+          "prenoms1": "Rémy Séraphin",
+          "nom2": "RIFFARD",
+          "prenoms2": "Marie Victoire Delphine",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1922-03-20",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Séraphin Rémi Louis",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Anaïs",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1922-04-25",
+          "nom1": "DESESTREYT",
+          "prenoms1": "Noël Jules Ferdinand",
+          "nom2": "CHARRE",
+          "prenoms2": "Célie Eugénie Joséphine",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1922-05-06",
+          "nom1": "GONTHIER",
+          "prenoms1": "Félix Emile",
+          "nom2": "NOHARET",
+          "prenoms2": "Maria Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1922-05-19",
+          "nom1": "AUBERT",
+          "prenoms1": "Emile Joseph",
+          "nom2": "BEAL",
+          "prenoms2": "Maria Louise",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1922-06-19",
+          "nom1": "BESSON",
+          "prenoms1": "Clément François Paul",
+          "nom2": "CHANUT",
+          "prenoms2": "Anaïs Sophie Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1922-06-23",
+          "nom1": "CHANUT",
+          "prenoms1": "Louis Henri Régis",
+          "nom2": "BLANC",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1922-07-17",
+          "nom1": "CHAMBON",
+          "prenoms1": "Camille David",
+          "nom2": "AUJOULAT",
+          "prenoms2": "Noémie Louise Marie",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1922-08-05",
+          "nom1": "AUBERT",
+          "prenoms1": "Rémy Charles Arsène",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Sophie Eugénie Marie",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1922-08-17",
+          "nom1": "BOISSY",
+          "prenoms1": "Firmin Emile",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Joséphine Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 15,
+          "date": "1922-09-28",
+          "nom1": "CHABAL",
+          "prenoms1": "Séraphin Henri Joseph",
+          "nom2": "MARION",
+          "prenoms2": "Marie Célie Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 16,
+          "date": "1922-09-28",
+          "nom1": "CHARRE",
+          "prenoms1": "Firmin Adrien",
+          "nom2": "CHARRE",
+          "prenoms2": "Gabrielle Léa",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 17,
+          "date": "1922-09-30",
+          "nom1": "CHARRE",
+          "prenoms1": "Ernest François Régis",
+          "nom2": "CHARRE",
+          "prenoms2": "Maria Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 17,
+          "scan": 18,
+          "date": "1922-11-16",
+          "nom1": "GAILLARD",
+          "prenoms1": "Charles Paul",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Marie Eugénie Augusta",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1923,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1650206/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1923-01-06",
+          "nom1": "BOYER",
+          "prenoms1": "Aimé Antoine",
+          "nom2": "POUZET",
+          "prenoms2": "Anaïs Henria",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1923-02-01",
+          "nom1": "CHOLVY",
+          "prenoms1": "Romain Jacques Séraphin",
+          "nom2": "CHARRE",
+          "prenoms2": "Louise Zoé Célie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1923-02-02",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Régis Aimé",
+          "nom2": "PHILIBERT",
+          "prenoms2": "Anaïs Marie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1923-02-02",
+          "nom1": "BERTONNIER",
+          "prenoms1": "François Joseph",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Louise Eugénie Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1923-02-09",
+          "nom1": "NURY",
+          "prenoms1": "Marie Pierre",
+          "nom2": "TEYSSIER",
+          "prenoms2": "Anaïs Marie Célie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1923-02-09",
+          "nom1": "ROYER",
+          "prenoms1": "Jean Marie",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Elisa Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1923-02-12",
+          "nom1": "RANCHON",
+          "prenoms1": "Claude Rose",
+          "nom2": "LÉVÈQUE",
+          "prenoms2": "Marie Virginie",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1923-04-19",
+          "nom1": "CHANUT",
+          "prenoms1": "Emile Louis",
+          "nom2": "NOHARET",
+          "prenoms2": "Marie Anaïs",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1923-04-20",
+          "nom1": "RIFFARD",
+          "prenoms1": "Henri Rémy",
+          "nom2": "JOURDAN",
+          "prenoms2": "Marie Judith Louise",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1923-05-11",
+          "nom1": "REY",
+          "prenoms1": "Joseph Pierre Marius",
+          "nom2": "TALLARON",
+          "prenoms2": "Maria Lucie Irénée",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1923-06-25",
+          "nom1": "BOURGEAT",
+          "prenoms1": "Augustin Henri",
+          "nom2": "DIEL",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1923-08-09",
+          "nom1": "REDON",
+          "prenoms1": "Julien Marcel Louis",
+          "nom2": "TEYSSIER",
+          "prenoms2": "Marie Sophie Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1923-08-24",
+          "nom1": "DESESTRAIT",
+          "prenoms1": "Auguste Rémi",
+          "nom2": "NURY",
+          "prenoms2": "Erminie Henria",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 15,
+          "date": "1923-10-11",
+          "nom1": "BLANCHARD",
+          "prenoms1": "Adrien Louis Valentin",
+          "nom2": "VIGNE",
+          "prenoms2": "Marie Emilie",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 16,
+          "date": "1923-11-21",
+          "nom1": "BROUSSET",
+          "prenoms1": "Louis Marius",
+          "nom2": "RIBEYRE",
+          "prenoms2": "Maria Henria",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 17,
+          "date": "1923-11-30",
+          "nom1": "MOUNIER",
+          "prenoms1": "Pierre Joseph",
+          "nom2": "ALLIGIER",
+          "prenoms2": "Marie Louise Victoria",
+          "notes": ""
+        },
+        {
+          "acte": 17,
+          "scan": 18,
+          "date": "1923-11-30",
+          "nom1": "BOURGIN",
+          "prenoms1": "Jean",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 18,
+          "scan": 19,
+          "date": "1923-12-01",
+          "nom1": "RIVIÈRE",
+          "prenoms1": "Raymond Charles Félix Calixte",
+          "nom2": "IMBERT",
+          "prenoms2": "Sophie Marie Louise",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1924,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1650208/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1924-01-04",
+          "nom1": "CHARRE",
+          "prenoms1": "Louis Eugène Antonin",
+          "nom2": "MOUNIER",
+          "prenoms2": "Judith Rosalie dite Victoria",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1924-03-03",
+          "nom1": "MARIAC",
+          "prenoms1": "Marcel Marius Henri",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Anaïs Léonie Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1924-05-05",
+          "nom1": "PINATEL",
+          "prenoms1": "André",
+          "nom2": "REDON",
+          "prenoms2": "Marie Fanny Louise",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1924-05-10",
+          "nom1": "CHASSON",
+          "prenoms1": "Joseph Romain Théobal",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Mélanie Euphroisie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1922-05-23",
+          "nom1": "AUBERT",
+          "prenoms1": "Noël Louis Joseph",
+          "nom2": "VINSON",
+          "prenoms2": "Marie Adèle",
+          "notes": "Divorce"
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1924-11-10",
+          "nom1": "CROZE",
+          "prenoms1": "Jean Jérome Cyprien",
+          "nom2": "ROUX",
+          "prenoms2": "Emilie Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1924-11-14",
+          "nom1": "DESESTREYT",
+          "prenoms1": "Henri Louis",
+          "nom2": "DESESTRAI",
+          "prenoms2": "Marie Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1924-12-26",
+          "nom1": "BRUNEL",
+          "prenoms1": "Marius Gervais",
+          "nom2": "BOULIN",
+          "prenoms2": "Marie Célie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1925,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1650210/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1925-01-14",
+          "nom1": "CHOLVY",
+          "prenoms1": "Adrien Louis Victor",
+          "nom2": "CHAMBON",
+          "prenoms2": "Marie Fany",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1925-01-26",
+          "nom1": "CHANUT",
+          "prenoms1": "Régis Victor",
+          "nom2": "EXBRAYAT",
+          "prenoms2": "Marie Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1925-02-20",
+          "nom1": "FAURE",
+          "prenoms1": "Prosper Régis Pierre",
+          "nom2": "CHARRE",
+          "prenoms2": "Victorine Philomène Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1925-02-20",
+          "nom1": "CLAUZIER",
+          "prenoms1": "Régis Camille",
+          "nom2": "BESSON",
+          "prenoms2": "Erminie Mélanie Célina",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1925-03-23",
+          "nom1": "IMBERT",
+          "prenoms1": "Henri Joseph Emile",
+          "nom2": "DESESTREYT",
+          "prenoms2": "Marie Fanny Joséphine",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1925-04-27",
+          "nom1": "DALLARD",
+          "prenoms1": "Louis Zéphirin",
+          "nom2": "BLANC",
+          "prenoms2": "Rosine Maria Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1925-07-01",
+          "nom1": "FAURE",
+          "prenoms1": "Julien Paul",
+          "nom2": "CHARRE",
+          "prenoms2": "Maria Sophie Célina",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1925-07-08",
+          "nom1": "MAZA",
+          "prenoms1": "Adrien Rémy Séraphin",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Mathilde Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1925-10-09",
+          "nom1": "PRADINE",
+          "prenoms1": "Pierre",
+          "nom2": "DALLARD",
+          "prenoms2": "Maria Victoria Mathilde",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1925-10-22",
+          "nom1": "GINEYS",
+          "prenoms1": "Marcel Florimond Léon",
+          "nom2": "MARION",
+          "prenoms2": "Adélina Rosine",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1925-11-18",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Léon Aimé",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Louise",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1926,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1650212/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1926-01-08",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Henri Séraphin",
+          "nom2": "MARION",
+          "prenoms2": "Marie Victoire Célie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1926-01-18",
+          "nom1": "ARNAUD",
+          "prenoms1": "Victorin Adrien",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Marie Anaïs",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1926-01-21",
+          "nom1": "CHARRE",
+          "prenoms1": "Gervais Elie",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1926-02-05",
+          "nom1": "LÉVÈQUE",
+          "prenoms1": "Henri Joseph Ferdinand",
+          "nom2": "VINSON",
+          "prenoms2": "Anaïs Léonie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1926-02-08",
+          "nom1": "CRESPY",
+          "prenoms1": "Henri Pierre",
+          "nom2": "CHARRE",
+          "prenoms2": "Léonie Louise Mathilde",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1926-02-10",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Pierre",
+          "nom2": "CHARRE",
+          "prenoms2": "Victoire Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1926-02-15",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Martin Victor",
+          "nom2": "FAURE",
+          "prenoms2": "Louise Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1926-02-15",
+          "nom1": "HAOND",
+          "prenoms1": "Henri François",
+          "nom2": "ARNAUD",
+          "prenoms2": "Julia Louise Ernestine",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1926-02-15",
+          "nom1": "FRAYSSE",
+          "prenoms1": "Joseph Daniel",
+          "nom2": "MARION",
+          "prenoms2": "Fanny Louise",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1926-04-09",
+          "nom1": "JOURDAN",
+          "prenoms1": "Firmin Marius",
+          "nom2": "PEREL",
+          "prenoms2": "Joséphine Marie",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1926-04-23",
+          "nom1": "CHOLVY",
+          "prenoms1": "Gabriel Etienne Elie",
+          "nom2": "ROUX",
+          "prenoms2": "Marie Emilie",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1926-06-28",
+          "nom1": "BLANC",
+          "prenoms1": "Louis Adrien",
+          "nom2": "ALLIGIER",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1926-09-29",
+          "nom1": "CHANUT",
+          "prenoms1": "Henri Joseph Firmin",
+          "nom2": "GAGNAIRE",
+          "prenoms2": "Adèle",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 15,
+          "date": "1926-11-13",
+          "nom1": "NURY",
+          "prenoms1": "Rémy Auguste",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Marie Fanny Eugénie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1927,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1650214/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1927-01-26",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Marie Joseph Abel",
+          "nom2": "CHANUT",
+          "prenoms2": "Léonie Mathilde",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1927-02-01",
+          "nom1": "VINSON",
+          "prenoms1": "Marius Joseph",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Joséphine Justine",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1927-02-14",
+          "nom1": "LÉVÈQUE",
+          "prenoms1": "Aimé Henri Ambroise",
+          "nom2": "REDON",
+          "prenoms2": "Anaïs Félicie Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1926-10-20",
+          "nom1": "COURSAULT",
+          "prenoms1": "Onesime Ernest Raphaël",
+          "nom2": "LOMBARD",
+          "prenoms2": "Marie Mathilde",
+          "notes": "Divorce"
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1927-02-22",
+          "nom1": "DEBARD",
+          "prenoms1": "Pierre Joseph Eugène",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Rosa Maria",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1927-02-23",
+          "nom1": "CHANUT",
+          "prenoms1": "Adrien Jean Baptiste",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Marie Antoinette",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1927-03-19",
+          "nom1": "SAVY",
+          "prenoms1": "Théodore Rémy Louis",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Maria Louise Judith",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1927-04-22",
+          "nom1": "FRAYSSE",
+          "prenoms1": "Marius Adrien",
+          "nom2": "BERTRAND",
+          "prenoms2": "Angèle Marie Esther",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1927-05-09",
+          "nom1": "ARNAUD",
+          "prenoms1": "Régis Joseph",
+          "nom2": "CHABAL",
+          "prenoms2": "Marie Louise Judith",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1927-06-09",
+          "nom1": "CHANUT",
+          "prenoms1": "Adrien Firmin",
+          "nom2": "ROUX",
+          "prenoms2": "Séraphie Philomène dite Marguerite",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1927-05-16",
+          "nom1": "TROUILLET",
+          "prenoms1": "Philibert Francisque",
+          "nom2": "PARLANGE",
+          "prenoms2": "Ernestine Eugénie Mathilde",
+          "notes": "Divorce"
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1927-10-11",
+          "nom1": "CARLE",
+          "prenoms1": "Louis Auguste Régis",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Maria Adrienne",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1927-10-12",
+          "nom1": "LAYES",
+          "prenoms1": "Régis Henri",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Judith Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 15,
+          "date": "1927-11-14",
+          "nom1": "CHARRE",
+          "prenoms1": "Victor Germain",
+          "nom2": "REYNAUD",
+          "prenoms2": "Louise",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 16,
+          "date": "1927-05-16",
+          "nom1": "TALLARON",
+          "prenoms1": "Aimé Daniel David",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Anaïs Pauline",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1928,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1650215/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1928-02-06",
+          "nom1": "JOURDAN",
+          "prenoms1": "Firmin Marius",
+          "nom2": "PEREL",
+          "prenoms2": "Louise Sophie Marie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1928-02-09",
+          "nom1": "REYNAUD",
+          "prenoms1": "Séraphin Camille Etienne",
+          "nom2": "VIALLE",
+          "prenoms2": "Marie Elisa Victorine",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1928-02-11",
+          "nom1": "BERTRAND",
+          "prenoms1": "Marius Rémy Séraphin Léopold",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Adèle",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1928-05-05",
+          "nom1": "AUBERT",
+          "prenoms1": "Gabriel Henri",
+          "nom2": "CHOLVY",
+          "prenoms2": "Marie Mathilde Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1928-09-11",
+          "nom1": "CLAUZIER",
+          "prenoms1": "Honoré Daniel",
+          "nom2": "CHANUT",
+          "prenoms2": "Marie Victorine Célie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1928-11-12",
+          "nom1": "CHARRE",
+          "prenoms1": "Ambroise Séraphin Marius",
+          "nom2": "RIBEYRE",
+          "prenoms2": "Victoria Maria Rosina",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1928-12-01",
+          "nom1": "ROUX",
+          "prenoms1": "Louis Séraphin Elie",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Noémie Marie Henria",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1928-12-26",
+          "nom1": "ABRIAL",
+          "prenoms1": "Louis Pierre",
+          "nom2": "REDON",
+          "prenoms2": "Marie Séraphie Eugénie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1929,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1650216/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1929-01-09",
+          "nom1": "MARION",
+          "prenoms1": "Joseph Paul Marius",
+          "nom2": "BERTRAND",
+          "prenoms2": "Marie Fanny Marthe",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1929-01-16",
+          "nom1": "BLANC",
+          "prenoms1": "Sylvain Marius Prosper",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Louise Adrienne",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1929-01-18",
+          "nom1": "FAURE",
+          "prenoms1": "Louis Marius Delphin",
+          "nom2": "NURY",
+          "prenoms2": "Marguerite Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1929-01-27",
+          "nom1": "TALLARON",
+          "prenoms1": "Gaston Marcel Victorin",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Augustine Noémie Magdeleine",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1929-01-28",
+          "nom1": "BESSON",
+          "prenoms1": "Marius Louis",
+          "nom2": "CHANAL",
+          "prenoms2": "Marie Eugénie Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1929-01-29",
+          "nom1": "JOLLY",
+          "prenoms1": "Georges Louis",
+          "nom2": "MOUNIER",
+          "prenoms2": "Marie Élisabeth Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1929-01-31",
+          "nom1": "JOURDAN",
+          "prenoms1": "Marius Joseph Louis",
+          "nom2": "BOISSY",
+          "prenoms2": "Maria Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1929-02-11",
+          "nom1": "SANIAL",
+          "prenoms1": "Marius Henri",
+          "nom2": "FAURE",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1929-04-04",
+          "nom1": "RODILLON",
+          "prenoms1": "Jean",
+          "nom2": "TEYSSIER",
+          "prenoms2": "Marie Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1929-04-18",
+          "nom1": "DALLARD",
+          "prenoms1": "Adrien Joseph",
+          "nom2": "PEREL",
+          "prenoms2": "Sophie Colombe",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1929-04-25",
+          "nom1": "DALLARD",
+          "prenoms1": "Joseph Marcel David",
+          "nom2": "CHARRE",
+          "prenoms2": "Célie Herminie",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1929-07-09",
+          "nom1": "RIFFARD",
+          "prenoms1": "Clément Léon Marius",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Aline Etiennette Victoria",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1929-08-22",
+          "nom1": "CROZE",
+          "prenoms1": "Jérémie",
+          "nom2": "CROZE",
+          "prenoms2": "Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 15,
+          "date": "1929-09-11",
+          "nom1": "BESSON",
+          "prenoms1": "Benoit Marcel",
+          "nom2": "VIALLE",
+          "prenoms2": "Amélie Maria Marthe",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 16,
+          "date": "1929-11-04",
+          "nom1": "PLANET",
+          "prenoms1": "Henri Léon",
+          "nom2": "ARCIS",
+          "prenoms2": "Erminie Antonia Aima",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1930,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1650217/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1930-01-15",
+          "nom1": "PÉREL",
+          "prenoms1": "Martial Marius",
+          "nom2": "ARNAUD",
+          "prenoms2": "Marie Colombe Clémentine",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1930-01-22",
+          "nom1": "VIGNE",
+          "prenoms1": "Marius Julien",
+          "nom2": "ARCIS",
+          "prenoms2": "Maria Antonia Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1930-03-03",
+          "nom1": "BESSON",
+          "prenoms1": "Paul Charles",
+          "nom2": "VILLE",
+          "prenoms2": "Marie Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1930-03-19",
+          "nom1": "FRAISSE",
+          "prenoms1": "Louis Joseph Augustin",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Célie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1930-05-17",
+          "nom1": "ARNAUD",
+          "prenoms1": "Fernand Marius",
+          "nom2": "CHANÉAC",
+          "prenoms2": "Célina Elisa",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1930-08-22",
+          "nom1": "POUZET",
+          "prenoms1": "Joseph Edouard",
+          "nom2": "CHANUT",
+          "prenoms2": "Marie Anastasie Julie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1930-11-28",
+          "nom1": "PLOYE",
+          "prenoms1": "Jules Arsène Toussaint",
+          "nom2": "POUZET",
+          "prenoms2": "Louise Maria Marguerite",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1930-12-06",
+          "nom1": "RANCHON",
+          "prenoms1": "Albert Louis",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Mathilde Louise",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1931,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1650218/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1931-02-12",
+          "nom1": "VALLIER",
+          "prenoms1": "Louis Clovis Baptiste",
+          "nom2": "CHANEAC",
+          "prenoms2": "Maria Augusta Victoria",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1931-04-14",
+          "nom1": "BERTRAND",
+          "prenoms1": "Paul Camille Marius",
+          "nom2": "AULAGNER",
+          "prenoms2": "Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1931-07-01",
+          "nom1": "CHARRE",
+          "prenoms1": "Régis Prosper",
+          "nom2": "CHOLVY",
+          "prenoms2": "Marie Séraphie Léonie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1931-07-17",
+          "nom1": "BLANCHARD",
+          "prenoms1": "Henri Victorin",
+          "nom2": "SERRE",
+          "prenoms2": "Marie Rose Félicité",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1931-11-12",
+          "nom1": "FAURE",
+          "prenoms1": "Rémy Marius Pierre",
+          "nom2": "CHANAL",
+          "prenoms2": "Adélaïde Rosa Judith Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1931-11-28",
+          "nom1": "CHABAL",
+          "prenoms1": "Joseph Henri Claude",
+          "nom2": "JOURDAN",
+          "prenoms2": "Marie Célina",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1932,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1650219/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-11",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1932-01-22",
+          "nom1": "DALLARD",
+          "prenoms1": "Emile Marius Auguste",
+          "nom2": "ROUX",
+          "prenoms2": "Célina Marie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1932-01-25",
+          "nom1": "AULAGNER",
+          "prenoms1": "Louis Marius",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Maria Rosa Claudine",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1932-02-02",
+          "nom1": "REYNAUD",
+          "prenoms1": "Marius Martin Jean",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Eugénie Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1932-10-21",
+          "nom1": "JACOUTON",
+          "prenoms1": "Félicien",
+          "nom2": "BOEUF",
+          "prenoms2": "Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1932-12-30",
+          "nom1": "DIEL",
+          "prenoms1": "Louis Marius Joseph",
+          "nom2": "AUBERT",
+          "prenoms2": "Claudia Marie Séraphine",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}
