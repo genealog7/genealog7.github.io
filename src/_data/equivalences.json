@@ -1,0 +1,7 @@
+{
+  "_aide": "Noms que la recherche doit rapprocher (noms) ou ne jamais mélanger (separes). Une paire par ligne, en majuscules, accents indifférents. La phonétique (LAFONT/LAFFONT, FRAISSE/FRAYSSE) et la tolérance d'une lettre (FAURE/FAVRE) sont déjà automatiques : ne déclarer ici que ce qu'elles ne voient pas, ou voient à tort.",
+  "noms": [
+    ["BRUGIERE", "BRUYERE"]
+  ],
+  "separes": []
+}

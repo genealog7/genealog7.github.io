@@ -20,6 +20,8 @@ Application MVC (local, SQLite)  --Exporter vers Eleventy-->  src/_data/mariages
 |---|---|
 | `/` | `src/index.njk` |
 | `/<commune>/mariages/` | `src/mariages.njk` : une page par fichier JSON de `src/_data/mariages/` |
+| `/recherche/` | `src/recherche.njk` + `src/js/recherche-page.js` : recherche dans toutes les communes (voir ci-dessous) |
+| `/recherche/index.json` | `src/recherche-index.njk` : index de tous les mariages, chargé par la page de recherche |
 
 Ajouter une commune = exporter son JSON : la page `/<slug>/mariages/` apparaît toute seule
 et la page d'accueil la liste automatiquement.
@@ -38,7 +40,21 @@ Tant que le site n'est pas annoncé, `<meta name="robots" content="noindex">` re
 * `complet = false` → mariages marqués « à vérifier » sur le site.
 * Registre `complet` sans aucun mariage → listé dans « années sans mariage » (avec sa note).
 
+## Recherche générale (`/recherche/`)
+
+Tout se passe dans le navigateur : la page charge `recherche/index.json` (généré au build par `lib/index-recherche.js`)
+et `lib/recherche.js` (recopié en `js/recherche.js`) fait les calculs. Pas de serveur.
+
+* **Nom** : identique (accents, casse et apostrophes ignorés), **même prononciation** (LAFOND → LAFONT, LAFFONT ;
+  FRAISSE → FRAYSSE), et, en pastilles **non cochées** à cocher à la main (ou toutes d'office avec la case « Cocher d'office les noms proches »), les noms à **une lettre d'écart** (FAURE / FAVRE ; u/v, u/n, c/e, l/t... comptent
+  pour une demi-faute, ce sont les confusions de lecture des vieux actes). Chaque nom trouvé est une pastille cochable. La particule d'un nom est facultative (`ABRIGEON` trouve `D'ABRIGEON`, `ABRIGEON (D')` et `DABRIGEON`).
+* **Jokers** : `*` (suite de lettres) et `?` (une lettre) : `DUP*`, `*OND`, `SOU*AND`, `FA?RE`. Avec un joker, pas de flou.
+* **Prénom** : même moteur, séparé du nom ; si les deux sont saisis, le prénom doit être celui de l'époux qui porte le nom.
+* `src/_data/equivalences.json` : `noms` = variantes que la phonétique ne relie pas (ex. BRUGIERE / BRUYERE),
+  `separes` = noms à ne jamais mélanger.
+* La recherche est reprise dans l'adresse (`/recherche/?q=lafond&c=dornas&de=1850`) : lien partageable.
+
 ## Divers
 
-* `npm test` : tests des calculs (`lib/mariages.js` : décennies, années sans mariage, lien vers l'acte).
+* `npm test` : tests des calculs (`lib/mariages.js` : décennies, années sans mariage, lien vers l'acte ; `lib/recherche.js` : phonétique, tolérance, jokers).
 * `src/js/js-table-*.js` sont des copies de `wwwroot/js/` du projet MVC.

@@ -13,6 +13,7 @@
   <header class="entete">
     <h1><a href="{{ '/' | url }}">Genealog7</a></h1>
     <span class="slogan">Registres d'état civil de l'Ardèche</span>
+    <nav class="menu"><a href="{{ '/recherche/' | url }}">Recherche</a></nav>
   </header>
   <main>
     {{ content | safe }}
@@ -21,6 +22,8 @@
     {% if miseAJour %}<p>Dernière mise à jour des données : {{ miseAJour | dateFr }}.</p>{% endif %}
   </footer>
   {% if scripts %}{% for s in scripts %}<script src="{{ s | url }}" defer></script>
+  {% endfor %}{% endif %}
+  {% if modules %}{% for s in modules %}<script type="module" src="{{ s | url }}"></script>
   {% endfor %}{% endif %}
 </body>
 </html>

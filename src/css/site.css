@@ -80,3 +80,28 @@ details { margin-top: 1rem; }
 summary { cursor: pointer; color: var(--lien); }
 .valeurs { width: auto; margin-top: .5rem; }
 .valeurs td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* Navigation et bouton du champ de recherche de l'accueil */
+.menu { margin-left: auto; }
+.filtre button { padding: .4rem .9rem; font: inherit; color: inherit; background: var(--entete); border: 0; border-left: 1px solid var(--trait); cursor: pointer; }
+.filtre button:hover, .filtre button:focus-visible { background: var(--accent-fond); }
+
+/* Page de recherche */
+.recherche .champs { display: flex; flex-wrap: wrap; gap: .75rem 1rem; margin: 1rem 0 .75rem; }
+.recherche .champs label { display: flex; flex-direction: column; gap: .2rem; font-size: .85rem; color: var(--discret); }
+.recherche input:not([type="checkbox"]), .recherche select { padding: .4rem .6rem; font: inherit; color: var(--texte); background: var(--fond); border: 1px solid var(--trait); border-radius: 6px; }
+.recherche input:focus-visible, .recherche select:focus-visible { outline: 0; border-color: var(--lien); box-shadow: 0 0 0 3px color-mix(in srgb, var(--lien) 30%, transparent); }
+.recherche input[name="q"] { width: 14rem; }
+.recherche input[name="p"] { width: 11rem; }
+.recherche input[type="number"] { width: 5.5rem; }
+.recherche .coche { display: flex; gap: .5rem; align-items: baseline; }
+code { padding: 0 .25rem; background: var(--entete); border-radius: 3px; }
+
+.noms h3 { margin-top: 1.5rem; font-size: 1rem; }
+.puces { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
+.puce { display: inline-flex; gap: .3rem; align-items: baseline; padding: .15rem .6rem; border: 1px solid var(--trait); border-radius: 999px; background: var(--fond); cursor: pointer; }
+.puce:has(input:checked) { background: var(--accent-fond); }
+.puce:has(input:focus-visible) { outline: 2px solid var(--lien); outline-offset: 2px; }
+.puce small { color: var(--discret); }
+.puce--proche { border-style: dashed; }
+td.trouve { font-weight: 600; }

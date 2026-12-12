@@ -9,6 +9,12 @@ eleventyComputed:
 {%- set accueil = mariages | communes -%}
 <h2>Registres d'état civil de l'Ardèche</h2>
 
+<form class="filtre" role="search" action="{{ '/recherche/' | url }}">
+  <label for="recherche-nom">Rechercher</label>
+  <input id="recherche-nom" name="q" type="search" placeholder="Un nom dans toutes les communes : LAFOND, SOU*AND…" autocomplete="off">
+  <button type="submit">Chercher</button>
+</form>
+
 {% for c in accueil.liste %}
 <h3>{{ c.nom }}</h3>
 <ul>

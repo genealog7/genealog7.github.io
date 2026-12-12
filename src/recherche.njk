@@ -1,0 +1,68 @@
+---
+layout: layout.njk
+title: Recherche dans tous les registres – Genealog7
+description: Rechercher un nom ou un prénom dans tous les mariages relevés, avec variantes d'orthographe et jokers.
+permalink: /recherche/
+scripts:
+  - /js/js-table-sorter-v2.js
+modules:
+  - /js/recherche-page.js
+eleventyComputed:
+  miseAJour: "{{ (mariages | communes).misAJourLe }}"
+---
+{%- set accueil = mariages | communes -%}
+<h2>Recherche</h2>
+<p class="discret">Dans tous les mariages relevés, toutes communes confondues.</p>
+
+<form id="recherche" class="recherche" role="search" action="{{ '/recherche/' | url }}"
+      data-index="{{ '/recherche/index.json' | url }}" data-base="{{ '/' | url }}">
+  <div class="champs">
+    <label>Nom <input name="q" type="search" autocomplete="off" autofocus placeholder="LAFOND, SOU*AND…"></label>
+    <label>Prénom <input name="p" type="search" autocomplete="off" placeholder="Régis, Jean…"></label>
+    <label>Commune
+      <select name="c">
+        <option value="">Toutes</option>
+        {% for c in accueil.liste %}<option value="{{ c.slug }}">{{ c.nom }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label>De <input name="de" type="number" inputmode="numeric" placeholder="1803"></label>
+    <label>à <input name="a" type="number" inputmode="numeric" placeholder="1932"></label>
+  </div>
+  <label class="coche"><input type="checkbox" name="t" value="1"> Cocher d'office les noms proches (une lettre d'écart : <em>FAURE</em> / <em>FAVRE</em>, lectures douteuses)</label>
+  <p class="discret">
+    Les variantes d'orthographe qui se prononcent pareil sont trouvées automatiquement (<em>LAFOND</em> → LAFONT, LAFFONT ; <em>FRAISSE</em> → FRAYSSE).
+    Jokers : <code>*</code> remplace une suite de lettres, <code>?</code> une seule lettre.
+    Exemples : <code>DUP*</code> · <code>*OND</code> · <code>SOU*AND</code> · <code>FA?RE</code>.
+    Accents et majuscules sont ignorés.
+  </p>
+</form>
+<noscript><p>Cette recherche a besoin de JavaScript.</p></noscript>
+
+<section id="noms" class="noms" hidden aria-label="Noms trouvés">
+  <h3>Noms trouvés</h3>
+  <ul id="puces" class="puces"></ul>
+  <p id="explication" class="discret"></p>
+</section>
+
+<section id="resultats" hidden>
+  <p id="compte" class="discret" aria-live="polite"></p>
+  <div class="tableau">
+    <table id="table-resultats" class="table-sorter">
+      <thead>
+        <tr>
+          <th scope="col" data-sort="string">Commune</th>
+          <th scope="col" data-sort="date">Date</th>
+          <th scope="col" data-sort="string">Époux</th>
+          <th scope="col" data-sort="string">Prénoms</th>
+          <th scope="col" data-sort="string">Épouse</th>
+          <th scope="col" data-sort="string">Prénoms</th>
+          <th scope="col">Notes</th>
+          <th scope="col"><span class="sr-only">Acte</span></th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+<p id="etat" class="discret" role="status">Chargement de l'index…</p>
