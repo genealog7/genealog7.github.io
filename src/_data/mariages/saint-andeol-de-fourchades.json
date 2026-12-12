@@ -1,0 +1,317 @@
+{
+  "commune": {
+    "id": "07209",
+    "nom": "Saint-Andéol-de-Fourchades",
+    "slug": "saint-andeol-de-fourchades"
+  },
+  "misAJourLe": "2026-12-12",
+  "registres": [
+    {
+      "annee": 1903,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1095798/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-12",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1903-02-18",
+          "nom1": "FAURE",
+          "prenoms1": "Marius Henri",
+          "nom2": "CHANÉAC",
+          "prenoms2": "Judith Philomaine",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1903-02-18",
+          "nom1": "BERTRAND",
+          "prenoms1": "Emile Régis Zéphirin",
+          "nom2": "MOREL",
+          "prenoms2": "Marie Rose",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1903-02-18",
+          "nom1": "AUBERT",
+          "prenoms1": "Jules Adolphe",
+          "nom2": "COURTIAL",
+          "prenoms2": "Marie Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1903-02-20",
+          "nom1": "RAVAUD",
+          "prenoms1": "Louis Valentin Célestin",
+          "nom2": "PEYRONNET",
+          "prenoms2": "Marie Victorine Eugénie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1903-05-15",
+          "nom1": "DALLARD",
+          "prenoms1": "Emile Louis Joseph",
+          "nom2": "REYNAUD",
+          "prenoms2": "Marie Victorine Félicité",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1903-06-20",
+          "nom1": "MOREL",
+          "prenoms1": "Henri Régis",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Judith Fany",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1903-09-03",
+          "nom1": "FRAYSSE",
+          "prenoms1": "Régis Joseph Célestin",
+          "nom2": "DEMOLINE",
+          "prenoms2": "Marie Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1903-11-16",
+          "nom1": "DEJOUX",
+          "prenoms1": "Ferdinand Séraphin",
+          "nom2": "ARNAUD",
+          "prenoms2": "Marie Victoria",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1903-11-20",
+          "nom1": "VINSON",
+          "prenoms1": "Régis Pierre",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Victorine Constance",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1903-11-20",
+          "nom1": "MARCON",
+          "prenoms1": "Joseph Henri",
+          "nom2": "TEYSSIER",
+          "prenoms2": "Marie Agathe Emilie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1904,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1095801/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-12",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1904-02-14",
+          "nom1": "BEYDON",
+          "prenoms1": "Benoit Célestin",
+          "nom2": "VOLLE",
+          "prenoms2": "Marie Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1904-02-15",
+          "nom1": "DORNE",
+          "prenoms1": "Jean François Régis Pierre",
+          "nom2": "COURTIAL",
+          "prenoms2": "Anaïs Judith Marie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1904-04-16",
+          "nom1": "SAGNAL",
+          "prenoms1": "Eugène Frédéric",
+          "nom2": "PEYRIN",
+          "prenoms2": "Marie Emilie Rose",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1904-04-22",
+          "nom1": "FAURE",
+          "prenoms1": "Jean Joseph Adrien",
+          "nom2": "VILLE",
+          "prenoms2": "Marie Judith Anastasie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1904-04-22",
+          "nom1": "COURTIAL",
+          "prenoms1": "Louis Benjamin",
+          "nom2": "CHANÉAC",
+          "prenoms2": "Marie Augustine",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1904-06-21",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Marius Joseph Philomen",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Julie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1904-07-15",
+          "nom1": "LAFFONT",
+          "prenoms1": "François Régis",
+          "nom2": "SOULIER",
+          "prenoms2": "Marie Virginie",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1904-07-30",
+          "nom1": "PEYRIN",
+          "prenoms1": "Jean Louis",
+          "nom2": "BACCONNIER",
+          "prenoms2": "Rosalie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1904-09-07",
+          "nom1": "MAZA",
+          "prenoms1": "Henri Rémy",
+          "nom2": "NOYER",
+          "prenoms2": "Marie Eugénie Julie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1904-09-08",
+          "nom1": "NOYER",
+          "prenoms1": "Martin Régis",
+          "nom2": "DABRIGEON",
+          "prenoms2": "Marie Victorine",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1904-11-26",
+          "nom1": "VINSON",
+          "prenoms1": "Jean Pierre Louis",
+          "nom2": "REYNAUD",
+          "prenoms2": "Marie Philomaine",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1905,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1095806/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-12",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1905-01-03",
+          "nom1": "LAFFONT",
+          "prenoms1": "Jean François Régis Elie",
+          "nom2": "CHATIN",
+          "prenoms2": "Marie Rose",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1905-02-02",
+          "nom1": "DABRIGEON",
+          "prenoms1": "Félix Célestin",
+          "nom2": "CLAUZIER",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1905-05-20",
+          "nom1": "MOULIN",
+          "prenoms1": "Benjamin Louis",
+          "nom2": "CLAUZIER",
+          "prenoms2": "Marie Victoire Eugénie Mathilde",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1905-05-24",
+          "nom1": "CLAUZIER",
+          "prenoms1": "Adolphe",
+          "nom2": "CHANÉAC",
+          "prenoms2": "Marie Agathe Mathilde",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1905-06-08",
+          "nom1": "DABRIGEON",
+          "prenoms1": "Marius Emile",
+          "nom2": "VINSON",
+          "prenoms2": "Marie Sophie Léonie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1905-09-30",
+          "nom1": "MATHON",
+          "prenoms1": "Régis Henri",
+          "nom2": "CHAREYRE",
+          "prenoms2": "Marie Eugénie Emilie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1905-11-17",
+          "nom1": "MAZA",
+          "prenoms1": "Louis Auguste",
+          "nom2": "DALLARD",
+          "prenoms2": "Victorine Marie Françoise",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}
