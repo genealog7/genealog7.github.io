@@ -725,6 +725,544 @@
           "notes": ""
         }
       ]
+    },
+    {
+      "annee": 1913,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1312613/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-12",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1913-01-04",
+          "nom1": "ARNISSOLLE",
+          "prenoms1": "Joseph Ferdinand",
+          "nom2": "TEYSSIER",
+          "prenoms2": "Rose Phanie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1913-05-14",
+          "nom1": "BLANC",
+          "prenoms1": "Pierre",
+          "nom2": "REDON",
+          "prenoms2": "Marie Anastasie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1913-09-06",
+          "nom1": "FAURE",
+          "prenoms1": "Joseph Henri",
+          "nom2": "CHARRE",
+          "prenoms2": "Anne Marie Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1913-10-02",
+          "nom1": "LACOURT",
+          "prenoms1": "Marius Emile",
+          "nom2": "VIGNE",
+          "prenoms2": "Marie Joséphine",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1913-11-27",
+          "nom1": "VOLLE",
+          "prenoms1": "Cyprien Adolphe",
+          "nom2": "IMBERT",
+          "prenoms2": "Marie Séraphie Judith",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1914,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1312615/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-12",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1914-02-06",
+          "nom1": "RANC",
+          "prenoms1": "Gabriel Eugène",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1914-02-12",
+          "nom1": "VINSON",
+          "prenoms1": "Joseph Marius Régis",
+          "nom2": "CURINIER",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1914-02-21",
+          "nom1": "RIBEYRE",
+          "prenoms1": "Adrien Rémy Julien",
+          "nom2": "CHANUT",
+          "prenoms2": "Marie Justine",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1915,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1312617/daogrp/0/1/",
+      "notes": "0 mariage",
+      "modifieLe": "2026-12-12",
+      "mariages": []
+    },
+    {
+      "annee": 1916,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1312619/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-12",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1916-10-24",
+          "nom1": "FRAYSSE",
+          "prenoms1": "Félix Louis",
+          "nom2": "VINSON",
+          "prenoms2": "Marie Judith",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1917,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1312621/daogrp/0/1/",
+      "notes": "0 mariage",
+      "modifieLe": "2026-12-12",
+      "mariages": []
+    },
+    {
+      "annee": 1918,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1312623/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-12",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1918-04-18",
+          "nom1": "COURT",
+          "prenoms1": "Rémi Henri Régis",
+          "nom2": "GUÉRIN",
+          "prenoms2": "Maria Victorine",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1918-06-26",
+          "nom1": "RIFFARD",
+          "prenoms1": "Henri Rémy",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Justine",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1918-09-26",
+          "nom1": "BOURDELY",
+          "prenoms1": "Gédéon Edouard",
+          "nom2": "VINSON",
+          "prenoms2": "Marie Judith",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1919,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1312626/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-12",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1919-06-20",
+          "nom1": "MOUNIER",
+          "prenoms1": "Jean Baptiste Louis",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Julie Angèle",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1919-08-01",
+          "nom1": "CHARRE",
+          "prenoms1": "Célestin Régis",
+          "nom2": "CLAUZIER",
+          "prenoms2": "Marie Justine Joséphine Euphémie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1919-08-29",
+          "nom1": "BLACHE",
+          "prenoms1": "Alphonse Henri",
+          "nom2": "BOURDELY",
+          "prenoms2": "Marie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1919-09-11",
+          "nom1": "DALLARD",
+          "prenoms1": "Joseph Valentin Marius",
+          "nom2": "CHANÉAC",
+          "prenoms2": "Marie Joséphine Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1919-09-25",
+          "nom1": "BRUNEL",
+          "prenoms1": "Auguste Prosper Henri",
+          "nom2": "NOYER",
+          "prenoms2": "Eugénie Célestine",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1919-10-08",
+          "nom1": "FAURE",
+          "prenoms1": "Louis Régis",
+          "nom2": "RIFFARD",
+          "prenoms2": "Marie Judith Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1919-10-17",
+          "nom1": "CHARRE",
+          "prenoms1": "Joseph",
+          "nom2": "LÉVÊQUE",
+          "prenoms2": "Marie Eugénie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1919-10-23",
+          "nom1": "BRIOUDE",
+          "prenoms1": "Marius Gustave",
+          "nom2": "VINSON",
+          "prenoms2": "Marie Anaïs",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1919-10-23",
+          "nom1": "CHAMPAUZAS",
+          "prenoms1": "Félix",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Fany Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1919-10-24",
+          "nom1": "CHANÉAC",
+          "prenoms1": "Joseph Régis Emile",
+          "nom2": "VIGNE",
+          "prenoms2": "Marie Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1919-10-29",
+          "nom1": "MICHEL",
+          "prenoms1": "Adrien Emile",
+          "nom2": "IMBERT",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1919-11-08",
+          "nom1": "NOYER",
+          "prenoms1": "Martin Adrien",
+          "nom2": "NURY",
+          "prenoms2": "Marie Louise",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1920,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1312628/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-12",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1920-01-02",
+          "nom1": "DALLARD",
+          "prenoms1": "Joseph Adrien",
+          "nom2": "DALLARD",
+          "prenoms2": "Joséphine Maria",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1920-01-03",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Adrien Henri",
+          "nom2": "LÉVÊQUE",
+          "prenoms2": "Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1920-01-09",
+          "nom1": "DALLARD",
+          "prenoms1": "Laurent Adrien Edouard",
+          "nom2": "ARNAUD",
+          "prenoms2": "Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1920-01-16",
+          "nom1": "MARION",
+          "prenoms1": "Louis Adrien",
+          "nom2": "RIFFARD",
+          "prenoms2": "Célina Alucie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1920-01-28",
+          "nom1": "DALLARD",
+          "prenoms1": "Joseph Pierre",
+          "nom2": "DALLARD",
+          "prenoms2": "Léonie Victoria",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1920-01-31",
+          "nom1": "PEYRONNET",
+          "prenoms1": "Joseph Victorin Marius",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Victorine",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1920-02-13",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Frédéric Marius Hély",
+          "nom2": "CHARRE",
+          "prenoms2": "Maria Irma",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1920-02-14",
+          "nom1": "DALLARD",
+          "prenoms1": "Régis Joseph",
+          "nom2": "DALLARD",
+          "prenoms2": "Maria Joséphine",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1920-02-14",
+          "nom1": "CURINIER",
+          "prenoms1": "Marius Emile Julien",
+          "nom2": "NOYER",
+          "prenoms2": "Fanny Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1920-02-16",
+          "nom1": "FAURE",
+          "prenoms1": "Laurent Joseph Valentin",
+          "nom2": "REYNAUD",
+          "prenoms2": "Sophie Marie",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1920-07-02",
+          "nom1": "CORTIAL",
+          "prenoms1": "Victor Léon Prosper",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Judith Louise",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1920-08-03",
+          "nom1": "DEJOUX",
+          "prenoms1": "Ferdinand Séraphin",
+          "nom2": "CHANAL",
+          "prenoms2": "Marie Louise Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1920-10-02",
+          "nom1": "DEXPERT",
+          "prenoms1": "Pierre Louis",
+          "nom2": "NOYER",
+          "prenoms2": "Maria Augusta",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 15,
+          "date": "1920-12-14",
+          "nom1": "BONHOMME",
+          "prenoms1": "Auguste",
+          "nom2": "ISSARTEL",
+          "prenoms2": "Marie Virginie Célestine",
+          "notes": "Rectification"
+        }
+      ]
+    },
+    {
+      "annee": 1921,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1312630/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-12",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1921-04-14",
+          "nom1": "MARTIN",
+          "prenoms1": "Gabriel Emile",
+          "nom2": "GUÉRIN",
+          "prenoms2": "Léonie Hortense",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1921-11-17",
+          "nom1": "CHANÉAC",
+          "prenoms1": "Gervais Rémy Louis",
+          "nom2": "CHANÉAC",
+          "prenoms2": "Marie Anaïs Louise",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1922,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1312632/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-12",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1922-01-13",
+          "nom1": "DALLARD",
+          "prenoms1": "Basile Elie",
+          "nom2": "LÉVÊQUE",
+          "prenoms2": "Marie Emilie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1922-01-30",
+          "nom1": "MICHEL",
+          "prenoms1": "Henri Jérémie",
+          "nom2": "PETIT",
+          "prenoms2": "Marie Rosine",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1922-02-10",
+          "nom1": "MARION",
+          "prenoms1": "Henri David",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Marie Noémie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1922-02-24",
+          "nom1": "RAYNAUD",
+          "prenoms1": "Louis",
+          "nom2": "VINSON",
+          "prenoms2": "Marie Eugénie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1922-04-28",
+          "nom1": "CHALENCON",
+          "prenoms1": "Adrien Henri Cyprien",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Emilie Marie Sophie",
+          "notes": ""
+        }
+      ]
     }
   ]
 }
