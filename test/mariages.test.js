@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { analyser, communes, estDivorce, dateFr, decennies, lienActe, graphiqueDecennal } from "../lib/mariages.js";
+import { aLieu, analyser, communes, estDivorce, dateFr, decennies, lienActe, graphiqueDecennal } from "../lib/mariages.js";
 import { readFileSync } from "node:fs";
 
 const reg = (annee, n, extra = {}) => ({
@@ -10,6 +10,15 @@ const reg = (annee, n, extra = {}) => ({
   notes: "",
   mariages: Array.from({ length: n }, (_, i) => ({ acte: i + 1, scan: i + 2 })),
   ...extra,
+});
+
+test("aLieu : au / aux / à La / à", () => {
+  assert.equal(aLieu("Le Chambon"), "au Chambon");
+  assert.equal(aLieu("Les Vans"), "aux Vans");
+  assert.equal(aLieu("La Voulte"), "à La Voulte");
+  assert.equal(aLieu("Dornas"), "à Dornas");
+  assert.equal(aLieu("Saint-Martial"), "à Saint-Martial");
+  assert.equal(aLieu("Lemps"), "à Lemps");
 });
 
 test("dateFr", () => {
