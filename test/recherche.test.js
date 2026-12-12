@@ -27,6 +27,19 @@ test("même prononciation : variantes d'orthographe", () => {
   }
 });
 
+test("prénoms : orthographes rapprochées, mais pas masculin/féminin ni faux amis", () => {
+  const pn = creerComparateur({}, { prenoms: true });
+  const niv = (a, b) => pn(mot(a), mot(b));
+  for (const [a, b] of [["HENRY", "HENRI"], ["REMY", "REMI"], ["FANNY", "FANY"], ["HIPPOLYTE", "HYPPOLITE"], ["MAGDELEINE", "MAGDELAINE"], ["MADELEINE", "MAGDELEINE"], ["MADELAINE", "MAGDELAINE"], ["CIPRIEN", "CYPRIEN"], ["PHILIPPE", "PHILIPE"], ["Catherine", "Cathérine"]]) {
+    assert.ok(niv(a, b) !== null && niv(a, b) <= NIVEAU.PHONETIQUE, `${a} / ${b}`);
+  }
+  for (const [a, b] of [["JEAN", "JEANNE"], ["ADRIEN", "ADRIENNE"], ["MARCEL", "MARCELLE"], ["JUSTIN", "JUSTINE"], ["ANNE", "ANAIS"], ["VICTORIN", "VICTORINE"], ["GERMAIN", "GERMAINE"]]) {
+    assert.ok(niv(a, b) === null || niv(a, b) === NIVEAU.PROCHE, `${a} / ${b} ne doivent pas être rapprochés d'office`);
+  }
+  // Pour un nom de famille, la fin de mot reste ignorée
+  assert.equal(niveau("LACOUR", "LACOURT"), NIVEAU.PHONETIQUE);
+});
+
 test("noms différents : pas de rapprochement phonétique", () => {
   for (const [a, b] of [["CHAMBON", "CHAMBONNET"], ["PEYRON", "PEYRONNET"], ["REDON", "REDONNET"], ["VIAL", "VIALLET"], ["FAURE", "FARGE"]]) {
     assert.notEqual(cle(a), cle(b), `${a} / ${b}`);
@@ -147,6 +160,36 @@ test("particule reconnue sur une écriture : vaut pour le nom entier", () => {
   });
   const trouves = trouverNoms(p, "ABRIGEON");
   assert.deepEqual(trouves.map((n) => [n.l, n.niveau, n.n]), [["DABRIGEON", NIVEAU.IDENTIQUE, 2]]);
+});
+
+test("prénoms équivalents : ordre imposé pour Marianne, libre pour Marie Anne / Anne Marie", () => {
+  const ligne = (acte, prenoms2) => [0, 1810, acte, `1810-01-${String(acte).padStart(2, "0")}`, "DESSUS", "Jean", "RANC", prenoms2, "", "", 1];
+  const p = preparer({
+    communes: [{ slug: "x", nom: "X" }],
+    equivalences: { prenoms: [["MARIANNE", "MARIANE", "MARIE ANNE"]] },
+    lignes: [
+      ligne(1, "Marianne"), ligne(2, "Marie Anne"), ligne(3, "Marie-Anne Victoire"), ligne(4, "Anne Marie"),
+      ligne(5, "Mariane"), ligne(6, "Marie Louise Anne"), ligne(7, "Marie"), ligne(8, "Anne"), ligne(9, "Victoire Marianne"), ligne(10, "Marie Anaïs"), ligne(11, "Anaïs Marie"),
+    ],
+  });
+  const actes = (prenom, tolerance = false) => filtrer(p, { prenom, tolerance }).map((r) => r.ligne.acte);
+  // Marianne : Marianne, Mariane, Marie Anne (dans cet ordre), mais pas Anne Marie ni Marie Louise Anne
+  const marianne = [1, 2, 3, 5, 9];
+  for (const saisie of ["Marianne", "marianne", "MARIANE"]) assert.deepEqual(actes(saisie), marianne, saisie);
+  // Marie Anne, Marie-Anne ou Anne Marie : le groupe Marianne + toute personne ayant ces deux prénoms, dans n'importe quel ordre
+  const large = [1, 2, 3, 4, 5, 6, 9];
+  for (const saisie of ["Marie Anne", "Marie-Anne", "Anne Marie", "anne-marie"]) assert.deepEqual(actes(saisie), large, saisie);
+  assert.ok(marianne.every((a) => large.includes(a))); // le large contient tout ce que trouve Marianne
+  // Anaïs n'est pas Anne : la phonétique ne doit pas rapprocher « Marie Anaïs » de Marianne
+  assert.ok(!actes("Marianne").includes(10) && !actes("Marianne").includes(11));
+  // Un prénom du groupe plus un autre prénom
+  assert.deepEqual(actes("Marianne Victoire"), [3, 9]);
+  assert.deepEqual(actes("Marie Victoire"), [3]);
+  // Marie seule et Anne seule restent ce qu'elles sont
+  assert.deepEqual(actes("Marie"), [2, 3, 4, 6, 7, 10, 11]);
+  // Sans équivalence déclarée, Marianne ne trouve pas Marie Anne
+  const sans = preparer({ communes: [{ slug: "x", nom: "X" }], equivalences: {}, lignes: [ligne(1, "Marianne"), ligne(2, "Marie Anne")] });
+  assert.deepEqual(filtrer(sans, { prenom: "Marianne" }).map((r) => r.ligne.acte), [1]);
 });
 
 test("filtrer : dit lequel des deux époux correspond", () => {

@@ -1,7 +1,10 @@
 {
-  "_aide": "Noms que la recherche doit rapprocher (noms) ou ne jamais mélanger (separes). Une paire par ligne, en majuscules, accents indifférents. La phonétique (LAFONT/LAFFONT, FRAISSE/FRAYSSE) et la tolérance d'une lettre (FAURE/FAVRE) sont déjà automatiques : ne déclarer ici que ce qu'elles ne voient pas, ou voient à tort.",
+  "_aide": "Noms que la recherche doit rapprocher (noms) ou ne jamais mélanger (separes), et prénoms qui désignent la même chose (prenoms, ex. Marianne = Marie Anne : mots comparés exactement, donc lister aussi les autres graphies ; dans les actes, un prénom composé n'est reconnu que dans l'ordre écrit ici. Hors de ces groupes, l'ordre et le tiret des prénoms composés sont ignorés). Une ligne par groupe, en majuscules, accents indifférents. La phonétique (LAFONT/LAFFONT, FRAISSE/FRAYSSE) et la tolérance d'une lettre (FAURE/FAVRE) sont déjà automatiques : ne déclarer ici que ce qu'elles ne voient pas, ou voient à tort.",
   "noms": [
     ["BRUGIERE", "BRUYERE"]
   ],
-  "separes": []
+  "separes": [],
+  "prenoms": [
+    ["MARIANNE", "MARIANE", "MARIE ANNE"]
+  ]
 }

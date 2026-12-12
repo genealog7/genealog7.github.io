@@ -49,9 +49,12 @@ et `lib/recherche.js` (recopié en `js/recherche.js`) fait les calculs. Pas de s
   FRAISSE → FRAYSSE), et, en pastilles **non cochées** à cocher à la main (ou toutes d'office avec la case « Cocher d'office les noms proches »), les noms à **une lettre d'écart** (FAURE / FAVRE ; u/v, u/n, c/e, l/t... comptent
   pour une demi-faute, ce sont les confusions de lecture des vieux actes). Chaque nom trouvé est une pastille cochable. La particule d'un nom est facultative (`ABRIGEON` trouve `D'ABRIGEON`, `ABRIGEON (D')` et `DABRIGEON`).
 * **Jokers** : `*` (suite de lettres) et `?` (une lettre) : `DUP*`, `*OND`, `SOU*AND`, `FA?RE`. Avec un joker, pas de flou.
-* **Prénom** : même moteur, séparé du nom ; si les deux sont saisis, le prénom doit être celui de l'époux qui porte le nom.
+* **Prénom** : même moteur, séparé du nom, mais la fin des mots compte (JEAN ≠ JEANNE, ANNE ≠ ANAÏS ; HENRY = HENRI, FANNY = FANY) ; si les deux sont saisis, le prénom doit être celui de l'époux qui porte le nom.
 * `src/_data/equivalences.json` : `noms` = variantes que la phonétique ne relie pas (ex. BRUGIERE / BRUYERE),
-  `separes` = noms à ne jamais mélanger.
+  `separes` = noms à ne jamais mélanger,
+  `prenoms` = écritures d'un même prénom (ex. `["MARIANNE", "MARIANE", "MARIE ANNE"]` : chercher `Marianne` trouve Marianne et Marie Anne, dans cet ordre dans les actes, mais pas Anne Marie ;
+  chercher `Marie Anne` ou `Anne Marie` trouve tout cela et, en plus, toute personne ayant ces deux prénoms dans n'importe quel ordre). Les mots se comparent exactement, sans phonétique (elle confondrait ANAÏS et ANNE) :
+  lister les graphies à rapprocher. Hors de ces groupes, l'ordre et le tiret des prénoms composés sont ignorés sans rien déclarer.
 * La recherche est reprise dans l'adresse (`/recherche/?q=lafond&c=dornas&de=1850`) : lien partageable.
 
 ## Divers
