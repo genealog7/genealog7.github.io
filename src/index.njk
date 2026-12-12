@@ -15,12 +15,17 @@ eleventyComputed:
   <button type="submit">Chercher</button>
 </form>
 
-{% for c in accueil.liste %}
-<h3>{{ c.nom }}</h3>
-<ul>
-  <li><a href="{{ ('/' + c.slug + '/mariages/') | url }}">Liste des mariages entre {{ c.premiereAnnee }} et {{ c.derniereAnnee }}</a></li>
-</ul>
-{% endfor %}
+<div class="communes">
+{%- for c in accueil.liste %}
+  <a class="commune" href="{{ ('/' + c.slug + '/mariages/') | url }}">
+    <span>
+      <span class="commune-nom">{{ c.nom }}</span>
+      <span class="commune-annees">{{ c.premiereAnnee }}–{{ c.derniereAnnee }}</span>
+    </span>
+    <span class="commune-nb"><strong>{{ c.nbLignes | nombre }}</strong>acte{% if c.nbLignes > 1 %}s{% endif %}</span>
+  </a>
+{%- endfor %}
+</div>
 
 <h3 id="sources">Sources</h3>
 <ul>

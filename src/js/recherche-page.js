@@ -93,7 +93,7 @@ function rechercher({ garderPuces = false } = {}) {
 
   // --- Mariages ---
   const trouves = q && noms.size === 0 ? [] : filtrer(prep, { noms, prenom: p, tolerance, commune, de, a });
-  afficherMariages(trouves);
+  afficherMariages(trouves, { nom: !!q, prenom: !!p });
 }
 
 function afficherNoms(candidats, coche, q) {
@@ -118,13 +118,14 @@ function afficherNoms(candidats, coche, q) {
   const phrases = estMotif(q)
     ? ["Noms qui correspondent au motif. Décochez ceux qui ne vous intéressent pas."]
     : [
-        "Les noms cochés (fond gris) sont retenus d'office : même nom ou même prononciation.",
-        ...(proches ? ["Les noms en pointillés, non cochés, sont seulement proches (une lettre d'écart, par exemple FAURE / FAVRE) : cochez-les pour les ajouter à la recherche."] : []),
+        "Les noms cochés (fond bleu clair) sont retenus d'office : même nom ou même prononciation.",
+        ...(proches ? ["Les noms sur fond blanc, à bord bleu, sont seulement proches (une lettre d'écart, par exemple FAURE / FAVRE) : cochez-les pour les ajouter à la recherche."] : []),
       ];
   $("#explication").textContent = phrases.join(" ");
 }
 
-function afficherMariages(trouves) {
+// `cherche` : ce qui a été saisi (nom, prénom) ; seules ces cellules sont mises en valeur
+function afficherMariages(trouves, cherche) {
   const tbody = $("#table-resultats tbody");
   const affiches = trouves.slice(0, LIMITE);
   const nbCommunes = new Set(trouves.map((r) => r.ligne.c)).size;
@@ -135,16 +136,16 @@ function afficherMariages(trouves) {
     ...affiches.map(({ ligne: l, trouve }) => {
       const commune = prep.communes[l.c];
       const lien = l.lien
-        ? el("a", { href: l.lien, target: "_blank", rel: "noopener noreferrer", "aria-label": `Voir l'acte n° ${l.acte} de ${l.annee} sur le site des Archives` }, "⬈")
+        ? el("a", { href: l.lien, target: "_blank", rel: "noopener noreferrer", class: "acte", title: "Voir l'acte sur le site des Archives", "aria-label": `Voir l'acte n° ${l.acte} de ${l.annee} sur le site des Archives` }, $("#icone-acte").content.cloneNode(true))
         : "";
       const notes = [l.complet ? "" : el("span", { class: "badge", title: "Registre pas encore relu" }, "à vérifier"), l.complet || !l.notes ? "" : " ", l.notes];
       return el("tr", {},
         el("td", {}, el("a", { href: `${form.dataset.base}${commune.slug}/mariages/` }, commune.nom)),
         el("td", {}, dateFr(l.date)),
-        el("td", { class: trouve[0] ? "trouve" : false }, l.nom1),
-        el("td", { class: trouve[0] ? "trouve" : false }, l.prenoms1),
-        el("td", { class: trouve[1] ? "trouve" : false }, l.nom2),
-        el("td", { class: trouve[1] ? "trouve" : false }, l.prenoms2),
+        el("td", { class: trouve[0] && cherche.nom ? "trouve" : false }, l.nom1),
+        el("td", { class: trouve[0] && cherche.prenom ? "trouve" : false }, l.prenoms1),
+        el("td", { class: trouve[1] && cherche.nom ? "trouve" : false }, l.nom2),
+        el("td", { class: trouve[1] && cherche.prenom ? "trouve" : false }, l.prenoms2),
         el("td", {}, ...notes),
         el("td", {}, lien),
       );

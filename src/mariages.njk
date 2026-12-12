@@ -47,7 +47,7 @@ eleventyComputed:
       <td>{{ m.nom2 }}</td>
       <td>{{ m.prenoms2 }}</td>
       <td>{% if not registre.complet %}<span class="badge" title="Registre pas encore relu">à vérifier</span> {% endif %}{{ m.notes }}</td>
-      <td>{% set lien = registre.url | lienActe(m.scan) %}{% if lien %}<a href="{{ lien }}" target="_blank" rel="noopener noreferrer" aria-label="Voir l'acte n° {{ m.acte }} de {{ registre.annee }} sur le site des Archives">⬈</a>{% endif %}</td>
+      <td>{% set lien = registre.url | lienActe(m.scan) %}{% if lien %}<a href="{{ lien }}" target="_blank" rel="noopener noreferrer" class="acte" title="Voir l'acte sur le site des Archives" aria-label="Voir l'acte n° {{ m.acte }} de {{ registre.annee }} sur le site des Archives">{% include "icone-acte.njk" %}</a>{% endif %}</td>
     </tr>
   {%- endfor %}{% endfor %}
   </tbody>

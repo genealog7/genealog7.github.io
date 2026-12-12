@@ -4,10 +4,11 @@
   --texte: #1d2329;
   --discret: #5a6672;
   --trait: #d9dee3;
-  --lien: #1a5f99;
+  --lien: #0a72d6;      /* bleu des liens et en-têtes : le plus vif qui reste lisible (contraste 4,8) */
+  --ciel: #1e90ff;      /* bleu ciel : filet, grands chiffres, graphique, survol (décoratif, pas pour du texte) */
   --entete: #f3f5f7;
-  --barre: #2f6f9f;
-  --accent-fond: #e8eef4;
+  --barre: var(--ciel);
+  --accent-fond: #e3f0fd;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -15,10 +16,10 @@
     --texte: #e3e7ea;
     --discret: #9aa6b0;
     --trait: #2d353c;
-    --lien: #7db8ea;
+    --lien: #5cb3ff;
+    --ciel: #4aa8f5;
     --entete: #1b2127;
-    --barre: #6fb1e0;
-    --accent-fond: #222b33;
+    --accent-fond: #1b2a3a;
   }
 }
 
@@ -31,8 +32,10 @@ body {
 }
 a { color: var(--lien); }
 main, .entete, .pied { max-width: 70rem; margin: 0 auto; padding: 0 1rem; }
-.entete { display: flex; align-items: baseline; gap: .75rem; flex-wrap: wrap; padding-block: .75rem; border-bottom: 1px solid var(--trait); }
+/* En-tête pleine largeur (pour le filet ciel), contenu aligné sur celui de la page */
+.entete { display: flex; align-items: baseline; gap: .75rem; flex-wrap: wrap; max-width: none; margin: 0; padding-block: .75rem; padding-inline: max(1rem, calc((100% - 68rem) / 2)); }
 .slogan { color: var(--discret); font-size: .875rem; }
+.entete { border-bottom: 3px solid var(--ciel); }
 .entete h1 { margin: 0; font-size: 1rem; line-height: inherit; }
 .entete a { color: inherit; text-decoration: none; font-weight: 600; }
 .entete a:hover, .entete a:focus-visible { text-decoration: underline; }
@@ -58,7 +61,7 @@ main h3 { margin: 2.5rem 0 .75rem; font-size: 1.3rem; }
 .tableau { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; font-size: .9rem; }
 th, td { padding: .3rem .6rem; text-align: left; border-bottom: 1px solid var(--trait); vertical-align: top; }
-thead th { background: var(--entete); position: sticky; top: 0; white-space: nowrap; }
+thead th { background: var(--accent-fond); color: var(--lien); font-weight: 500; position: sticky; top: 0; white-space: nowrap; }
 tbody tr:hover { background: var(--accent-fond); }
 td:nth-child(1), td:nth-child(2) { white-space: nowrap; }
 th[data-sort] { cursor: pointer; user-select: none; }
@@ -100,8 +103,26 @@ code { padding: 0 .25rem; background: var(--entete); border-radius: 3px; }
 .noms h3 { margin-top: 1.5rem; font-size: 1rem; }
 .puces { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
 .puce { display: inline-flex; gap: .3rem; align-items: baseline; padding: .15rem .6rem; border: 1px solid var(--trait); border-radius: 999px; background: var(--fond); cursor: pointer; }
-.puce:has(input:checked) { background: var(--accent-fond); }
+.puce:has(input:checked) { background: var(--accent-fond); border-color: var(--accent-fond); color: var(--lien); }
 .puce:has(input:focus-visible) { outline: 2px solid var(--lien); outline-offset: 2px; }
 .puce small { color: var(--discret); }
-.puce--proche { border-style: dashed; }
+/* Nom seulement proche : reste blanc, même coché ; bord bleu continu s'il est retenu, en pointillés sinon */
+.puce--proche, .puce--proche:has(input:checked) { background: var(--fond); border-color: var(--lien); color: inherit; }
+.puce--proche:not(:has(input:checked)) { border-style: dashed; }
+.menu a { display: inline-flex; align-items: center; gap: .35rem; }
 td.trouve { font-weight: 600; }
+
+/* Lien vers l'acte : le pictogramme seul, sans cadre ni soulignement */
+.tableau td:last-child { width: 2.5rem; text-align: center; }
+a.acte { display: inline-block; line-height: 0; vertical-align: middle; color: var(--lien); text-decoration: none; }
+a.acte:hover, a.acte:focus-visible { color: var(--ciel); }
+
+/* Accueil : une carte par commune (nom, années, nombre de mariages) */
+.communes { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: .75rem; margin: 1.5rem 0 0; }
+.commune { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .85rem 1.1rem; color: inherit; text-decoration: none; border: 1px solid var(--trait); border-radius: 8px; }
+.commune:hover, .commune:focus-visible { border-color: var(--ciel); }
+.commune:focus-visible { outline: 2px solid var(--lien); outline-offset: 2px; }
+.commune-nom { display: block; font-size: 1.1rem; font-weight: 500; color: var(--lien); }
+.commune-annees { display: block; font-size: .9rem; color: var(--discret); }
+.commune-nb { text-align: right; line-height: 1.15; font-size: .8rem; color: var(--discret); }
+.commune-nb strong { display: block; font-size: 1.7rem; font-weight: 500; color: var(--ciel); font-variant-numeric: tabular-nums; }
