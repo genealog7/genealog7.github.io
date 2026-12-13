@@ -4,7 +4,7 @@
     "nom": "Le Chambon",
     "slug": "le-chambon"
   },
-  "misAJourLe": "2026-12-12",
+  "misAJourLe": "2026-12-13",
   "registres": [
     {
       "annee": 1904,
@@ -246,7 +246,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1091447/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-11",
+      "modifieLe": "2026-12-13",
       "mariages": [
         {
           "acte": 1,
@@ -265,7 +265,7 @@
           "nom1": "CHANÉAC",
           "prenoms1": "Louis Gustave",
           "nom2": "VILLE",
-          "prenoms2": "Marie Judith Anasthasie",
+          "prenoms2": "Marie Judith Anastasie",
           "notes": ""
         },
         {

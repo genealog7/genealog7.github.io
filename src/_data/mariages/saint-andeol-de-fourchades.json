@@ -7,6 +7,926 @@
   "misAJourLe": "2026-12-13",
   "registres": [
     {
+      "annee": 1873,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtac06bf5f60ba280ee/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1873-02-18",
+          "nom1": "REYNAUD",
+          "prenoms1": "Louis",
+          "nom2": "VINSON",
+          "prenoms2": "Rose",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1873-04-20",
+          "nom1": "MATHON",
+          "prenoms1": "Jean Ely Cyprien",
+          "nom2": "WETTA",
+          "prenoms2": "Catherine",
+          "notes": "Née à Birkenwald"
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1873-06-11",
+          "nom1": "PLANTAVIN",
+          "prenoms1": "Joseph",
+          "nom2": "LÉVÊQUE",
+          "prenoms2": "Marie Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1873-07-21",
+          "nom1": "ALLIGIER",
+          "prenoms1": "Jean François",
+          "nom2": "BONNAUD",
+          "prenoms2": "Marie Virginie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1873-10-15",
+          "nom1": "MARION",
+          "prenoms1": "Louis Régis",
+          "nom2": "VIGNE",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1873-10-29",
+          "nom1": "COURTIAL",
+          "prenoms1": "Louis",
+          "nom2": "SOULIER",
+          "prenoms2": "Philomène",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1874,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta0cbd96862e071d0e/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1874-01-08",
+          "nom1": "BACCONNIER",
+          "prenoms1": "Jean Louis Auguste",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1874-01-14",
+          "nom1": "DEXPERT",
+          "prenoms1": "Régis",
+          "nom2": "DEXPERT",
+          "prenoms2": "Rose",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1874-02-04",
+          "nom1": "LAFFONT",
+          "prenoms1": "Jean Louis Célestin",
+          "nom2": "FAURE",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1874-02-19",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Michel Joseph",
+          "nom2": "LÉVÊQUE",
+          "prenoms2": "Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1874-02-19",
+          "nom1": "DESPERT",
+          "prenoms1": "Louis",
+          "nom2": "FAURE",
+          "prenoms2": "Marie Sophie",
+          "notes": "Marié dit SANIAL"
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1874-02-19",
+          "nom1": "VILLE",
+          "prenoms1": "Louis Henry",
+          "nom2": "BOURDELY",
+          "prenoms2": "Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1874-08-23",
+          "nom1": "PEYRIN",
+          "prenoms1": "Jean Jacques",
+          "nom2": "MARION",
+          "prenoms2": "Marie Rose Mathilde",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1874-11-13",
+          "nom1": "RANC",
+          "prenoms1": "Jean Régis",
+          "nom2": "DESPERT",
+          "prenoms2": "Marie Catherine",
+          "notes": "(dite SANIAL)"
+        }
+      ]
+    },
+    {
+      "annee": 1875,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta1c75d4110b59bce3/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1875-01-06",
+          "nom1": "BRIOUDE",
+          "prenoms1": "Jean François Léon",
+          "nom2": "VOLLE",
+          "prenoms2": "Julie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1875-01-26",
+          "nom1": "COURTIAL",
+          "prenoms1": "Léon Frédéric",
+          "nom2": "CHABAL",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1875-02-02",
+          "nom1": "PAILHÈS",
+          "prenoms1": "Victor",
+          "nom2": "VILLE",
+          "prenoms2": "Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1875-02-03",
+          "nom1": "CHANÉAC",
+          "prenoms1": "Régis",
+          "nom2": "EYMARD",
+          "prenoms2": "Anne Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1875-02-08",
+          "nom1": "ARMAND",
+          "prenoms1": "Jean Pierre dit Martin",
+          "nom2": "MARION",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1875-02-09",
+          "nom1": "VOLLE",
+          "prenoms1": "Louis Célestin Joseph",
+          "nom2": "NUEL",
+          "prenoms2": "Marie Eulalie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1875-04-24",
+          "nom1": "COURTIAL",
+          "prenoms1": "Benjamin",
+          "nom2": "SOULIER",
+          "prenoms2": "Marie Victorine",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1875-06-02",
+          "nom1": "FRAYSSE",
+          "prenoms1": "Joseph",
+          "nom2": "ARNAUD",
+          "prenoms2": "Appolonie",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1875-08-12",
+          "nom1": "CHANÉAC",
+          "prenoms1": "Pierre",
+          "nom2": "FAURE",
+          "prenoms2": "Marie Philippine",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1875-09-15",
+          "nom1": "SOULIER",
+          "prenoms1": "Claude",
+          "nom2": "CROZE",
+          "prenoms2": "Magdelaine",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1875-11-04",
+          "nom1": "CHAREYRE",
+          "prenoms1": "Jean Pierre",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1875-11-07",
+          "nom1": "DALLARD",
+          "prenoms1": "Louis Joseph",
+          "nom2": "CHANÉAC",
+          "prenoms2": "Fany Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1875-11-26",
+          "nom1": "BACCONNIER",
+          "prenoms1": "Jean François Régis",
+          "nom2": "SAUSSAC",
+          "prenoms2": "Victoire",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1876,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtaf76e6de49a803337/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1876-01-25",
+          "nom1": "FRAYSSE",
+          "prenoms1": "Jean François Célestin",
+          "nom2": "FAURE",
+          "prenoms2": "Agathe",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1876-01-25",
+          "nom1": "FAURE",
+          "prenoms1": "Louis",
+          "nom2": "NOYER",
+          "prenoms2": "Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1876-05-18",
+          "nom1": "AMBERT",
+          "prenoms1": "Jean Pierre",
+          "nom2": "FAURE",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1876-07-17",
+          "nom1": "BOURG",
+          "prenoms1": "François Régis",
+          "nom2": "HAOND",
+          "prenoms2": "Victorine",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1876-07-18",
+          "nom1": "CHARRE",
+          "prenoms1": "Claude Martin",
+          "nom2": "FAURE",
+          "prenoms2": "Justine",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1876-07-18",
+          "nom1": "RIOU",
+          "prenoms1": "Pierre Cyprien",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1876-08-29",
+          "nom1": "DALLARD",
+          "prenoms1": "Augustin",
+          "nom2": "VIGOUROUX",
+          "prenoms2": "Marie Rose",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1876-10-17",
+          "nom1": "VINSON",
+          "prenoms1": "Jean Pierre",
+          "nom2": "VIGNE",
+          "prenoms2": "Marie Victoire Léonie",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1876-11-01",
+          "nom1": "PEYRONNET",
+          "prenoms1": "Louis",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Philomène",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1877,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta3c9ee9688d8877fa/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1877-01-13",
+          "nom1": "SOUCHE",
+          "prenoms1": "Henry",
+          "nom2": "CHANÉAC",
+          "prenoms2": "Marie Virginie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1877-01-28",
+          "nom1": "SAUSSAC",
+          "prenoms1": "Jean Baptiste",
+          "nom2": "ARNAUD",
+          "prenoms2": "Marie Anne",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1877-02-05",
+          "nom1": "LAFFONT",
+          "prenoms1": "Régis",
+          "nom2": "VINSON",
+          "prenoms2": "Marie Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1877-02-07",
+          "nom1": "EXBRAYAT",
+          "prenoms1": "Joseph",
+          "nom2": "BACCONNIER",
+          "prenoms2": "Marie Rosalie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1877-02-07",
+          "nom1": "BLANC",
+          "prenoms1": "Jean Louis",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1877-02-12",
+          "nom1": "CROZE",
+          "prenoms1": "Jean François Régis",
+          "nom2": "BONNAUD",
+          "prenoms2": "Marie Rose Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1877-02-12",
+          "nom1": "DORNE",
+          "prenoms1": "Jean François Régis",
+          "nom2": "BONNAUD",
+          "prenoms2": "Marie Thérèse",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1877-02-12",
+          "nom1": "VOLLE",
+          "prenoms1": "Augustin",
+          "nom2": "BAYLE",
+          "prenoms2": "Marie Anne",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1877-04-08",
+          "nom1": "NICOLAS",
+          "prenoms1": "Joseph Zéphirin",
+          "nom2": "CHANUT",
+          "prenoms2": "Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1877-04-12",
+          "nom1": "RIVIÈRE",
+          "prenoms1": "Pierre Régis",
+          "nom2": "CHAMBA",
+          "prenoms2": "Marie Philomène Judith",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1877-04-23",
+          "nom1": "CHATAIN",
+          "prenoms1": "Pierre",
+          "nom2": "LÉVÊQUE",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1877-05-17",
+          "nom1": "VOLLE",
+          "prenoms1": "Louis Célestin Joseph",
+          "nom2": "CHATIN",
+          "prenoms2": "Marie Julie",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1877-05-22",
+          "nom1": "SOULIER",
+          "prenoms1": "Jean Louis Anselme",
+          "nom2": "CHANÉAC",
+          "prenoms2": "Rosalie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 15,
+          "date": "1877-05-31",
+          "nom1": "VIGNE",
+          "prenoms1": "Jean Louis Henry",
+          "nom2": "CLAUZIER",
+          "prenoms2": "Marie Rose dite Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 16,
+          "date": "1877-11-21",
+          "nom1": "MARTIN",
+          "prenoms1": "Jean Louis Victor",
+          "nom2": "VOLLE",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 17,
+          "date": "1877-11-30",
+          "nom1": "CHABANAS",
+          "prenoms1": "Félix",
+          "nom2": "VIGNE",
+          "prenoms2": "Marie Virginie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1878,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta9f714740f746e51f/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1878-02-03",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Marie Jean Antoine Louis",
+          "nom2": "D'ABRIGEON",
+          "prenoms2": "Victoire Hortence",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1878-02-04",
+          "nom1": "CHATIN",
+          "prenoms1": "Régis",
+          "nom2": "VIALLE",
+          "prenoms2": "Marie Sophie Thérèse",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1878-02-06",
+          "nom1": "ROCHETTE",
+          "prenoms1": "Victor",
+          "nom2": "CHAMBA",
+          "prenoms2": "Marie Philomène Judith",
+          "notes": "."
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1878-03-04",
+          "nom1": "PETIT",
+          "prenoms1": "Auguste",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Sophie Marie Anastasie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1878-03-04",
+          "nom1": "CHANÉAC",
+          "prenoms1": "Régis Joseph",
+          "nom2": "FARGIER",
+          "prenoms2": "Sylvie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1878-05-16",
+          "nom1": "BRIOUDES",
+          "prenoms1": "Jean Pierre",
+          "nom2": "DESPERT",
+          "prenoms2": "Fany",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1879,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta4bb67acca5e0a0c4/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1879-02-11",
+          "nom1": "REYNAUD",
+          "prenoms1": "Jean François Régis Marius",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Marie Sophie",
+          "notes": "février ?"
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1879-02-24",
+          "nom1": "CHAREYRE",
+          "prenoms1": "Casimir Hippolyte",
+          "nom2": "RANCHON",
+          "prenoms2": "Marie Rose Virginie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1879-09-30",
+          "nom1": "CHAREYRE",
+          "prenoms1": "Joseph",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1879-10-03",
+          "nom1": "POUZET",
+          "prenoms1": "Antoine",
+          "nom2": "ARNAUD",
+          "prenoms2": "Virginie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1879-10-20",
+          "nom1": "RIFFARD",
+          "prenoms1": "Florentin",
+          "nom2": "VOLLE",
+          "prenoms2": "Marie Euphémie dite Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1879-11-29",
+          "nom1": "ARNAUD",
+          "prenoms1": "Jean François Régis",
+          "nom2": "PEYRONNET",
+          "prenoms2": "Marie Athalie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1880,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta400832612e3ef86d/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1880-01-27",
+          "nom1": "REDON",
+          "prenoms1": "Régis Joachim Vincent",
+          "nom2": "REYNAUD",
+          "prenoms2": "Félicité",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1880-02-02",
+          "nom1": "DORNE",
+          "prenoms1": "Pierre Célestin",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1880-02-02",
+          "nom1": "DALLARD",
+          "prenoms1": "Régis Jean Louis",
+          "nom2": "BERTRAND",
+          "prenoms2": "Marie Rosalie Virginie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1880-02-03",
+          "nom1": "FAURE",
+          "prenoms1": "Jean Pierre Régis Martin",
+          "nom2": "VINSON",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1880-02-08",
+          "nom1": "IMBERT",
+          "prenoms1": "Marie Joseph",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Marie Rose Anaïs",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1880-04-21",
+          "nom1": "BONNAUD",
+          "prenoms1": "Jean Louis",
+          "nom2": "AYMARD",
+          "prenoms2": "Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1880-06-10",
+          "nom1": "MICHEL",
+          "prenoms1": "François Régis Antoine",
+          "nom2": "CHANÉAC",
+          "prenoms2": "Marie Rosalie Philomène",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1881,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtac198a70180b5ddac/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1881-01-31",
+          "nom1": "DALLARD",
+          "prenoms1": "Casimir Jean Baptiste",
+          "nom2": "AUDIGIER",
+          "prenoms2": "Marie Louise Clémentine",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1881-02-04",
+          "nom1": "PEYRONNET",
+          "prenoms1": "Célestin",
+          "nom2": "BOURDELY",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1881-06-28",
+          "nom1": "CHARRE",
+          "prenoms1": "Joseph",
+          "nom2": "GIRAUD",
+          "prenoms2": "Marie Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1881-11-22",
+          "nom1": "BOYER",
+          "prenoms1": "Joseph Célestin",
+          "nom2": "MARION",
+          "prenoms2": "Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1881-11-28",
+          "nom1": "MARION",
+          "prenoms1": "Jean Louis",
+          "nom2": "MAZA",
+          "prenoms2": "Marie Henriette Sophie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1882,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta3ce2d336837dead5/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1882-01-26",
+          "nom1": "RAVAUD",
+          "prenoms1": "Joseph",
+          "nom2": "BRIOUDES",
+          "prenoms2": "Marie Philomène dite Nancie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1882-01-26",
+          "nom1": "ARNISSOLLE",
+          "prenoms1": "Ferdinand Séraphin",
+          "nom2": "VINSON",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1882-02-16",
+          "nom1": "VIGNE",
+          "prenoms1": "Louis",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Victoire dite Philomène.",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1882-02-21",
+          "nom1": "VILLE",
+          "prenoms1": "Rémy",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Anne Marie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1882-02-25",
+          "nom1": "MOULIN",
+          "prenoms1": "Jean Louis Alexis",
+          "nom2": "PETIT",
+          "prenoms2": "Marie Victoire Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1882-04-25",
+          "nom1": "DEGRAND",
+          "prenoms1": "Jean Pierre",
+          "nom2": "HAOND",
+          "prenoms2": "Félicité Marie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1882-05-03",
+          "nom1": "BOUCHET",
+          "prenoms1": "Henry",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Rosalie",
+          "notes": ""
+        }
+      ]
+    },
+    {
       "annee": 1883,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtace6fa487723e92ea/daogrp/0/1/",
