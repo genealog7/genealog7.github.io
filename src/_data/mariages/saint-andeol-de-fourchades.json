@@ -4,7 +4,7 @@
     "nom": "Saint-Andéol-de-Fourchades",
     "slug": "saint-andeol-de-fourchades"
   },
-  "misAJourLe": "2026-12-12",
+  "misAJourLe": "2026-12-13",
   "registres": [
     {
       "annee": 1903,
@@ -1260,6 +1260,446 @@
           "prenoms1": "Adrien Henri Cyprien",
           "nom2": "BLANCHARD",
           "prenoms2": "Emilie Marie Sophie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1923,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648265/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1923-11-10",
+          "nom1": "CHABANAS",
+          "prenoms1": "Victorin Daniel",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Louise",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1924,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648267/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1924-05-02",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Marius Henri",
+          "nom2": "ARNAUD",
+          "prenoms2": "Louise Marie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1924-06-12",
+          "nom1": "BERTRAND",
+          "prenoms1": "Marcel Régis Auguste",
+          "nom2": "LÉVÈQUE",
+          "prenoms2": "Marie Joséphine",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1925,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648269/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1925-02-23",
+          "nom1": "DALLARD",
+          "prenoms1": "Joseph Henri",
+          "nom2": "MOREL",
+          "prenoms2": "Hilaria Victoria",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1925-11-13",
+          "nom1": "CHALENCON",
+          "prenoms1": "Emile Pierre",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Célie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1926,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648271/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1926-01-26",
+          "nom1": "VIGNE",
+          "prenoms1": "Louis Emile Adrien",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Maria Agathe",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1926-02-05",
+          "nom1": "VIGNE",
+          "prenoms1": "Adrien Joseph",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Julia Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1926-07-29",
+          "nom1": "CHANTELAUVE",
+          "prenoms1": "Henri Marius",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Judith Maria",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1926-08-26",
+          "nom1": "FELIX",
+          "prenoms1": "Charles Marius Paul",
+          "nom2": "ARNAUD",
+          "prenoms2": "Louise Marie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1927,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648273/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1927-02-18",
+          "nom1": "DEBARD",
+          "prenoms1": "Julien Joseph Daniel",
+          "nom2": "ARNAUD",
+          "prenoms2": "Marie Joséphine",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1927-05-07",
+          "nom1": "CHALENCON",
+          "prenoms1": "Régis Eugène",
+          "nom2": "NURY",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1927-06-08",
+          "nom1": "FARGIER",
+          "prenoms1": "Joseph Henri Auguste",
+          "nom2": "GUÉRIN",
+          "prenoms2": "Jeanne Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1927-09-08",
+          "nom1": "PIZOT",
+          "prenoms1": "Martin Henri Joseph",
+          "nom2": "NOYER",
+          "prenoms2": "Emilie Célestine",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1927-10-15",
+          "nom1": "AUDELY",
+          "prenoms1": "Marius Joseph Pierre",
+          "nom2": "VIGNE",
+          "prenoms2": "Marie Judith Philomène",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1928,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648274/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1928-02-11",
+          "nom1": "CLAUZIER",
+          "prenoms1": "Marcel Gédéon",
+          "nom2": "LÉVÈQUE",
+          "prenoms2": "Célie Anaïs Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1928-02-20",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Marie Adolphe Joachim dit Henri",
+          "nom2": "BONHOMME",
+          "prenoms2": "Célestine Victorine Hélène",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1928-06-05",
+          "nom1": "BACONNIER",
+          "prenoms1": "Auguste Bernard",
+          "nom2": "VOLLE",
+          "prenoms2": "Marie Ernestine",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1928-05-07",
+          "nom1": "FAURE",
+          "prenoms1": "Louis Joseph",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Rose",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1928-07-19",
+          "nom1": "NOYER",
+          "prenoms1": "Régis Marius",
+          "nom2": "NOYER",
+          "prenoms2": "Marie Adèle",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1928-09-11",
+          "nom1": "CHAPUS",
+          "prenoms1": "Firmin Marius",
+          "nom2": "GUÉRIN",
+          "prenoms2": "Hélène Marguerite",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1928-11-17",
+          "nom1": "VALENTIN",
+          "prenoms1": "Auguste Jean Baptiste",
+          "nom2": "BOURDELY",
+          "prenoms2": "Joséphine Emilie Marie",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1928-11-24",
+          "nom1": "NOYER",
+          "prenoms1": "Louis Henri Daniel",
+          "nom2": "CHANÉAC",
+          "prenoms2": "Marie Emilie Séraphie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1929,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648275/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1929-01-25",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Joseph Daniel",
+          "nom2": "ARNAUD",
+          "prenoms2": "Marie Judith Silvie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1930,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648276/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1930-02-21",
+          "nom1": "LÉVÈQUE",
+          "prenoms1": "Marius Louis",
+          "nom2": "FAURE",
+          "prenoms2": "Marie Anaïs",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1930-05-02",
+          "nom1": "LÉVÈQUE",
+          "prenoms1": "Marius",
+          "nom2": "TEYSSIER",
+          "prenoms2": "Marie Anaïs Noémie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1930-06-06",
+          "nom1": "LÉVÈQUE",
+          "prenoms1": "Honoré Joseph Gabriel",
+          "nom2": "NURY",
+          "prenoms2": "Anaïs Denise",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1930-11-14",
+          "nom1": "CHANÉAC",
+          "prenoms1": "Henri Philippe Casimir",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Léonie Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1930-12-17",
+          "nom1": "VIALLE",
+          "prenoms1": "Henri Albert",
+          "nom2": "VALLIER",
+          "prenoms2": "Irma Rosine",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1931,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648277/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1931-02-13",
+          "nom1": "MARION",
+          "prenoms1": "Adrien Henri",
+          "nom2": "CHANUT",
+          "prenoms2": "Eugénie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1931-10-17",
+          "nom1": "MAZON",
+          "prenoms1": "Régis Cyprien",
+          "nom2": "DEBARD",
+          "prenoms2": "Angéline Berthe Yvonne",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1931-11-02",
+          "nom1": "NURY",
+          "prenoms1": "Victor Henri",
+          "nom2": "FAURE",
+          "prenoms2": "Marie Louise Virginie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1932,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648278/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-13",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1932-02-06",
+          "nom1": "SERRE",
+          "prenoms1": "Elie Gaston Florimond",
+          "nom2": "FAURE",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1932-04-15",
+          "nom1": "CLAUZIER",
+          "prenoms1": "Félix Louis",
+          "nom2": "LAFFONT",
+          "prenoms2": "Marie Elia Henria",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1932-11-19",
+          "nom1": "ALLEMAND",
+          "prenoms1": "Henri Joseph Aimé",
+          "nom2": "CLAUZIER",
+          "prenoms2": "Berthe Clarie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1932-11-25",
+          "nom1": "NURY",
+          "prenoms1": "Louis Joseph Jérémie",
+          "nom2": "REYNAUD",
+          "prenoms2": "Marie Fanny Félicie",
           "notes": ""
         }
       ]
