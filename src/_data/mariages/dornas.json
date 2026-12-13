@@ -4,7 +4,7 @@
     "nom": "Dornas",
     "slug": "dornas"
   },
-  "misAJourLe": "2026-12-12",
+  "misAJourLe": "2026-12-13",
   "registres": [
     {
       "annee": 1803,
@@ -1280,16 +1280,16 @@
     },
     {
       "annee": 1821,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta6e81b9de2d4987f0/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-10",
+      "modifieLe": "2026-12-13",
       "mariages": [
         {
           "acte": 1,
           "scan": 2,
           "date": "1821-02-24",
-          "nom1": "BRUGIERRE",
+          "nom1": "BRUGIÈRE",
           "prenoms1": "Jean Louis",
           "nom2": "MARCOUX",
           "prenoms2": "Suzanne",
@@ -1318,21 +1318,21 @@
         {
           "acte": 4,
           "scan": 5,
-          "date": "1821-11-24",
-          "nom1": "TREMOLHEAC",
-          "prenoms1": "Jean Louis",
-          "nom2": "MATHON",
-          "prenoms2": "Françoise",
-          "notes": ""
-        },
-        {
-          "acte": 5,
-          "scan": 6,
           "date": "1821-11-27",
           "nom1": "VILLE",
           "prenoms1": "Antoine",
           "nom2": "GIFFON",
           "prenoms2": "Catherine",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1821-11-24",
+          "nom1": "TREMOLHEAC",
+          "prenoms1": "Jean Louis",
+          "nom2": "MATHON",
+          "prenoms2": "Françoise",
           "notes": ""
         }
       ]
