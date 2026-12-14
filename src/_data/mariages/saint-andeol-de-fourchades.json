@@ -4,8 +4,848 @@
     "nom": "Saint-Andéol-de-Fourchades",
     "slug": "saint-andeol-de-fourchades"
   },
-  "misAJourLe": "2026-12-13",
+  "misAJourLe": "2026-12-14",
   "registres": [
+    {
+      "annee": 1863,
+      "complet": false,
+      "url": "",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1863-02-05",
+          "nom1": "FRAYSSE",
+          "prenoms1": "Célestin",
+          "nom2": "CROZE",
+          "prenoms2": "Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1863-02-09",
+          "nom1": "COURTIAL",
+          "prenoms1": "Régis",
+          "nom2": "RIFFARD",
+          "prenoms2": "Rose",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1863-02-16",
+          "nom1": "COTTA",
+          "prenoms1": "Louis",
+          "nom2": "CROZE",
+          "prenoms2": "Marie Julie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1863-03-04",
+          "nom1": "COTTA",
+          "prenoms1": "Régis",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marianne Julie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1863-09-08",
+          "nom1": "NOYER",
+          "prenoms1": "Jacques",
+          "nom2": "NOYER",
+          "prenoms2": "Rose",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1863-09-09",
+          "nom1": "DUSSAUD",
+          "prenoms1": "Victor",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Rose Sophie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1864,
+      "complet": false,
+      "url": "",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1864-02-08",
+          "nom1": "AYMARD",
+          "prenoms1": "Louis Elie",
+          "nom2": "CHARRE",
+          "prenoms2": "Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1864-04-04",
+          "nom1": "CHAREYRE",
+          "prenoms1": "Jean",
+          "nom2": "FAURE",
+          "prenoms2": "Virginie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1864-04-08",
+          "nom1": "DABRIGEON",
+          "prenoms1": "Jean Louis Philippe",
+          "nom2": "ALIROT",
+          "prenoms2": "Marie Rose",
+          "notes": "ALIROT ?"
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1864-04-12",
+          "nom1": "CHABAL",
+          "prenoms1": "Julien",
+          "nom2": "GANDON",
+          "prenoms2": "Rose",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1864-04-12",
+          "nom1": "MOULIN",
+          "prenoms1": "François",
+          "nom2": "DESPERT",
+          "prenoms2": "Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1864-10-18",
+          "nom1": "BRIOUDES",
+          "prenoms1": "Jean François Régis",
+          "nom2": "DEBARD",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1864-11-08",
+          "nom1": "VARAUD",
+          "prenoms1": "Louis",
+          "nom2": "RAVAUD",
+          "prenoms2": "Marie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1865,
+      "complet": false,
+      "url": "",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1865-02-21",
+          "nom1": "FONTANNET",
+          "prenoms1": "Charles",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1865-02-21",
+          "nom1": "FARGE",
+          "prenoms1": "Jean Louis",
+          "nom2": "NOYER",
+          "prenoms2": "Rosalie dite Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1865-02-21",
+          "nom1": "TRIN",
+          "prenoms1": "Jean Pierre",
+          "nom2": "FAURE",
+          "prenoms2": "Mathilde",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1865-02-27",
+          "nom1": "CHABAL",
+          "prenoms1": "Régis",
+          "nom2": "MARION",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1865-02-28",
+          "nom1": "VIGOUROUX",
+          "prenoms1": "Célestin",
+          "nom2": "DALLARD",
+          "prenoms2": "Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1865-05-08",
+          "nom1": "CHAREYRE",
+          "prenoms1": "Régis",
+          "nom2": "BONNAUD",
+          "prenoms2": "Victoire",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1866,
+      "complet": false,
+      "url": "",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1866-01-31",
+          "nom1": "GAY",
+          "prenoms1": "Jean Pierre",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Marie Rose Julie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1866-02-04",
+          "nom1": "NOYER",
+          "prenoms1": "Jean Louis",
+          "nom2": "AYMARD",
+          "prenoms2": "Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1866-02-11",
+          "nom1": "FAURE",
+          "prenoms1": "Jean Pierre",
+          "nom2": "MICHEL",
+          "prenoms2": "Marie Victoire Euphémie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1866-02-12",
+          "nom1": "FAURE",
+          "prenoms1": "Jean Louis Valentin",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marianne Julie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1866-04-15",
+          "nom1": "MATHON",
+          "prenoms1": "Jean Louis Célestin",
+          "nom2": "DUMAS",
+          "prenoms2": "Marie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1866-04-22",
+          "nom1": "BONNAUD",
+          "prenoms1": "André dit Jean Pierre",
+          "nom2": "CROZE",
+          "prenoms2": "Thérèse",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1866-08-27",
+          "nom1": "NURY",
+          "prenoms1": "Pierre",
+          "nom2": "REYNAUD",
+          "prenoms2": "Marie Rose",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1867,
+      "complet": false,
+      "url": "",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1867-01-20",
+          "nom1": "FAURE",
+          "prenoms1": "Jean Louis Alexis",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Jeanne",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1867-02-28",
+          "nom1": "CHAMBONNET",
+          "prenoms1": "Jean",
+          "nom2": "DORNE",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1867-03-04",
+          "nom1": "FAURE",
+          "prenoms1": "Jean Antoine",
+          "nom2": "NOYER",
+          "prenoms2": "Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1867-03-04",
+          "nom1": "SANIAL",
+          "prenoms1": "Joseph",
+          "nom2": "LAFFONT",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1867-05-27",
+          "nom1": "VIGNE",
+          "prenoms1": "Jean Pierre",
+          "nom2": "PETIT",
+          "prenoms2": "Marie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1867-09-18",
+          "nom1": "CURINIER",
+          "prenoms1": "Augustin",
+          "nom2": "VOLLE",
+          "prenoms2": "Marie dite Sophie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1868,
+      "complet": false,
+      "url": "",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1868-01-19",
+          "nom1": "BESSON",
+          "prenoms1": "Jean Louis Henri",
+          "nom2": "DESPERT",
+          "prenoms2": "Marie Félicité",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1868-02-12",
+          "nom1": "BLANC",
+          "prenoms1": "Cyprien",
+          "nom2": "NOYER",
+          "prenoms2": "Marie Rose Julie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1868-02-12",
+          "nom1": "FARGIER",
+          "prenoms1": "Joseph Henri",
+          "nom2": "HÉRITIER",
+          "prenoms2": "Victoire Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1868-02-12",
+          "nom1": "NURY",
+          "prenoms1": "Joseph Martin",
+          "nom2": "FAURE",
+          "prenoms2": "Marie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1868-02-18",
+          "nom1": "BOURDELY",
+          "prenoms1": "Jean Pierre",
+          "nom2": "SOUTEYRAND",
+          "prenoms2": "Clotilde Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1868-02-24",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Louis Henri",
+          "nom2": "FAURE",
+          "prenoms2": "Marie Rose",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1868-05-20",
+          "nom1": "RANC",
+          "prenoms1": "Louis",
+          "nom2": "DESPERT",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1868-07-29",
+          "nom1": "BERRAUD",
+          "prenoms1": "François Régis",
+          "nom2": "FAURE",
+          "prenoms2": "Marie Françoise Victoire",
+          "notes": "BERRAUD ?"
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1868-11-11",
+          "nom1": "COURTIAL",
+          "prenoms1": "Henri",
+          "nom2": "FAURE",
+          "prenoms2": "Jeanne Marie Virginie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1868-11-17",
+          "nom1": "ARMAND",
+          "prenoms1": "Jean François Régis",
+          "nom2": "CHANÉAC",
+          "prenoms2": "Marie Victoire Claire",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1869,
+      "complet": false,
+      "url": "",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1869-01-07",
+          "nom1": "CHAREYRE",
+          "prenoms1": "Régis Hipolyte",
+          "nom2": "RANCHON",
+          "prenoms2": "Victoire Marie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1869-01-27",
+          "nom1": "NURY",
+          "prenoms1": "Joseph Victor",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Marie Rose Victorine",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1869-02-01",
+          "nom1": "CHARRE",
+          "prenoms1": "Jean Pierre Casimir",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1869-02-01",
+          "nom1": "SANHES",
+          "prenoms1": "Louis Eugène",
+          "nom2": "MAZA",
+          "prenoms2": "Hortense",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1869-02-02",
+          "nom1": "FRAYSSE",
+          "prenoms1": "Victor",
+          "nom2": "VINSON",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1869-02-08",
+          "nom1": "LAFONT",
+          "prenoms1": "Régis",
+          "nom2": "VIGNE",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1869-02-25",
+          "nom1": "FAURE",
+          "prenoms1": "Louis Pierre",
+          "nom2": "IMBERT",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1869-04-05",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Régis",
+          "nom2": "VILLE",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1869-08-19",
+          "nom1": "MATHON",
+          "prenoms1": "Jean Louis Adrien",
+          "nom2": "COTTA",
+          "prenoms2": "Anne Marie Virginie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1869-09-01",
+          "nom1": "BONHOMME",
+          "prenoms1": "Jean Pierre Philippe",
+          "nom2": "DUMAS",
+          "prenoms2": "Marie Rose",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1869-12-11",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Jean François Régis",
+          "nom2": "BRIOUDES",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1869-12-15",
+          "nom1": "FARGEON",
+          "prenoms1": "Augustin",
+          "nom2": "BONHOMME",
+          "prenoms2": "Marie Jeanne",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1870,
+      "complet": false,
+      "url": "",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1870-02-21",
+          "nom1": "BONNAUD",
+          "prenoms1": "Jean Baptiste",
+          "nom2": "VIGNE",
+          "prenoms2": "Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1870-02-21",
+          "nom1": "EYMARD",
+          "prenoms1": "Joseph Louis Benjamin",
+          "nom2": "AUBERT",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1870-05-03",
+          "nom1": "FRAYSSE",
+          "prenoms1": "Jean Louis",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marianne Julie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1871,
+      "complet": false,
+      "url": "",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1871-02-02",
+          "nom1": "SOULIER",
+          "prenoms1": "Louis dit Anselme",
+          "nom2": "CHANÉAC",
+          "prenoms2": "Fany Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1871-03-24",
+          "nom1": "FAURE",
+          "prenoms1": "Jean Joseph",
+          "nom2": "CHAMBA",
+          "prenoms2": "Marie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1871-04-19",
+          "nom1": "ISSARTEL",
+          "prenoms1": "Etienne Jean",
+          "nom2": "ROUX",
+          "prenoms2": "Marguerite Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1871-04-21",
+          "nom1": "SOULIER",
+          "prenoms1": "Jean Louis",
+          "nom2": "VINSON",
+          "prenoms2": "Marie Madeleine Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1871-04-26",
+          "nom1": "DALLARD",
+          "prenoms1": "Jean Baptiste",
+          "nom2": "BONNAUD",
+          "prenoms2": "Marie Virginie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1871-05-09",
+          "nom1": "MOREL",
+          "prenoms1": "Jacques",
+          "nom2": "COTTA",
+          "prenoms2": "Marie Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1871-05-26",
+          "nom1": "BERTRAND",
+          "prenoms1": "Régis",
+          "nom2": "GUALBERT",
+          "prenoms2": "Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1871-09-26",
+          "nom1": "RAVAUX",
+          "prenoms1": "Louis Adrien",
+          "nom2": "MATHON",
+          "prenoms2": "Marie Virginie",
+          "notes": "RAVAUD ?"
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1871-10-11",
+          "nom1": "SUREL",
+          "prenoms1": "Florentin",
+          "nom2": "FAURE",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1871-11-07",
+          "nom1": "MARCON",
+          "prenoms1": "Jean Louis Régis",
+          "nom2": "DEJOUX",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1871-11-15",
+          "nom1": "BLANC",
+          "prenoms1": "Jean Pierre",
+          "nom2": "CROZE",
+          "prenoms2": "Victoire",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1872,
+      "complet": false,
+      "url": "",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1872-01-26",
+          "nom1": "PETIT",
+          "prenoms1": "Pierre François Régis",
+          "nom2": "BONNAUD",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1872-04-07",
+          "nom1": "DALLARD",
+          "prenoms1": "Joseph",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Rose",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1872-04-14",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Baptiste Jean",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Marie Victoire Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1872-04-17",
+          "nom1": "CHANÉAC",
+          "prenoms1": "Frédéric",
+          "nom2": "VOLLE",
+          "prenoms2": "Marie Euphémie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1872-04-28",
+          "nom1": "RIFFARD",
+          "prenoms1": "Jean Pierre",
+          "nom2": "COURTIAL",
+          "prenoms2": "Clotilde Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1872-09-11",
+          "nom1": "ISSARTEL",
+          "prenoms1": "Jean Baptiste",
+          "nom2": "CHABANNIS",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1872-09-27",
+          "nom1": "BRUNEL",
+          "prenoms1": "Joseph",
+          "nom2": "MICHEL",
+          "prenoms2": "Victorine Marie",
+          "notes": ""
+        }
+      ]
+    },
     {
       "annee": 1873,
       "complet": true,
@@ -80,7 +920,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta0cbd96862e071d0e/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-13",
+      "modifieLe": "2026-12-14",
       "mariages": [
         {
           "acte": 1,
@@ -160,7 +1000,7 @@
           "prenoms1": "Jean Régis",
           "nom2": "DESPERT",
           "prenoms2": "Marie Catherine",
-          "notes": "(dite SANIAL)"
+          "notes": "Soeur de Louis DESPERT"
         }
       ]
     },
@@ -645,7 +1485,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta4bb67acca5e0a0c4/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-13",
+      "modifieLe": "2026-12-14",
       "mariages": [
         {
           "acte": 1,
@@ -655,7 +1495,7 @@
           "prenoms1": "Jean François Régis Marius",
           "nom2": "FRAYSSE",
           "prenoms2": "Marie Sophie",
-          "notes": "février ?"
+          "notes": ""
         },
         {
           "acte": 2,
@@ -852,7 +1692,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta3ce2d336837dead5/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-13",
+      "modifieLe": "2026-12-14",
       "mariages": [
         {
           "acte": 1,
@@ -881,7 +1721,7 @@
           "nom1": "VIGNE",
           "prenoms1": "Louis",
           "nom2": "DALLARD",
-          "prenoms2": "Marie Victoire dite Philomène.",
+          "prenoms2": "Marie Victoire dite Philomène",
           "notes": ""
         },
         {
@@ -931,7 +1771,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtace6fa487723e92ea/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-13",
+      "modifieLe": "2026-12-14",
       "mariages": [
         {
           "acte": 1,
@@ -980,7 +1820,7 @@
           "nom1": "IMBERT",
           "prenoms1": "Alexis Séraphin",
           "nom2": "FAURE",
-          "prenoms2": "Marie Philomène dite Rosalie.",
+          "prenoms2": "Marie Philomène dite Rosalie",
           "notes": ""
         }
       ]
@@ -2532,7 +3372,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta00b5f391dcf0fb85/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-13",
+      "modifieLe": "2026-12-14",
       "mariages": [
         {
           "acte": 1,
@@ -2632,7 +3472,7 @@
           "prenoms1": "Antoine Louis",
           "nom2": "BESSON",
           "prenoms2": "Marie Eugénie",
-          "notes": "CHAPON ?"
+          "notes": ""
         }
       ]
     },
