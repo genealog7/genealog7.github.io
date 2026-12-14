@@ -7,6 +7,1696 @@
   "misAJourLe": "2026-12-14",
   "registres": [
     {
+      "annee": 1883,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtaa9557a2af82c582f/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1883-01-17",
+          "nom1": "CHARRE",
+          "prenoms1": "Julien Frédéric",
+          "nom2": "DUGUA",
+          "prenoms2": "Marie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1883-01-22",
+          "nom1": "PARLANGE",
+          "prenoms1": "Victor",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Marie Sophie Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1883-01-29",
+          "nom1": "CHALANCON",
+          "prenoms1": "Hély",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Anastasie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1883-01-31",
+          "nom1": "POURTIER",
+          "prenoms1": "Jean Jacques",
+          "nom2": "DUGUA",
+          "prenoms2": "Angélique",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1883-01-31",
+          "nom1": "CHARRE",
+          "prenoms1": "Zéphirin",
+          "nom2": "MOUNIER",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1883-02-04",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Louis",
+          "nom2": "CORTIAL",
+          "prenoms2": "Marie Octavie",
+          "notes": "Ou Courtial"
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1883-03-29",
+          "nom1": "HAOND",
+          "prenoms1": "Jean Pierre Célestin",
+          "nom2": "MARION",
+          "prenoms2": "Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1883-04-17",
+          "nom1": "REY",
+          "prenoms1": "Louis Martin",
+          "nom2": "EXBRAYAT",
+          "prenoms2": "Marie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1883-04-18",
+          "nom1": "RANCHON",
+          "prenoms1": "Cyprien Jean Louis",
+          "nom2": "VIGNE",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1883-05-10",
+          "nom1": "DALLARD",
+          "prenoms1": "Pierre Claude",
+          "nom2": "REYNAUD",
+          "prenoms2": "Marie Rosalie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1883-05-16",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Jean Baptiste Henri",
+          "nom2": "FARGE",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1883-06-04",
+          "nom1": "REY",
+          "prenoms1": "Henri Joseph",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1883-06-22",
+          "nom1": "MARION",
+          "prenoms1": "Henri Martin",
+          "nom2": "NURY",
+          "prenoms2": "Marie Agathe Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 15,
+          "date": "1883-10-27",
+          "nom1": "DALLARD",
+          "prenoms1": "Joseph Simon",
+          "nom2": "DEBARD",
+          "prenoms2": "Marie Rosalie Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 16,
+          "date": "1883-10-17",
+          "nom1": "DEBARD",
+          "prenoms1": "Baptiste Louis Henri",
+          "nom2": "DESESTREYT",
+          "prenoms2": "Marie Thérèze Judith",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 17,
+          "date": "1883-10-17",
+          "nom1": "AUBERT",
+          "prenoms1": "Victor",
+          "nom2": "PHILIBERT",
+          "prenoms2": "Marie Victoire Judith",
+          "notes": ""
+        },
+        {
+          "acte": 17,
+          "scan": 18,
+          "date": "1883-11-26",
+          "nom1": "RIFFARD",
+          "prenoms1": "Marie Louis",
+          "nom2": "ISSARTEL",
+          "prenoms2": "Marie Virginie Delphine",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1884,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta48510b7bb67d208e/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1884-01-08",
+          "nom1": "DEBARD",
+          "prenoms1": "Victor",
+          "nom2": "RIBES",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1884-01-09",
+          "nom1": "CHANUT",
+          "prenoms1": "Jean François Régis Eugène",
+          "nom2": "PHILIBERT",
+          "prenoms2": "Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1884-01-30",
+          "nom1": "REYNAUD",
+          "prenoms1": "Régis Louis",
+          "nom2": "LAVIS",
+          "prenoms2": "Marie Rosalie Anastasie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1884-02-11",
+          "nom1": "LAFONT",
+          "prenoms1": "Henri Célestin",
+          "nom2": "ARNAUD",
+          "prenoms2": "Marie Victoire Judith",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1884-02-11",
+          "nom1": "SOULIER",
+          "prenoms1": "Louis Henri",
+          "nom2": "CROZE",
+          "prenoms2": "Marie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1884-02-13",
+          "nom1": "CHANUT",
+          "prenoms1": "Julien dit Séraphin",
+          "nom2": "PAILLIES",
+          "prenoms2": "Marie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1884-02-13",
+          "nom1": "REYNAUD",
+          "prenoms1": "Jean Pierre",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Thérèze Mélanie",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1884-02-13",
+          "nom1": "FRAYSSE",
+          "prenoms1": "Jacques Firmin",
+          "nom2": "RIOU",
+          "prenoms2": "Marie Judith Phanie",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1884-02-13",
+          "nom1": "ROMEAS",
+          "prenoms1": "Louis",
+          "nom2": "COURTIAL",
+          "prenoms2": "Marie Anaïs",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1884-02-20",
+          "nom1": "RIFFARD",
+          "prenoms1": "Jean Joseph dit Pierre",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1884-02-24",
+          "nom1": "PETIT",
+          "prenoms1": "Gustave",
+          "nom2": "TALARON",
+          "prenoms2": "Marie Madeleine Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1884-04-19",
+          "nom1": "AYMARD",
+          "prenoms1": "Antoine Eugène",
+          "nom2": "ROCHETTE",
+          "prenoms2": "Marie Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1884-04-23",
+          "nom1": "BESSON",
+          "prenoms1": "Henri",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Victoire Elina",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 15,
+          "date": "1884-05-29",
+          "nom1": "PLANCHON",
+          "prenoms1": "Jean Pierre Louis",
+          "nom2": "CHOLVY",
+          "prenoms2": "Séraphie Euphrasie",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 16,
+          "date": "1884-08-26",
+          "nom1": "CHANAL",
+          "prenoms1": "Jean Louis Firmin",
+          "nom2": "MARION",
+          "prenoms2": "Marie Fanny Victorine",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 17,
+          "date": "1884-09-15",
+          "nom1": "CHAPELLE",
+          "prenoms1": "Jean Antoine",
+          "nom2": "GIBERT",
+          "prenoms2": "Thérèze Virginie",
+          "notes": ""
+        },
+        {
+          "acte": 17,
+          "scan": 18,
+          "date": "1884-11-16",
+          "nom1": "SAVY",
+          "prenoms1": "Victor",
+          "nom2": "DUGUA",
+          "prenoms2": "Marie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 18,
+          "scan": 19,
+          "date": "1884-11-20",
+          "nom1": "SANIAL",
+          "prenoms1": "Claude Firmin",
+          "nom2": "TEYSSIER",
+          "prenoms2": "Rose Mélanie",
+          "notes": ""
+        },
+        {
+          "acte": 19,
+          "scan": 20,
+          "date": "1884-11-26",
+          "nom1": "CHARRE",
+          "prenoms1": "Henri Séraphin",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1885,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta2b0f09c4fd80a4e2/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1885-01-20",
+          "nom1": "PEYRONNET",
+          "prenoms1": "Joseph Ludovic",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Marie Rose Virginie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1885-02-08",
+          "nom1": "BLANC",
+          "prenoms1": "Marius Victor Casimir",
+          "nom2": "TALARON",
+          "prenoms2": "Marie Louise Alexandrine",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1885-02-09",
+          "nom1": "AULAGNER",
+          "prenoms1": "Justin Louis",
+          "nom2": "BEAL",
+          "prenoms2": "Marie Judith Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1885-02-11",
+          "nom1": "AUBERT",
+          "prenoms1": "Henri Célestin",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1885-02-11",
+          "nom1": "BLANCHARD",
+          "prenoms1": "Joseph Victor Valentin",
+          "nom2": "RIFFARD",
+          "prenoms2": "Marie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1885-02-16",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Etienne",
+          "nom2": "BOISSY",
+          "prenoms2": "Marie Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1885-02-16",
+          "nom1": "DESESTRAI",
+          "prenoms1": "Jean Louis Julien",
+          "nom2": "CHAREYRE",
+          "prenoms2": "Marie Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1885-06-10",
+          "nom1": "EXBRAYAT",
+          "prenoms1": "Jean Baptiste",
+          "nom2": "CHAREYRE",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1885-07-09",
+          "nom1": "CHEVALIER",
+          "prenoms1": "Victorin",
+          "nom2": "FAURE",
+          "prenoms2": "Marie Henriette Joséphine",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1885-09-30",
+          "nom1": "MARION",
+          "prenoms1": "Jean Jacques Régis",
+          "nom2": "DESESTRAI",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1885-10-18",
+          "nom1": "VIGNE",
+          "prenoms1": "Baptiste Louis Henri",
+          "nom2": "CROZE",
+          "prenoms2": "Marie Sophie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1885-10-21",
+          "nom1": "BESSON",
+          "prenoms1": "Régis",
+          "nom2": "DUGUA",
+          "prenoms2": "Marie Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1885-11-11",
+          "nom1": "MARION",
+          "prenoms1": "Marie Célestin",
+          "nom2": "AUBERT",
+          "prenoms2": "Fany Rosalie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1886,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtacd0e816d2d6b0701/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1886-02-03",
+          "nom1": "RIOU",
+          "prenoms1": "Jean Pierre",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Anastasie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1886-02-10",
+          "nom1": "CRESPY",
+          "prenoms1": "Pierre Louis",
+          "nom2": "RIOU",
+          "prenoms2": "Marie Judith Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1886-02-17",
+          "nom1": "CHARRE",
+          "prenoms1": "Louis Pierre",
+          "nom2": "BOYER",
+          "prenoms2": "Philomène Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1886-02-20",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Jean Baptiste Martin",
+          "nom2": "SANIAL",
+          "prenoms2": "Marie Anne Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1886-02-24",
+          "nom1": "MARION",
+          "prenoms1": "Jean François Régis",
+          "nom2": "COURTIAL",
+          "prenoms2": "Marie Octavie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1886-02-24",
+          "nom1": "VINSON",
+          "prenoms1": "Régis Marius",
+          "nom2": "AUBERT",
+          "prenoms2": "Marie Anaïs",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1886-02-24",
+          "nom1": "FARGE",
+          "prenoms1": "Louis Henri",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Anaïs",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1886-02-24",
+          "nom1": "CLAUZIER",
+          "prenoms1": "Pierre Henri",
+          "nom2": "ROCHE",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1886-02-27",
+          "nom1": "BÉAL",
+          "prenoms1": "Marie Joseph Jérémi",
+          "nom2": "VIALLE",
+          "prenoms2": "Marie Virginie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1886-03-03",
+          "nom1": "MARION",
+          "prenoms1": "Jean Louis Julien",
+          "nom2": "CHENEBERT",
+          "prenoms2": "Marie Mélanie",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1886-03-03",
+          "nom1": "RIOU",
+          "prenoms1": "Pierre",
+          "nom2": "MARION",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1886-03-03",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Jean Louis Rémy",
+          "nom2": "BOISSY",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1886-03-05",
+          "nom1": "BESSON",
+          "prenoms1": "Louis Placide",
+          "nom2": "DESESTRET",
+          "prenoms2": "Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 15,
+          "date": "1886-03-07",
+          "nom1": "NOHARET",
+          "prenoms1": "Pierre Louis",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 16,
+          "date": "1886-05-03",
+          "nom1": "PAILLÈS",
+          "prenoms1": "Jean Pierre Antoine",
+          "nom2": "ARNAUD",
+          "prenoms2": "Rosalie Marie",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 17,
+          "date": "1886-05-20",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Antoine Eugène",
+          "nom2": "BOYER",
+          "prenoms2": "Marie Rose Judith",
+          "notes": ""
+        },
+        {
+          "acte": 17,
+          "scan": 18,
+          "date": "1886-05-26",
+          "nom1": "CLAUZIER",
+          "prenoms1": "Firmin",
+          "nom2": "RIBEYRE",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 18,
+          "scan": 19,
+          "date": "1886-09-27",
+          "nom1": "BLANC",
+          "prenoms1": "Jean Louis",
+          "nom2": "BESSON",
+          "prenoms2": "Rosalie Anne",
+          "notes": ""
+        },
+        {
+          "acte": 19,
+          "scan": 20,
+          "date": "1886-10-20",
+          "nom1": "SARTRE",
+          "prenoms1": "Henry Alexis",
+          "nom2": "EXBRAYAT",
+          "prenoms2": "Rosalie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1887,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta6a3124abfd7dbb8a/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1887-01-10",
+          "nom1": "BLANC",
+          "prenoms1": "Louis Firmin",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Victorine",
+          "notes": "La soeur Besson"
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1887-01-10",
+          "nom1": "BESSON",
+          "prenoms1": "Julien",
+          "nom2": "FARGE",
+          "prenoms2": "Marie Séraphie Judith",
+          "notes": "La frère Besson"
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1887-01-10",
+          "nom1": "NURY",
+          "prenoms1": "Louis Auguste Cyprien",
+          "nom2": "LALLIER",
+          "prenoms2": "Marie Sophie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1887-01-12",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Henri Rémy",
+          "nom2": "NOHARET",
+          "prenoms2": "Judith Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1887-01-17",
+          "nom1": "CHANUT",
+          "prenoms1": "Louis Elie",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Fanny Mélanie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1887-01-19",
+          "nom1": "PETIT",
+          "prenoms1": "Edouard Félix",
+          "nom2": "DESESTREY",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1887-02-07",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Calixte",
+          "nom2": "FAURE",
+          "prenoms2": "Rose Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1887-02-10",
+          "nom1": "RIFFARD",
+          "prenoms1": "Louis",
+          "nom2": "BESSON",
+          "prenoms2": "Rosalie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1887-02-16",
+          "nom1": "DEBARD",
+          "prenoms1": "Jean Louis François",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1887-02-22",
+          "nom1": "FAURE",
+          "prenoms1": "Alexis",
+          "nom2": "CHABAL",
+          "prenoms2": "Marie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1887-04-21",
+          "nom1": "AUBERT",
+          "prenoms1": "Marius Joseph Henri",
+          "nom2": "PRADIER",
+          "prenoms2": "Marie Anne Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1887-05-04",
+          "nom1": "COULAUD",
+          "prenoms1": "Julien Jean Baptiste",
+          "nom2": "LAVIS",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1887-05-04",
+          "nom1": "NICOLAS",
+          "prenoms1": "Adrien Louis François",
+          "nom2": "FAURE",
+          "prenoms2": "Marie Anastasie Euprasie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1888,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta95cf285b299029b2/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1888-01-09",
+          "nom1": "PALLIÈS",
+          "prenoms1": "Julien",
+          "nom2": "RIOU",
+          "prenoms2": "Marie Victoire Léonie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1888-01-18",
+          "nom1": "BOISSY",
+          "prenoms1": "Jean François Régis",
+          "nom2": "MOUNIER",
+          "prenoms2": "Marie Judith Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1888-01-24",
+          "nom1": "VIGNE",
+          "prenoms1": "Jean Elie",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Rosalie Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1888-02-01",
+          "nom1": "CRESPY",
+          "prenoms1": "Pierre Louis",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1888-02-07",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Rémy Séraphin",
+          "nom2": "RIOU",
+          "prenoms2": "Marie Rose Madeleine",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1888-02-08",
+          "nom1": "RIBEYRE",
+          "prenoms1": "Marie Joseph Jacques",
+          "nom2": "CLAUZIER",
+          "prenoms2": "Marie Judith Thérèze",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1888-02-13",
+          "nom1": "CHARRE",
+          "prenoms1": "Baptiste Cyprien",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Madeleine",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1888-02-13",
+          "nom1": "BOYER",
+          "prenoms1": "Régis",
+          "nom2": "DUGUA",
+          "prenoms2": "Henriette Judith",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1888-03-08",
+          "nom1": "CHANÉAC",
+          "prenoms1": "Jean Pierre",
+          "nom2": "MARION",
+          "prenoms2": "Marie Rose",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1888-04-03",
+          "nom1": "VIALLE",
+          "prenoms1": "Jean Louis Henri",
+          "nom2": "CLAUZIER",
+          "prenoms2": "Marie Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1888-04-08",
+          "nom1": "DESESTREYT",
+          "prenoms1": "Pierre Ferdinand",
+          "nom2": "CROZE",
+          "prenoms2": "Marie Eugénie Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1888-04-18",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Joachim Marie",
+          "nom2": "PHILIBERT",
+          "prenoms2": "Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1888-04-28",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Louis Hély",
+          "nom2": "SANIAL",
+          "prenoms2": "Marie Henriette Fany",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 15,
+          "date": "1888-05-07",
+          "nom1": "BESSON",
+          "prenoms1": "Joseph",
+          "nom2": "BOISSY",
+          "prenoms2": "Marie Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 16,
+          "date": "1888-06-10",
+          "nom1": "CHARRE",
+          "prenoms1": "Calixte Victor",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 17,
+          "date": "1888-06-11",
+          "nom1": "FAURE",
+          "prenoms1": "Jean Louis Henri",
+          "nom2": "CHAREYRON",
+          "prenoms2": "Marie Anaïs Virginie",
+          "notes": ""
+        },
+        {
+          "acte": 17,
+          "scan": 18,
+          "date": "1888-07-02",
+          "nom1": "DALLARD",
+          "prenoms1": "Jean Pierre",
+          "nom2": "COURTY",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 18,
+          "scan": 19,
+          "date": "1888-07-23",
+          "nom1": "FAURE",
+          "prenoms1": "Hély Adrien",
+          "nom2": "CHALANCON",
+          "prenoms2": "Marie Anaïs",
+          "notes": ""
+        },
+        {
+          "acte": 19,
+          "scan": 20,
+          "date": "1888-09-15",
+          "nom1": "RAOUX",
+          "prenoms1": "Eugène Victorin",
+          "nom2": "LALLIER",
+          "prenoms2": "Marie Rosine Julie",
+          "notes": ""
+        },
+        {
+          "acte": 20,
+          "scan": 21,
+          "date": "1888-11-07",
+          "nom1": "LAVIS",
+          "prenoms1": "Julien",
+          "nom2": "CHANÉAC",
+          "prenoms2": "Marie Joséphine",
+          "notes": ""
+        },
+        {
+          "acte": 21,
+          "scan": 22,
+          "date": "1888-11-08",
+          "nom1": "BOYER",
+          "prenoms1": "Rémy François",
+          "nom2": "RIBEYRE",
+          "prenoms2": "Marie Mélanie",
+          "notes": ""
+        },
+        {
+          "acte": 22,
+          "scan": 23,
+          "date": "1888-11-14",
+          "nom1": "BESSON",
+          "prenoms1": "Adrien Julien",
+          "nom2": "VIALLE",
+          "prenoms2": "Marie Anaïs Alexandrine",
+          "notes": ""
+        },
+        {
+          "acte": 23,
+          "scan": 24,
+          "date": "1888-11-29",
+          "nom1": "NOHARET",
+          "prenoms1": "Jean Henri",
+          "nom2": "BOUCHET",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 24,
+          "scan": 25,
+          "date": "1888-12-17",
+          "nom1": "RIFFARD",
+          "prenoms1": "Louis Victor",
+          "nom2": "GANDON",
+          "prenoms2": "Marie Léonie Sophie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1889,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta56a16afe58795dfb/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1889-01-31",
+          "nom1": "CHANAL",
+          "prenoms1": "Joseph Régis",
+          "nom2": "MAZA",
+          "prenoms2": "Eugénie Judith Eléonore",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1889-02-26",
+          "nom1": "CHOLVY",
+          "prenoms1": "Marie Pierre",
+          "nom2": "DURIÉ",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1889-02-27",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Henri Basile",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1889-03-03",
+          "nom1": "BLANC",
+          "prenoms1": "Jean François Régis",
+          "nom2": "MONTUSCLAT",
+          "prenoms2": "Marie dite Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1889-03-03",
+          "nom1": "BOISSY",
+          "prenoms1": "Jean François Régis",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie Victoire Emilie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1889-04-28",
+          "nom1": "CHEVALIER",
+          "prenoms1": "Ludovic",
+          "nom2": "AUBERT",
+          "prenoms2": "Marie Victorine",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1889-05-01",
+          "nom1": "PEYRONNET",
+          "prenoms1": "Henri Augustin",
+          "nom2": "SOULAGE",
+          "prenoms2": "Louise",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1889-05-14",
+          "nom1": "CHARRE",
+          "prenoms1": "Jean François Régis",
+          "nom2": "CHARRE",
+          "prenoms2": "Julie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1889-07-03",
+          "nom1": "CHARRE",
+          "prenoms1": "Jean François Régis",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Marie Rosalie Virginie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1889-09-25",
+          "nom1": "COURTY",
+          "prenoms1": "Jean François Régis Jacques",
+          "nom2": "CRISTOFANI",
+          "prenoms2": "Catherine Olympe",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1889-10-16",
+          "nom1": "CHARRE",
+          "prenoms1": "Firmin",
+          "nom2": "COURTY",
+          "prenoms2": "Marie Sophie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1889-11-27",
+          "nom1": "CHAPIGNAC",
+          "prenoms1": "Pierre Auguste",
+          "nom2": "AUBERT",
+          "prenoms2": "Judith Sophie Marie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1890,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta837ad04c67580474/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1890-01-06",
+          "nom1": "COURTY",
+          "prenoms1": "Régis Barthélémy",
+          "nom2": "CHEVALIER",
+          "prenoms2": "Marie Séraphie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1890-04-23",
+          "nom1": "COUTA",
+          "prenoms1": "Régis Henri",
+          "nom2": "DALLARD",
+          "prenoms2": "Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1890-05-07",
+          "nom1": "COURTIAL",
+          "prenoms1": "Louis Jean Pierre",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1890-05-11",
+          "nom1": "CARLE",
+          "prenoms1": "Régis",
+          "nom2": "BOYER",
+          "prenoms2": "Marie Henriette Amélie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1890-05-12",
+          "nom1": "CLAUZIER",
+          "prenoms1": "Clément Emile",
+          "nom2": "CLAUZIER",
+          "prenoms2": "Marie Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1890-05-21",
+          "nom1": "NOYER",
+          "prenoms1": "Ferdinand Louis",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1890-06-26",
+          "nom1": "MARION",
+          "prenoms1": "Louis Henri",
+          "nom2": "ARNAUD",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1890-07-03",
+          "nom1": "BESSON",
+          "prenoms1": "Paul Sylvain Désiré",
+          "nom2": "NURY",
+          "prenoms2": "Marie Anastasie",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1890-11-02",
+          "nom1": "CHANÉAC",
+          "prenoms1": "Jean Baptiste",
+          "nom2": "ARZINIÈRE",
+          "prenoms2": "Marie Victoire Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1890-11-21",
+          "nom1": "CHAUVY",
+          "prenoms1": "Isidore Louis",
+          "nom2": "REY",
+          "prenoms2": "Marie Henriette",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1891,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtaf69ddb67aec433da/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1891-01-20",
+          "nom1": "NICOLAS",
+          "prenoms1": "Joseph Henri",
+          "nom2": "DEYDIER",
+          "prenoms2": "Marie Sophie Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1891-01-23",
+          "nom1": "BESSON",
+          "prenoms1": "Noé Prosper",
+          "nom2": "CLAUZIER",
+          "prenoms2": "Mélanie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1891-02-09",
+          "nom1": "BOUCHET",
+          "prenoms1": "Joseph Arcile",
+          "nom2": "NOHARET",
+          "prenoms2": "Anaïs Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1891-02-09",
+          "nom1": "VERDIER",
+          "prenoms1": "Pierre",
+          "nom2": "CLAUZIER",
+          "prenoms2": "Marie Adèle",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1891-04-16",
+          "nom1": "FAURE",
+          "prenoms1": "Pierre Paul Joseph",
+          "nom2": "RIOU",
+          "prenoms2": "Marie Philomène Joséphine",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1891-04-22",
+          "nom1": "FAURE",
+          "prenoms1": "Pierre Isidore",
+          "nom2": "RIBEYRE",
+          "prenoms2": "Mélanie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1891-04-29",
+          "nom1": "BLANCHARD",
+          "prenoms1": "Marie Séraphin Ephrin",
+          "nom2": "CHAREYRON",
+          "prenoms2": "Marie Judith Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1891-10-05",
+          "nom1": "PEYRONNET",
+          "prenoms1": "Louis",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1891-10-15",
+          "nom1": "MOUNIER",
+          "prenoms1": "Régis Séraphin Julien",
+          "nom2": "CRESPY",
+          "prenoms2": "Marie Mélanie Eulalie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1891-10-21",
+          "nom1": "BESSON",
+          "prenoms1": "Jean Louis Elie",
+          "nom2": "CLAUZIER",
+          "prenoms2": "Léonie Maria",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1892,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta9b0c321fac1aba66/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-14",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1892-01-13",
+          "nom1": "IMBERT",
+          "prenoms1": "Henri Joseph",
+          "nom2": "NURY",
+          "prenoms2": "Marie Anaïs",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1892-01-13",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Augustin",
+          "nom2": "PLANCHE",
+          "prenoms2": "Rosalie Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1892-01-20",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Louis Hély",
+          "nom2": "REDON",
+          "prenoms2": "Marie Rosalie Victorine",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1892-02-10",
+          "nom1": "FARGE",
+          "prenoms1": "Louis Martin",
+          "nom2": "PAILHES",
+          "prenoms2": "Marie Léonie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1892-02-10",
+          "nom1": "MONTUSCLAT",
+          "prenoms1": "Jacques",
+          "nom2": "ARNAUD",
+          "prenoms2": "Marie Rosalie Fany",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1892-02-10",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Louis",
+          "nom2": "ROCHE",
+          "prenoms2": "Marie Virginie Philomène",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1892-02-10",
+          "nom1": "REDON",
+          "prenoms1": "Jean",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1892-02-17",
+          "nom1": "CHANEAC",
+          "prenoms1": "Marius Joseph Augustin",
+          "nom2": "RIOU",
+          "prenoms2": "Marie Magdelaine Anastasie",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1892-02-24",
+          "nom1": "MARION",
+          "prenoms1": "Séraphin",
+          "nom2": "CHARE",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1892-02-24",
+          "nom1": "MARION",
+          "prenoms1": "Julien Joseph",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Henriette Anaïs",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1892-02-24",
+          "nom1": "CHEVALIER",
+          "prenoms1": "Louis Victor",
+          "nom2": "GUIGON",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1892-02-29",
+          "nom1": "VIGNE",
+          "prenoms1": "Jean Louis",
+          "nom2": "BOYER",
+          "prenoms2": "Marie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1892-03-01",
+          "nom1": "GUIGON",
+          "prenoms1": "Henri Hély",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 15,
+          "date": "1892-04-22",
+          "nom1": "GANDON",
+          "prenoms1": "Jean Baptiste Célestin",
+          "nom2": "CHARE",
+          "prenoms2": "Marie Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 16,
+          "date": "1892-04-27",
+          "nom1": "TALLARON",
+          "prenoms1": "Marie Jean Pierre Séraphin",
+          "nom2": "COURTIAL",
+          "prenoms2": "Marie Rose",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 17,
+          "date": "1892-05-04",
+          "nom1": "ARNAUD",
+          "prenoms1": "Joseph Henri",
+          "nom2": "TALLARON",
+          "prenoms2": "Marie Judith",
+          "notes": ""
+        },
+        {
+          "acte": 17,
+          "scan": 18,
+          "date": "1892-05-17",
+          "nom1": "ARNAUD",
+          "prenoms1": "Pierre",
+          "nom2": "CEYTE",
+          "prenoms2": "Marie Virginie",
+          "notes": ""
+        },
+        {
+          "acte": 18,
+          "scan": 19,
+          "date": "1892-07-13",
+          "nom1": "MATHON",
+          "prenoms1": "Marius Eugène",
+          "nom2": "AULAGNER",
+          "prenoms2": "Joséphine Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 19,
+          "scan": 20,
+          "date": "1892-09-14",
+          "nom1": "MOUNIER",
+          "prenoms1": "Jean Baptiste Louis",
+          "nom2": "VIALLE",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 20,
+          "scan": 21,
+          "date": "1892-10-05",
+          "nom1": "MAZA",
+          "prenoms1": "Joseph",
+          "nom2": "REY",
+          "prenoms2": "Marie Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 21,
+          "scan": 22,
+          "date": "1892-10-26",
+          "nom1": "ARMAND",
+          "prenoms1": "Marius",
+          "nom2": "FARGIER",
+          "prenoms2": "Marie Anastasie Eléonore",
+          "notes": ""
+        },
+        {
+          "acte": 22,
+          "scan": 23,
+          "date": "1892-11-16",
+          "nom1": "CLAUZIER",
+          "prenoms1": "Joseph Onésime",
+          "nom2": "MOUNIER",
+          "prenoms2": "Marie Julie Fanny",
+          "notes": ""
+        },
+        {
+          "acte": 23,
+          "scan": 24,
+          "date": "1892-11-23",
+          "nom1": "BOURDELY",
+          "prenoms1": "Augustin",
+          "nom2": "BOISSY",
+          "prenoms2": "Marie Victoire",
+          "notes": ""
+        }
+      ]
+    },
+    {
       "annee": 1893,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta14e75d8258e53c90/daogrp/0/1/",

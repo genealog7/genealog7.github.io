@@ -8,7 +8,7 @@
   "registres": [
     {
       "annee": 1863,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtaf848bd9fd2d442a0/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
@@ -77,7 +77,7 @@
     },
     {
       "annee": 1864,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta44abe765400d979c/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
@@ -88,7 +88,7 @@
           "date": "1864-02-08",
           "nom1": "AYMARD",
           "prenoms1": "Louis Elie",
-          "nom2": "CHARRE",
+          "nom2": "CHARE",
           "prenoms2": "Philomène",
           "notes": ""
         },
@@ -110,7 +110,7 @@
           "prenoms1": "Jean Louis Philippe",
           "nom2": "ALIROL",
           "prenoms2": "Marie Rose",
-          "notes": "ALIROT ?"
+          "notes": ""
         },
         {
           "acte": 4,
@@ -156,7 +156,7 @@
     },
     {
       "annee": 1865,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta0b2d716667ba5d1a/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
@@ -184,16 +184,6 @@
         {
           "acte": 3,
           "scan": 4,
-          "date": "1865-02-21",
-          "nom1": "TRIN",
-          "prenoms1": "Jean Pierre",
-          "nom2": "FAURE",
-          "prenoms2": "Mathilde",
-          "notes": ""
-        },
-        {
-          "acte": 4,
-          "scan": 5,
           "date": "1865-02-27",
           "nom1": "CHABAL",
           "prenoms1": "Régis",
@@ -202,8 +192,8 @@
           "notes": ""
         },
         {
-          "acte": 5,
-          "scan": 6,
+          "acte": 4,
+          "scan": 5,
           "date": "1865-02-28",
           "nom1": "VIGOUROUX",
           "prenoms1": "Célestin",
@@ -212,20 +202,30 @@
           "notes": ""
         },
         {
-          "acte": 6,
-          "scan": 7,
+          "acte": 5,
+          "scan": 6,
           "date": "1865-05-08",
           "nom1": "CHAREYRE",
           "prenoms1": "Régis",
           "nom2": "BONNAUD",
           "prenoms2": "Victoire",
+          "notes": "Scanné 2 fois"
+        },
+        {
+          "acte": 6,
+          "scan": 8,
+          "date": "1865-12-31",
+          "nom1": "TRIN",
+          "prenoms1": "Jean Pierre",
+          "nom2": "FAURE",
+          "prenoms2": "Mathilde",
           "notes": ""
         }
       ]
     },
     {
       "annee": 1866,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta0349fc7a7e2106b8/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
@@ -234,7 +234,7 @@
           "acte": 1,
           "scan": 2,
           "date": "1866-01-31",
-          "nom1": "GAY",
+          "nom1": "GOY",
           "prenoms1": "Jean Pierre",
           "nom2": "FRAYSSE",
           "prenoms2": "Marie Rose Julie",
@@ -246,7 +246,7 @@
           "date": "1866-02-04",
           "nom1": "NOYER",
           "prenoms1": "Jean Louis",
-          "nom2": "AYMARD",
+          "nom2": "EYMARD",
           "prenoms2": "Marianne",
           "notes": ""
         },
@@ -285,7 +285,7 @@
           "scan": 7,
           "date": "1866-04-22",
           "nom1": "BONNAUD",
-          "prenoms1": "André dit Jean Pierre",
+          "prenoms1": "André dit Jean-Pierre",
           "nom2": "CROZE",
           "prenoms2": "Thérèse",
           "notes": ""
@@ -304,7 +304,7 @@
     },
     {
       "annee": 1867,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtae3dd0d86485497e6/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
@@ -333,20 +333,20 @@
           "acte": 3,
           "scan": 4,
           "date": "1867-03-04",
-          "nom1": "FAURE",
-          "prenoms1": "Jean Antoine",
-          "nom2": "NOYER",
-          "prenoms2": "Rosalie",
+          "nom1": "SANIAL",
+          "prenoms1": "Joseph",
+          "nom2": "LAFFONT",
+          "prenoms2": "Marie Victoire",
           "notes": ""
         },
         {
           "acte": 4,
           "scan": 5,
           "date": "1867-03-04",
-          "nom1": "SANIAL",
-          "prenoms1": "Joseph",
-          "nom2": "LAFFONT",
-          "prenoms2": "Marie Victoire",
+          "nom1": "FAURE",
+          "prenoms1": "Jean Antoine",
+          "nom2": "NOYER",
+          "prenoms2": "Rosalie",
           "notes": ""
         },
         {
@@ -373,7 +373,7 @@
     },
     {
       "annee": 1868,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtac8caae192776076b/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
@@ -392,26 +392,6 @@
           "acte": 2,
           "scan": 3,
           "date": "1868-02-12",
-          "nom1": "BLANC",
-          "prenoms1": "Cyprien",
-          "nom2": "NOYER",
-          "prenoms2": "Marie Rose Julie",
-          "notes": ""
-        },
-        {
-          "acte": 3,
-          "scan": 4,
-          "date": "1868-02-12",
-          "nom1": "FARGIER",
-          "prenoms1": "Joseph Henri",
-          "nom2": "HÉRITIER",
-          "prenoms2": "Victoire Philomène",
-          "notes": ""
-        },
-        {
-          "acte": 4,
-          "scan": 5,
-          "date": "1868-02-12",
           "nom1": "NURY",
           "prenoms1": "Joseph Martin",
           "nom2": "FAURE",
@@ -419,13 +399,33 @@
           "notes": ""
         },
         {
-          "acte": 5,
-          "scan": 6,
+          "acte": 3,
+          "scan": 4,
+          "date": "1868-02-12",
+          "nom1": "BLANC",
+          "prenoms1": "Cyprien",
+          "nom2": "NOYER",
+          "prenoms2": "Marie Rose Julie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
           "date": "1868-02-18",
           "nom1": "BOURDELY",
           "prenoms1": "Jean Pierre",
-          "nom2": "SOUTEYRAND",
+          "nom2": "SOUBEYRAND",
           "prenoms2": "Clotilde Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1868-02-12",
+          "nom1": "FARGIER",
+          "prenoms1": "Joseph Henri",
+          "nom2": "HÉRITIER",
+          "prenoms2": "Victoire Philomène",
           "notes": ""
         },
         {
@@ -473,7 +473,7 @@
           "scan": 11,
           "date": "1868-11-17",
           "nom1": "ARMAND",
-          "prenoms1": "Jean François Régis",
+          "prenoms1": "Jean François Régis dit Joseph",
           "nom2": "CHANÉAC",
           "prenoms2": "Marie Victoire Claire",
           "notes": ""
@@ -482,7 +482,7 @@
     },
     {
       "annee": 1869,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta9dd6e30d12762b40/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
@@ -492,9 +492,9 @@
           "scan": 2,
           "date": "1869-01-07",
           "nom1": "CHAREYRE",
-          "prenoms1": "Régis Hipolyte",
+          "prenoms1": "Régis Hypolite",
           "nom2": "RANCHON",
-          "prenoms2": "Victoire Marie",
+          "prenoms2": "Victoire Julie",
           "notes": ""
         },
         {
@@ -521,10 +521,10 @@
           "acte": 4,
           "scan": 5,
           "date": "1869-02-01",
-          "nom1": "SANHES",
+          "nom1": "SAGNES",
           "prenoms1": "Louis Eugène",
           "nom2": "MAZA",
-          "prenoms2": "Hortense",
+          "prenoms2": "Hortense dite Virginie",
           "notes": ""
         },
         {
@@ -541,7 +541,7 @@
           "acte": 6,
           "scan": 7,
           "date": "1869-02-08",
-          "nom1": "LAFONT",
+          "nom1": "LAFFONT",
           "prenoms1": "Régis",
           "nom2": "VIGNE",
           "prenoms2": "Marie Victoire",
@@ -580,7 +580,7 @@
         {
           "acte": 10,
           "scan": 11,
-          "date": "1869-09-01",
+          "date": "1869-11-01",
           "nom1": "BONHOMME",
           "prenoms1": "Jean Pierre Philippe",
           "nom2": "DUMAS",
@@ -660,7 +660,7 @@
     },
     {
       "annee": 1871,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtab32f89aba325f276/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
@@ -702,7 +702,7 @@
           "nom1": "SOULIER",
           "prenoms1": "Jean Louis",
           "nom2": "VINSON",
-          "prenoms2": "Marie Madeleine Philomène",
+          "prenoms2": "Marie Magdelaine Philomène",
           "notes": ""
         },
         {
@@ -768,6 +768,16 @@
         {
           "acte": 11,
           "scan": 12,
+          "date": "1871-11-14",
+          "nom1": "CROZE",
+          "prenoms1": "Jean Louis",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
           "date": "1871-11-15",
           "nom1": "BLANC",
           "prenoms1": "Jean Pierre",
@@ -779,7 +789,7 @@
     },
     {
       "annee": 1872,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta63b6ce2a3564169a/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
@@ -836,7 +846,7 @@
         },
         {
           "acte": 6,
-          "scan": 7,
+          "scan": 8,
           "date": "1872-09-11",
           "nom1": "ISSARTEL",
           "prenoms1": "Jean Baptiste",
@@ -846,7 +856,7 @@
         },
         {
           "acte": 7,
-          "scan": 8,
+          "scan": 9,
           "date": "1872-09-27",
           "nom1": "BRUNEL",
           "prenoms1": "Joseph",
