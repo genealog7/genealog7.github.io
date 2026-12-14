@@ -9,7 +9,7 @@
     {
       "annee": 1863,
       "complet": false,
-      "url": "",
+      "url": "https://archives.ardeche.fr/ark:/39673/vtaf848bd9fd2d442a0/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
       "mariages": [
@@ -78,7 +78,7 @@
     {
       "annee": 1864,
       "complet": false,
-      "url": "",
+      "url": "https://archives.ardeche.fr/ark:/39673/vta44abe765400d979c/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
       "mariages": [
@@ -108,7 +108,7 @@
           "date": "1864-04-08",
           "nom1": "DABRIGEON",
           "prenoms1": "Jean Louis Philippe",
-          "nom2": "ALIROT",
+          "nom2": "ALIROL",
           "prenoms2": "Marie Rose",
           "notes": "ALIROT ?"
         },
@@ -157,7 +157,7 @@
     {
       "annee": 1865,
       "complet": false,
-      "url": "",
+      "url": "https://archives.ardeche.fr/ark:/39673/vta0b2d716667ba5d1a/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
       "mariages": [
@@ -226,7 +226,7 @@
     {
       "annee": 1866,
       "complet": false,
-      "url": "",
+      "url": "https://archives.ardeche.fr/ark:/39673/vta0349fc7a7e2106b8/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
       "mariages": [
@@ -305,7 +305,7 @@
     {
       "annee": 1867,
       "complet": false,
-      "url": "",
+      "url": "https://archives.ardeche.fr/ark:/39673/vtae3dd0d86485497e6/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
       "mariages": [
@@ -374,7 +374,7 @@
     {
       "annee": 1868,
       "complet": false,
-      "url": "",
+      "url": "https://archives.ardeche.fr/ark:/39673/vtac8caae192776076b/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
       "mariages": [
@@ -456,7 +456,7 @@
           "prenoms1": "François Régis",
           "nom2": "FAURE",
           "prenoms2": "Marie Françoise Victoire",
-          "notes": "BERRAUD ?"
+          "notes": ""
         },
         {
           "acte": 9,
@@ -483,7 +483,7 @@
     {
       "annee": 1869,
       "complet": false,
-      "url": "",
+      "url": "https://archives.ardeche.fr/ark:/39673/vta9dd6e30d12762b40/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
       "mariages": [
@@ -611,14 +611,24 @@
     },
     {
       "annee": 1870,
-      "complet": false,
-      "url": "",
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta62febe55d122ef65/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
       "mariages": [
         {
           "acte": 1,
           "scan": 2,
+          "date": "1870-02-20",
+          "nom1": "CHANÉAC",
+          "prenoms1": "Jean Louis",
+          "nom2": "BOURDELY",
+          "prenoms2": "Rose",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
           "date": "1870-02-21",
           "nom1": "BONNAUD",
           "prenoms1": "Jean Baptiste",
@@ -627,8 +637,8 @@
           "notes": ""
         },
         {
-          "acte": 2,
-          "scan": 3,
+          "acte": 3,
+          "scan": 4,
           "date": "1870-02-21",
           "nom1": "EYMARD",
           "prenoms1": "Joseph Louis Benjamin",
@@ -637,8 +647,8 @@
           "notes": ""
         },
         {
-          "acte": 3,
-          "scan": 4,
+          "acte": 4,
+          "scan": 5,
           "date": "1870-05-03",
           "nom1": "FRAYSSE",
           "prenoms1": "Jean Louis",
@@ -651,7 +661,7 @@
     {
       "annee": 1871,
       "complet": false,
-      "url": "",
+      "url": "https://archives.ardeche.fr/ark:/39673/vtab32f89aba325f276/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
       "mariages": [
@@ -733,7 +743,7 @@
           "prenoms1": "Louis Adrien",
           "nom2": "MATHON",
           "prenoms2": "Marie Virginie",
-          "notes": "RAVAUD ?"
+          "notes": ""
         },
         {
           "acte": 9,
@@ -770,7 +780,7 @@
     {
       "annee": 1872,
       "complet": false,
-      "url": "",
+      "url": "https://archives.ardeche.fr/ark:/39673/vta63b6ce2a3564169a/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-14",
       "mariages": [
