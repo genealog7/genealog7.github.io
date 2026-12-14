@@ -27,6 +27,13 @@ eleventyComputed:
 {%- endfor %}
 </div>
 
+<h3 id="blog">Blog</h3>
+<ul>
+{%- for a in collections.blog | reverse %}{% if loop.index <= 5 %}
+  <li><a href="{{ a.url | url }}">{{ a.data.titreArticle }}</a> <span class="discret">– {{ a.data.date | dateFr }}</span></li>
+{%- endif %}{% endfor %}
+</ul>
+
 <h3 id="sources">Sources</h3>
 <ul>
   <li>Les registres d'état civil numérisés par les <a href="https://archives.ardeche.fr/" target="_blank" rel="noopener">Archives départementales de l'Ardèche</a></li>

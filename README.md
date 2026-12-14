@@ -22,9 +22,22 @@ Application MVC (local, SQLite)  --Exporter vers Eleventy-->  src/_data/mariages
 | `/<commune>/mariages/` | `src/mariages.njk` : une page par fichier JSON de `src/_data/mariages/` |
 | `/recherche/` | `src/recherche.njk` + `src/js/recherche-page.js` : recherche dans toutes les communes (voir ci-dessous) |
 | `/recherche/index.json` | `src/recherche-index.njk` : index de tous les mariages, chargé par la page de recherche |
+| `/blog/` | `src/blog/index.njk` : liste des articles (collection `blog`) |
+| `/blog/<article>/` | un fichier `src/blog/<article>.njk` avec `tags: blog`, `titreArticle`, `date` (texte « AAAA-MM-JJ »), `resume` |
 
 Ajouter une commune = exporter son JSON : la page `/<slug>/mariages/` apparaît toute seule
 et la page d'accueil la liste automatiquement.
+
+## Blog
+
+Les articles sont des analyses des données, rédigées à la main. Le premier, `/blog/quand-se-marie-t-on/`, s'appuie sur des chiffres agrégés
+calculés une fois depuis la base de l'application (mariages 1863-1932, Saint-Andéol et Le Chambon réunis) et rangés dans
+`src/_data/analyses/saisons-mariages-20261214.json` (un fichier par étude, daté du jour où les chiffres ont été arrêtés). Ils ne se mettent **pas** à jour avec l'export des mariages : les JSON exportés ne couvrent pas
+toute la période (Saint-Andéol et Saint-Martial seulement à partir de 1903). Pour les actualiser, recalculer ce fichier.
+
+* `lib/graphiques.js` : graphiques SVG sans bibliothèque (colonnes, courbes, semaines, grille année × mois), couleurs par classes CSS (`.g-serie-0`…).
+* `lib/saisons.js` : assemble graphiques, légendes et nombres du texte ; `src/_data/saisons.js` l'expose au gabarit (`saisons`).
+* Pour un nouvel article : un fichier `.njk` dans `src/blog/` ; il apparaît tout seul dans la liste.
 
 ## Publication (GitHub Pages)
 

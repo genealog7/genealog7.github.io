@@ -1,0 +1,125 @@
+---
+layout: layout.njk
+tags: blog
+title: Quand se marie-t-on ? – Genealog7
+titreArticle: Quand se marie-t-on ?
+date: "2026-12-14"
+resume: "Février en tête, décembre et mars presque vides : 2 062 mariages de 1863 à 1932 racontent le calendrier de l'Église, les travaux des champs et les guerres."
+description: "Analyse de 2 062 mariages de 1863 à 1932 à Dornas, Saint-Martial et Saint-Andéol-de-Fourchades (Ardèche) : mois, Carême, Avent, guerres, jour de la semaine."
+permalink: /blog/quand-se-marie-t-on/
+---
+{%- set s = saisons -%}
+{%- set t = s.t -%}
+<article class="article">
+<p class="discret"><a href="{{ '/blog/' | url }}">Blog</a> · Publié le {{ date | dateFr }}</p>
+<h2>Quand se marie-t-on ?</h2>
+<p class="chapeau">Sur {{ t.total }} mariages célébrés de 1863 à 1932 à Dornas, Saint-Martial et Saint-Andéol-de-Fourchades (Le Chambon compris), {{ t.fevPct }}&nbsp;% tombent en février et {{ t.decPct }}&nbsp;% en décembre. Le calendrier de l'Église compte plus que celui des champs.</p>
+
+<section>
+<h3 id="mois">Un mariage sur quatre en février</h3>
+<p>Février concentre {{ t.fev }} mariages et janvier {{ t.janv }}. Mars ({{ t.mars }}) et décembre ({{ t.dec }}) sont presque vides, puis vient l'été. L'hiver, de décembre à février, regroupe à lui seul {{ t.hiverPct }}&nbsp;% des mariages.</p>
+<figure>
+  <div class="graphique-defilant">{{ s.svg.mois | safe }}</div>
+  <figcaption class="discret">Part des mariages de chaque mois. Les pointillés marquent ce que donnerait une répartition uniforme : 8,3&nbsp;% par mois.</figcaption>
+</figure>
+</section>
+
+<section>
+<h3 id="careme">Le Carême et l'Avent, portes closes</h3>
+<p>Entre le mercredi des Cendres et Pâques, {{ t.careme }} mariages seulement, alors que ces semaines couvrent {{ t.caremeCal }}&nbsp;% des jours de l'année. L'Avent compte {{ t.avent }} mariages pour {{ t.aventCal }}&nbsp;% des jours. Février est le dernier créneau avant le Carême : {{ t.fevAvantCendres }} mariages de février sur {{ t.fev }} précèdent les Cendres, et les 14 jours qui les précèdent rassemblent {{ t.quatorzePct }}&nbsp;% de tous les mariages.</p>
+<figure>
+  <div class="graphique-defilant">{{ s.svg.semaines | safe }}</div>
+  <figcaption class="discret">Chaque barre est une semaine comptée depuis le mercredi des Cendres, toutes années réunies. La zone grisée est le Carême.</figcaption>
+</figure>
+</section>
+
+<section>
+<h3 id="paques">Pâques déplace le pic</h3>
+<p>Quand les Cendres tombent tôt ({{ t.precoces }} années), janvier reçoit {{ t.paqJanvPrecoces }} mariages par an et février {{ t.paqFevPrecoces }}. Quand elles tombent tard ({{ t.tardives }} années), c'est {{ t.paqJanvTardives }} en janvier et {{ t.paqFevTardives }} en février. Avril suit le même jeu : {{ t.paqAvrPrecoces }} mariages par an après un Pâques précoce, {{ t.paqAvrTardives }} après un Pâques tardif.</p>
+<figure>
+  <ul class="legende">{% for l in s.legendes.paques %}<li><i class="g-cle {{ l.classe }}"></i>{{ l.nom }}</li>{% endfor %}</ul>
+  <div class="graphique-defilant">{{ s.svg.paques | safe }}</div>
+  <figcaption class="discret">Mariages par an, de janvier à mai, selon la date du mercredi des Cendres.</figcaption>
+</figure>
+</section>
+
+<section>
+<h3 id="lieux">Les trois lieux se ressemblent</h3>
+<p>Même profil partout. Seule l'ampleur du pic change : février pèse {{ t.fevDornas }}&nbsp;% à Dornas, {{ t.fevMartial }}&nbsp;% à Saint-Martial et {{ t.fevAndeol }}&nbsp;% à Saint-Andéol avec Le Chambon.</p>
+<figure>
+  <ul class="legende">{% for l in s.legendes.lieux %}<li><i class="g-cle {{ l.classe }}"></i>{{ l.nom }}</li>{% endfor %}</ul>
+  <div class="graphique-defilant">{{ s.svg.lieux | safe }}</div>
+  <figcaption class="discret">Part des mariages de chaque lieu tombant dans le mois.</figcaption>
+</figure>
+</section>
+
+<section>
+<h3 id="champs">L'été des travaux</h3>
+<p>Si l'on écarte les jours de Carême et d'Avent, un autre creux apparaît de juin à septembre : fenaison, moisson et estives sur le plateau. L'indice tombe à {{ t.libreJuin }} en juin, {{ t.libreJuil }} en juillet et {{ t.libreAout }} en août, contre {{ t.libreFev }} en février. Le froid ne gêne pas : l'hiver est la saison où l'on a le temps.</p>
+<figure>
+  <div class="graphique-defilant">{{ s.svg.libres | safe }}</div>
+  <figcaption class="discret">Mariages par jour disponible hors Carême et Avent, 100 étant la moyenne de l'année. Mars est omis : presque tous ses jours sont en Carême.</figcaption>
+</figure>
+</section>
+
+<section>
+<h3 id="annees">Les années : guerres et rattrapages</h3>
+<p>{{ t.n1870 }} mariages en 1870, puis {{ t.n1871 }} en 1871. La Grande Guerre les réduit à {{ t.n1914 }} en 1914 et {{ t.n1915 }} en 1915, puis le rattrapage donne {{ t.n1919 }} mariages en 1919 et {{ t.n1920 }} en 1920, plus du double de la moyenne.</p>
+<figure>
+  <div class="graphique-defilant">{{ s.svg.annees | safe }}</div>
+  <figcaption class="discret">Mariages de chaque année. Les années 1914 à 1918 sont en gris.</figcaption>
+</figure>
+<p>De 1913 à 1921, mois par mois : en 1914, {{ t.fev1914 }} mariages en février, puis aucun d'août à décembre. En janvier 1920, {{ t.janv1920 }} mariages d'un coup.</p>
+<figure>
+  <div class="graphique-defilant">{{ s.svg.guerre | safe }}</div>
+  <figcaption class="discret">Mariages par mois, de janvier (J) à décembre (D). Plus la case est foncée, plus il y a de mariages.</figcaption>
+</figure>
+</section>
+
+<section>
+<h3 id="evolution">Des habitudes qui changent</h3>
+<p>Février passe de {{ t.fevPeriode1 }}&nbsp;% des mariages en 1863-1882 à {{ t.fevPeriode4 }}&nbsp;% en 1919-1932. Décembre reprend vie : {{ t.decAvant }} mariages en 51 ans jusqu'en 1913, {{ t.decApres }} en 14 ans après 1919. Le Carême, lui, reste à 1 ou 2&nbsp;% à toutes les époques.</p>
+<div class="tableau">
+<table class="valeurs valeurs--large">
+  <thead><tr><th scope="col">Période</th><th scope="col">Mariages</th><th scope="col">Par an</th><th scope="col">Février</th><th scope="col">Décembre</th><th scope="col">En Carême</th><th scope="col">En Avent</th></tr></thead>
+  <tbody>
+  {%- for p in s.periodes %}
+    <tr><td>{{ p.periode }}</td><td>{{ p.mariages | nombre }}</td><td>{{ p.par_an | fr1 }}</td><td>{{ p.fevrier | pct1 }}</td><td>{{ p.decembre | pct1 }}</td><td>{{ p.careme }}</td><td>{{ p.avent }}</td></tr>
+  {%- endfor %}
+  </tbody>
+</table>
+</div>
+</section>
+
+<section>
+<h3 id="semaine">Et le jour de la semaine</h3>
+<p>Le mercredi domine jusqu'à la fin du XIXe siècle ({{ t.merc9397 }}&nbsp;% en 1893-1897), le lundi aussi au début ({{ t.lundi6367 }}&nbsp;% en 1863-1867). Le vendredi prend le relais vers 1898, puis le samedi monte à {{ t.sam2832 }}&nbsp;% en 1928-1932. Le dimanche disparaît presque ({{ t.dim2832 }}&nbsp;%).</p>
+<figure>
+  <ul class="legende">{% for l in s.legendes.jours %}<li><i class="g-cle {{ l.classe }}"></i>{{ l.nom }}</li>{% endfor %}</ul>
+  <div class="graphique-defilant">{{ s.svg.jours | safe }}</div>
+  <figcaption class="discret">Part des mariages célébrés chaque jour, par période de cinq ans (l'axe indique la première année). Mardi, jeudi et dimanche complètent à 100&nbsp;%.</figcaption>
+</figure>
+</section>
+
+<details>
+<summary>Méthode et limites</summary>
+<ul>
+  <li>Les dates sont celles de l'acte de mariage civil. Les actes viennent des registres d'état civil : voir la rubrique <a href="{{ '/' | url }}#sources">Sources</a> de l'accueil. Les {{ t.divorces }} divorces ne sont pas comptés.</li>
+  <li>Le Chambon est une commune créée en 1904 : ses mariages sont ajoutés à ceux de Saint-Andéol-de-Fourchades.</li>
+  <li>Carême : du mercredi des Cendres à la veille de Pâques. Avent : du premier dimanche de l'Avent à Noël. La date de Pâques est calculée selon le calendrier grégorien.</li>
+  <li>La répartition uniforme tient compte de la longueur des mois. L'indice « hors Carême et Avent » divise les mariages par le nombre de jours disponibles.</li>
+  <li>Environ 30 mariages par an pour l'ensemble : les petits écarts entre périodes sont fragiles, les grands sont nets.</li>
+  <li>Le lien avec la religion est une interprétation : la date civile suit celle de la cérémonie, que l'Église réglait.</li>
+</ul>
+<table class="valeurs valeurs--large">
+  <caption class="discret">Mariages par mois, 1863-1932</caption>
+  <thead><tr><th scope="col">Mois</th><th scope="col">Mariages</th><th scope="col">Part</th></tr></thead>
+  <tbody>
+  {%- for r in s.mois %}
+    <tr><td>{{ r.nom | capitalize }}</td><td>{{ r.total | nombre }}</td><td>{{ r.part | pct1 }}</td></tr>
+  {%- endfor %}
+  </tbody>
+</table>
+<p class="discret">Chiffres arrêtés au {{ s.misAJourLe | dateFr }}.</p>
+</details>
+</article>

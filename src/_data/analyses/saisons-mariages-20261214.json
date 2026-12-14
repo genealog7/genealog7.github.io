@@ -1,0 +1,1390 @@
+{
+ "mois": [
+  {
+   "mois": 1,
+   "nom": "janvier",
+   "abr": "janv.",
+   "total": 294,
+   "part": 14.3,
+   "attendu": 8.5,
+   "indice": 168,
+   "dornas": 11.6,
+   "andeol": 9.5,
+   "martial": 18.8
+  },
+  {
+   "mois": 2,
+   "nom": "février",
+   "abr": "févr.",
+   "total": 497,
+   "part": 24.1,
+   "attendu": 7.7,
+   "indice": 312,
+   "dornas": 19.8,
+   "andeol": 27.7,
+   "martial": 24.5
+  },
+  {
+   "mois": 3,
+   "nom": "mars",
+   "abr": "mars",
+   "total": 49,
+   "part": 2.4,
+   "attendu": 8.5,
+   "indice": 28,
+   "dornas": 0.7,
+   "andeol": 3.5,
+   "martial": 2.7
+  },
+  {
+   "mois": 4,
+   "nom": "avril",
+   "abr": "avr.",
+   "total": 199,
+   "part": 9.7,
+   "attendu": 8.2,
+   "indice": 117,
+   "dornas": 8.2,
+   "andeol": 11.2,
+   "martial": 9.6
+  },
+  {
+   "mois": 5,
+   "nom": "mai",
+   "abr": "mai",
+   "total": 215,
+   "part": 10.4,
+   "attendu": 8.5,
+   "indice": 123,
+   "dornas": 12.8,
+   "andeol": 8.1,
+   "martial": 10.4
+  },
+  {
+   "mois": 6,
+   "nom": "juin",
+   "abr": "juin",
+   "total": 117,
+   "part": 5.7,
+   "attendu": 8.2,
+   "indice": 69,
+   "dornas": 8.5,
+   "andeol": 5.1,
+   "martial": 4.3
+  },
+  {
+   "mois": 7,
+   "nom": "juillet",
+   "abr": "juil.",
+   "total": 92,
+   "part": 4.5,
+   "attendu": 8.5,
+   "indice": 53,
+   "dornas": 6.0,
+   "andeol": 4.2,
+   "martial": 3.7
+  },
+  {
+   "mois": 8,
+   "nom": "août",
+   "abr": "août",
+   "total": 80,
+   "part": 3.9,
+   "attendu": 8.5,
+   "indice": 46,
+   "dornas": 5.2,
+   "andeol": 3.9,
+   "martial": 3.1
+  },
+  {
+   "mois": 9,
+   "nom": "septembre",
+   "abr": "sept.",
+   "total": 129,
+   "part": 6.3,
+   "attendu": 8.2,
+   "indice": 76,
+   "dornas": 7.8,
+   "andeol": 6.3,
+   "martial": 5.3
+  },
+  {
+   "mois": 10,
+   "nom": "octobre",
+   "abr": "oct.",
+   "total": 169,
+   "part": 8.2,
+   "attendu": 8.5,
+   "indice": 97,
+   "dornas": 10.3,
+   "andeol": 7.4,
+   "martial": 7.4
+  },
+  {
+   "mois": 11,
+   "nom": "novembre",
+   "abr": "nov.",
+   "total": 196,
+   "part": 9.5,
+   "attendu": 8.2,
+   "indice": 116,
+   "dornas": 8.4,
+   "andeol": 11.4,
+   "martial": 9.0
+  },
+  {
+   "mois": 12,
+   "nom": "décembre",
+   "abr": "déc.",
+   "total": 25,
+   "part": 1.2,
+   "attendu": 8.5,
+   "indice": 14,
+   "dornas": 0.7,
+   "andeol": 1.8,
+   "martial": 1.2
+  }
+ ],
+ "semaines": [
+  {
+   "semaine": -9,
+   "n": 5
+  },
+  {
+   "semaine": -8,
+   "n": 6
+  },
+  {
+   "semaine": -7,
+   "n": 31
+  },
+  {
+   "semaine": -6,
+   "n": 42
+  },
+  {
+   "semaine": -5,
+   "n": 65
+  },
+  {
+   "semaine": -4,
+   "n": 81
+  },
+  {
+   "semaine": -3,
+   "n": 112
+  },
+  {
+   "semaine": -2,
+   "n": 188
+  },
+  {
+   "semaine": -1,
+   "n": 279
+  },
+  {
+   "semaine": 0,
+   "n": 8
+  },
+  {
+   "semaine": 1,
+   "n": 3
+  },
+  {
+   "semaine": 2,
+   "n": 9
+  },
+  {
+   "semaine": 3,
+   "n": 8
+  },
+  {
+   "semaine": 4,
+   "n": 1
+  },
+  {
+   "semaine": 5,
+   "n": 3
+  },
+  {
+   "semaine": 6,
+   "n": 6
+  },
+  {
+   "semaine": 7,
+   "n": 55
+  },
+  {
+   "semaine": 8,
+   "n": 75
+  },
+  {
+   "semaine": 9,
+   "n": 71
+  },
+  {
+   "semaine": 10,
+   "n": 64
+  },
+  {
+   "semaine": 11,
+   "n": 53
+  },
+  {
+   "semaine": 12,
+   "n": 32
+  }
+ ],
+ "paques": [
+  {
+   "mois": 1,
+   "nom": "janv.",
+   "precoces": 6.9,
+   "moyennes": 3.8,
+   "tardives": 3.2
+  },
+  {
+   "mois": 2,
+   "nom": "févr.",
+   "precoces": 4.3,
+   "moyennes": 7.1,
+   "tardives": 8.7
+  },
+  {
+   "mois": 3,
+   "nom": "mars",
+   "precoces": 0.1,
+   "moyennes": 0.3,
+   "tardives": 1.4
+  },
+  {
+   "mois": 4,
+   "nom": "avr.",
+   "precoces": 4.5,
+   "moyennes": 3.3,
+   "tardives": 1.4
+  },
+  {
+   "mois": 5,
+   "nom": "mai",
+   "precoces": 2.3,
+   "moyennes": 3.1,
+   "tardives": 3.5
+  }
+ ],
+ "libres": [
+  {
+   "mois": 1,
+   "nom": "janv.",
+   "indice": 138
+  },
+  {
+   "mois": 2,
+   "nom": "févr.",
+   "indice": 362
+  },
+  {
+   "mois": 4,
+   "nom": "avr.",
+   "indice": 131
+  },
+  {
+   "mois": 5,
+   "nom": "mai",
+   "indice": 101
+  },
+  {
+   "mois": 6,
+   "nom": "juin",
+   "indice": 57
+  },
+  {
+   "mois": 7,
+   "nom": "juil.",
+   "indice": 43
+  },
+  {
+   "mois": 8,
+   "nom": "août",
+   "indice": 38
+  },
+  {
+   "mois": 9,
+   "nom": "sept.",
+   "indice": 63
+  },
+  {
+   "mois": 10,
+   "nom": "oct.",
+   "indice": 79
+  },
+  {
+   "mois": 11,
+   "nom": "nov.",
+   "indice": 99
+  },
+  {
+   "mois": 12,
+   "nom": "déc.",
+   "indice": 27
+  }
+ ],
+ "annees": [
+  {
+   "annee": 1863,
+   "n": 23
+  },
+  {
+   "annee": 1864,
+   "n": 32
+  },
+  {
+   "annee": 1865,
+   "n": 42
+  },
+  {
+   "annee": 1866,
+   "n": 36
+  },
+  {
+   "annee": 1867,
+   "n": 28
+  },
+  {
+   "annee": 1868,
+   "n": 32
+  },
+  {
+   "annee": 1869,
+   "n": 42
+  },
+  {
+   "annee": 1870,
+   "n": 21
+  },
+  {
+   "annee": 1871,
+   "n": 43
+  },
+  {
+   "annee": 1872,
+   "n": 40
+  },
+  {
+   "annee": 1873,
+   "n": 30
+  },
+  {
+   "annee": 1874,
+   "n": 32
+  },
+  {
+   "annee": 1875,
+   "n": 39
+  },
+  {
+   "annee": 1876,
+   "n": 43
+  },
+  {
+   "annee": 1877,
+   "n": 38
+  },
+  {
+   "annee": 1878,
+   "n": 25
+  },
+  {
+   "annee": 1879,
+   "n": 28
+  },
+  {
+   "annee": 1880,
+   "n": 29
+  },
+  {
+   "annee": 1881,
+   "n": 31
+  },
+  {
+   "annee": 1882,
+   "n": 29
+  },
+  {
+   "annee": 1883,
+   "n": 33
+  },
+  {
+   "annee": 1884,
+   "n": 37
+  },
+  {
+   "annee": 1885,
+   "n": 26
+  },
+  {
+   "annee": 1886,
+   "n": 42
+  },
+  {
+   "annee": 1887,
+   "n": 28
+  },
+  {
+   "annee": 1888,
+   "n": 35
+  },
+  {
+   "annee": 1889,
+   "n": 33
+  },
+  {
+   "annee": 1890,
+   "n": 27
+  },
+  {
+   "annee": 1891,
+   "n": 24
+  },
+  {
+   "annee": 1892,
+   "n": 40
+  },
+  {
+   "annee": 1893,
+   "n": 27
+  },
+  {
+   "annee": 1894,
+   "n": 34
+  },
+  {
+   "annee": 1895,
+   "n": 28
+  },
+  {
+   "annee": 1896,
+   "n": 30
+  },
+  {
+   "annee": 1897,
+   "n": 26
+  },
+  {
+   "annee": 1898,
+   "n": 29
+  },
+  {
+   "annee": 1899,
+   "n": 25
+  },
+  {
+   "annee": 1900,
+   "n": 27
+  },
+  {
+   "annee": 1901,
+   "n": 25
+  },
+  {
+   "annee": 1902,
+   "n": 36
+  },
+  {
+   "annee": 1903,
+   "n": 32
+  },
+  {
+   "annee": 1904,
+   "n": 31
+  },
+  {
+   "annee": 1905,
+   "n": 40
+  },
+  {
+   "annee": 1906,
+   "n": 22
+  },
+  {
+   "annee": 1907,
+   "n": 25
+  },
+  {
+   "annee": 1908,
+   "n": 32
+  },
+  {
+   "annee": 1909,
+   "n": 22
+  },
+  {
+   "annee": 1910,
+   "n": 24
+  },
+  {
+   "annee": 1911,
+   "n": 24
+  },
+  {
+   "annee": 1912,
+   "n": 28
+  },
+  {
+   "annee": 1913,
+   "n": 21
+  },
+  {
+   "annee": 1914,
+   "n": 16
+  },
+  {
+   "annee": 1915,
+   "n": 2
+  },
+  {
+   "annee": 1916,
+   "n": 5
+  },
+  {
+   "annee": 1917,
+   "n": 7
+  },
+  {
+   "annee": 1918,
+   "n": 18
+  },
+  {
+   "annee": 1919,
+   "n": 44
+  },
+  {
+   "annee": 1920,
+   "n": 72
+  },
+  {
+   "annee": 1921,
+   "n": 36
+  },
+  {
+   "annee": 1922,
+   "n": 32
+  },
+  {
+   "annee": 1923,
+   "n": 29
+  },
+  {
+   "annee": 1924,
+   "n": 28
+  },
+  {
+   "annee": 1925,
+   "n": 23
+  },
+  {
+   "annee": 1926,
+   "n": 36
+  },
+  {
+   "annee": 1927,
+   "n": 29
+  },
+  {
+   "annee": 1928,
+   "n": 23
+  },
+  {
+   "annee": 1929,
+   "n": 27
+  },
+  {
+   "annee": 1930,
+   "n": 21
+  },
+  {
+   "annee": 1931,
+   "n": 16
+  },
+  {
+   "annee": 1932,
+   "n": 22
+  }
+ ],
+ "guerre": [
+  {
+   "annee": 1913,
+   "mois": 1,
+   "n": 5
+  },
+  {
+   "annee": 1913,
+   "mois": 2,
+   "n": 0
+  },
+  {
+   "annee": 1913,
+   "mois": 3,
+   "n": 0
+  },
+  {
+   "annee": 1913,
+   "mois": 4,
+   "n": 4
+  },
+  {
+   "annee": 1913,
+   "mois": 5,
+   "n": 3
+  },
+  {
+   "annee": 1913,
+   "mois": 6,
+   "n": 0
+  },
+  {
+   "annee": 1913,
+   "mois": 7,
+   "n": 0
+  },
+  {
+   "annee": 1913,
+   "mois": 8,
+   "n": 1
+  },
+  {
+   "annee": 1913,
+   "mois": 9,
+   "n": 2
+  },
+  {
+   "annee": 1913,
+   "mois": 10,
+   "n": 3
+  },
+  {
+   "annee": 1913,
+   "mois": 11,
+   "n": 3
+  },
+  {
+   "annee": 1913,
+   "mois": 12,
+   "n": 0
+  },
+  {
+   "annee": 1914,
+   "mois": 1,
+   "n": 2
+  },
+  {
+   "annee": 1914,
+   "mois": 2,
+   "n": 8
+  },
+  {
+   "annee": 1914,
+   "mois": 3,
+   "n": 1
+  },
+  {
+   "annee": 1914,
+   "mois": 4,
+   "n": 1
+  },
+  {
+   "annee": 1914,
+   "mois": 5,
+   "n": 2
+  },
+  {
+   "annee": 1914,
+   "mois": 6,
+   "n": 1
+  },
+  {
+   "annee": 1914,
+   "mois": 7,
+   "n": 1
+  },
+  {
+   "annee": 1914,
+   "mois": 8,
+   "n": 0
+  },
+  {
+   "annee": 1914,
+   "mois": 9,
+   "n": 0
+  },
+  {
+   "annee": 1914,
+   "mois": 10,
+   "n": 0
+  },
+  {
+   "annee": 1914,
+   "mois": 11,
+   "n": 0
+  },
+  {
+   "annee": 1914,
+   "mois": 12,
+   "n": 0
+  },
+  {
+   "annee": 1915,
+   "mois": 1,
+   "n": 0
+  },
+  {
+   "annee": 1915,
+   "mois": 2,
+   "n": 0
+  },
+  {
+   "annee": 1915,
+   "mois": 3,
+   "n": 0
+  },
+  {
+   "annee": 1915,
+   "mois": 4,
+   "n": 0
+  },
+  {
+   "annee": 1915,
+   "mois": 5,
+   "n": 0
+  },
+  {
+   "annee": 1915,
+   "mois": 6,
+   "n": 0
+  },
+  {
+   "annee": 1915,
+   "mois": 7,
+   "n": 0
+  },
+  {
+   "annee": 1915,
+   "mois": 8,
+   "n": 1
+  },
+  {
+   "annee": 1915,
+   "mois": 9,
+   "n": 1
+  },
+  {
+   "annee": 1915,
+   "mois": 10,
+   "n": 0
+  },
+  {
+   "annee": 1915,
+   "mois": 11,
+   "n": 0
+  },
+  {
+   "annee": 1915,
+   "mois": 12,
+   "n": 0
+  },
+  {
+   "annee": 1916,
+   "mois": 1,
+   "n": 1
+  },
+  {
+   "annee": 1916,
+   "mois": 2,
+   "n": 0
+  },
+  {
+   "annee": 1916,
+   "mois": 3,
+   "n": 0
+  },
+  {
+   "annee": 1916,
+   "mois": 4,
+   "n": 1
+  },
+  {
+   "annee": 1916,
+   "mois": 5,
+   "n": 0
+  },
+  {
+   "annee": 1916,
+   "mois": 6,
+   "n": 0
+  },
+  {
+   "annee": 1916,
+   "mois": 7,
+   "n": 0
+  },
+  {
+   "annee": 1916,
+   "mois": 8,
+   "n": 0
+  },
+  {
+   "annee": 1916,
+   "mois": 9,
+   "n": 0
+  },
+  {
+   "annee": 1916,
+   "mois": 10,
+   "n": 1
+  },
+  {
+   "annee": 1916,
+   "mois": 11,
+   "n": 1
+  },
+  {
+   "annee": 1916,
+   "mois": 12,
+   "n": 1
+  },
+  {
+   "annee": 1917,
+   "mois": 1,
+   "n": 1
+  },
+  {
+   "annee": 1917,
+   "mois": 2,
+   "n": 0
+  },
+  {
+   "annee": 1917,
+   "mois": 3,
+   "n": 1
+  },
+  {
+   "annee": 1917,
+   "mois": 4,
+   "n": 0
+  },
+  {
+   "annee": 1917,
+   "mois": 5,
+   "n": 2
+  },
+  {
+   "annee": 1917,
+   "mois": 6,
+   "n": 0
+  },
+  {
+   "annee": 1917,
+   "mois": 7,
+   "n": 0
+  },
+  {
+   "annee": 1917,
+   "mois": 8,
+   "n": 0
+  },
+  {
+   "annee": 1917,
+   "mois": 9,
+   "n": 1
+  },
+  {
+   "annee": 1917,
+   "mois": 10,
+   "n": 0
+  },
+  {
+   "annee": 1917,
+   "mois": 11,
+   "n": 2
+  },
+  {
+   "annee": 1917,
+   "mois": 12,
+   "n": 0
+  },
+  {
+   "annee": 1918,
+   "mois": 1,
+   "n": 1
+  },
+  {
+   "annee": 1918,
+   "mois": 2,
+   "n": 2
+  },
+  {
+   "annee": 1918,
+   "mois": 3,
+   "n": 0
+  },
+  {
+   "annee": 1918,
+   "mois": 4,
+   "n": 2
+  },
+  {
+   "annee": 1918,
+   "mois": 5,
+   "n": 1
+  },
+  {
+   "annee": 1918,
+   "mois": 6,
+   "n": 2
+  },
+  {
+   "annee": 1918,
+   "mois": 7,
+   "n": 2
+  },
+  {
+   "annee": 1918,
+   "mois": 8,
+   "n": 2
+  },
+  {
+   "annee": 1918,
+   "mois": 9,
+   "n": 1
+  },
+  {
+   "annee": 1918,
+   "mois": 10,
+   "n": 2
+  },
+  {
+   "annee": 1918,
+   "mois": 11,
+   "n": 3
+  },
+  {
+   "annee": 1918,
+   "mois": 12,
+   "n": 0
+  },
+  {
+   "annee": 1919,
+   "mois": 1,
+   "n": 2
+  },
+  {
+   "annee": 1919,
+   "mois": 2,
+   "n": 3
+  },
+  {
+   "annee": 1919,
+   "mois": 3,
+   "n": 2
+  },
+  {
+   "annee": 1919,
+   "mois": 4,
+   "n": 0
+  },
+  {
+   "annee": 1919,
+   "mois": 5,
+   "n": 2
+  },
+  {
+   "annee": 1919,
+   "mois": 6,
+   "n": 4
+  },
+  {
+   "annee": 1919,
+   "mois": 7,
+   "n": 1
+  },
+  {
+   "annee": 1919,
+   "mois": 8,
+   "n": 4
+  },
+  {
+   "annee": 1919,
+   "mois": 9,
+   "n": 3
+  },
+  {
+   "annee": 1919,
+   "mois": 10,
+   "n": 14
+  },
+  {
+   "annee": 1919,
+   "mois": 11,
+   "n": 7
+  },
+  {
+   "annee": 1919,
+   "mois": 12,
+   "n": 2
+  },
+  {
+   "annee": 1920,
+   "mois": 1,
+   "n": 19
+  },
+  {
+   "annee": 1920,
+   "mois": 2,
+   "n": 11
+  },
+  {
+   "annee": 1920,
+   "mois": 3,
+   "n": 0
+  },
+  {
+   "annee": 1920,
+   "mois": 4,
+   "n": 6
+  },
+  {
+   "annee": 1920,
+   "mois": 5,
+   "n": 7
+  },
+  {
+   "annee": 1920,
+   "mois": 6,
+   "n": 5
+  },
+  {
+   "annee": 1920,
+   "mois": 7,
+   "n": 3
+  },
+  {
+   "annee": 1920,
+   "mois": 8,
+   "n": 4
+  },
+  {
+   "annee": 1920,
+   "mois": 9,
+   "n": 6
+  },
+  {
+   "annee": 1920,
+   "mois": 10,
+   "n": 3
+  },
+  {
+   "annee": 1920,
+   "mois": 11,
+   "n": 7
+  },
+  {
+   "annee": 1920,
+   "mois": 12,
+   "n": 1
+  },
+  {
+   "annee": 1921,
+   "mois": 1,
+   "n": 7
+  },
+  {
+   "annee": 1921,
+   "mois": 2,
+   "n": 1
+  },
+  {
+   "annee": 1921,
+   "mois": 3,
+   "n": 0
+  },
+  {
+   "annee": 1921,
+   "mois": 4,
+   "n": 7
+  },
+  {
+   "annee": 1921,
+   "mois": 5,
+   "n": 3
+  },
+  {
+   "annee": 1921,
+   "mois": 6,
+   "n": 5
+  },
+  {
+   "annee": 1921,
+   "mois": 7,
+   "n": 3
+  },
+  {
+   "annee": 1921,
+   "mois": 8,
+   "n": 2
+  },
+  {
+   "annee": 1921,
+   "mois": 9,
+   "n": 2
+  },
+  {
+   "annee": 1921,
+   "mois": 10,
+   "n": 2
+  },
+  {
+   "annee": 1921,
+   "mois": 11,
+   "n": 4
+  },
+  {
+   "annee": 1921,
+   "mois": 12,
+   "n": 0
+  }
+ ],
+ "periodes": [
+  {
+   "periode": "1863-1882",
+   "mariages": 663,
+   "par_an": 33.1,
+   "fevrier": 27.5,
+   "decembre": 0.9,
+   "careme": 10,
+   "avent": 5
+  },
+  {
+   "periode": "1883-1902",
+   "mariages": 612,
+   "par_an": 30.6,
+   "fevrier": 27.8,
+   "decembre": 0.3,
+   "careme": 5,
+   "avent": 1
+  },
+  {
+   "periode": "1903-1913",
+   "mariages": 301,
+   "par_an": 27.4,
+   "fevrier": 21.6,
+   "decembre": 1.0,
+   "careme": 6,
+   "avent": 3
+  },
+  {
+   "periode": "1919-1932",
+   "mariages": 438,
+   "par_an": 31.3,
+   "fevrier": 16.0,
+   "decembre": 3.0,
+   "careme": 8,
+   "avent": 5
+  }
+ ],
+ "jours": [
+  {
+   "periode": "1863-67",
+   "mariages": 161,
+   "lundi": 28,
+   "mardi": 10,
+   "mercredi": 26,
+   "jeudi": 15,
+   "vendredi": 2,
+   "samedi": 2,
+   "dimanche": 16
+  },
+  {
+   "periode": "1868-72",
+   "mariages": 178,
+   "lundi": 26,
+   "mardi": 16,
+   "mercredi": 25,
+   "jeudi": 13,
+   "vendredi": 8,
+   "samedi": 4,
+   "dimanche": 8
+  },
+  {
+   "periode": "1873-77",
+   "mariages": 182,
+   "lundi": 21,
+   "mardi": 15,
+   "mercredi": 33,
+   "jeudi": 12,
+   "vendredi": 7,
+   "samedi": 2,
+   "dimanche": 10
+  },
+  {
+   "periode": "1878-82",
+   "mariages": 142,
+   "lundi": 18,
+   "mardi": 11,
+   "mercredi": 31,
+   "jeudi": 15,
+   "vendredi": 14,
+   "samedi": 6,
+   "dimanche": 5
+  },
+  {
+   "periode": "1883-87",
+   "mariages": 166,
+   "lundi": 17,
+   "mardi": 5,
+   "mercredi": 37,
+   "jeudi": 14,
+   "vendredi": 13,
+   "samedi": 5,
+   "dimanche": 7
+  },
+  {
+   "periode": "1888-92",
+   "mariages": 159,
+   "lundi": 16,
+   "mardi": 8,
+   "mercredi": 34,
+   "jeudi": 14,
+   "vendredi": 16,
+   "samedi": 3,
+   "dimanche": 9
+  },
+  {
+   "periode": "1893-97",
+   "mariages": 145,
+   "lundi": 6,
+   "mardi": 1,
+   "mercredi": 43,
+   "jeudi": 17,
+   "vendredi": 21,
+   "samedi": 7,
+   "dimanche": 6
+  },
+  {
+   "periode": "1898-02",
+   "mariages": 142,
+   "lundi": 10,
+   "mardi": 1,
+   "mercredi": 26,
+   "jeudi": 16,
+   "vendredi": 32,
+   "samedi": 11,
+   "dimanche": 4
+  },
+  {
+   "periode": "1903-07",
+   "mariages": 150,
+   "lundi": 6,
+   "mardi": 3,
+   "mercredi": 27,
+   "jeudi": 13,
+   "vendredi": 30,
+   "samedi": 17,
+   "dimanche": 4
+  },
+  {
+   "periode": "1908-12",
+   "mariages": 130,
+   "lundi": 15,
+   "mardi": 8,
+   "mercredi": 17,
+   "jeudi": 14,
+   "vendredi": 34,
+   "samedi": 11,
+   "dimanche": 2
+  },
+  {
+   "periode": "1913-17",
+   "mariages": 51,
+   "lundi": 4,
+   "mardi": 16,
+   "mercredi": 18,
+   "jeudi": 24,
+   "vendredi": 22,
+   "samedi": 18,
+   "dimanche": 0
+  },
+  {
+   "periode": "1918-22",
+   "mariages": 202,
+   "lundi": 10,
+   "mardi": 7,
+   "mercredi": 14,
+   "jeudi": 13,
+   "vendredi": 36,
+   "samedi": 17,
+   "dimanche": 2
+  },
+  {
+   "periode": "1923-27",
+   "mariages": 145,
+   "lundi": 14,
+   "mardi": 8,
+   "mercredi": 8,
+   "jeudi": 15,
+   "vendredi": 30,
+   "samedi": 24,
+   "dimanche": 0
+  },
+  {
+   "periode": "1928-32",
+   "mariages": 109,
+   "lundi": 10,
+   "mardi": 15,
+   "mercredi": 10,
+   "jeudi": 12,
+   "vendredi": 21,
+   "samedi": 31,
+   "dimanche": 1
+  }
+ ],
+ "chiffres": {
+  "total": 2062,
+  "divorces": 6,
+  "dornas": 562,
+  "andeol": 570,
+  "martial": 930,
+  "fevrier": 497,
+  "fevrier_part": 24.1,
+  "decembre": 25,
+  "decembre_part": 1.2,
+  "mars": 49,
+  "janvier": 294,
+  "careme": 32,
+  "careme_part": 1.6,
+  "careme_cal": 12.6,
+  "avent": 15,
+  "avent_part": 0.7,
+  "avent_cal": 7.1,
+  "fev_avant_cendres": 489,
+  "quatorze_jours": 467,
+  "quatorze_part": 22.6,
+  "hiver": 816,
+  "hiver_part": 39.6,
+  "annees_precoces": 15,
+  "annees_tardives": 26,
+  "n1914": 16,
+  "n1915": 2,
+  "n1916": 5,
+  "n1917": 7,
+  "n1918": 18,
+  "n1919": 44,
+  "n1920": 72,
+  "n1870": 21,
+  "n1871": 43,
+  "dec_avant_1914": 11,
+  "dec_apres_1919": 13,
+  "fev1914": 8,
+  "janv1920": 19
+ },
+ "misAJourLe": "2026-12-14"
+}

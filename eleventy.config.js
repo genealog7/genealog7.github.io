@@ -1,4 +1,5 @@
 import { indexRecherche } from "./lib/index-recherche.js";
+import { fr1, pct1 } from "./lib/graphiques.js";
 import { aLieu, analyser, communes, dateFr, lienActe, graphiqueDecennal, nombre } from "./lib/mariages.js";
 
 export default function (eleventyConfig) {
@@ -14,6 +15,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("lienActe", lienActe);
   eleventyConfig.addFilter("graphiqueDecennal", graphiqueDecennal);
   eleventyConfig.addFilter("indexRecherche", indexRecherche);
+  // Blog : nombres au format français (graphiques SVG : lib/graphiques.js, article : lib/saisons.js)
+  eleventyConfig.addFilter("fr1", fr1);
+  eleventyConfig.addFilter("pct1", pct1);
 
   eleventyConfig.addWatchTarget("lib/");
 

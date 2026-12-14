@@ -1,0 +1,18 @@
+---
+layout: layout.njk
+title: Blog – Genealog7
+description: Analyses tirées des actes d'état civil relevés dans les communes de l'Ardèche.
+permalink: /blog/
+---
+<h2>Blog</h2>
+<p>Ce que racontent les actes une fois comptés : saisons, guerres, habitudes d'une époque.</p>
+
+<ul class="articles">
+{%- for a in collections.blog | reverse %}
+  <li>
+    <a href="{{ a.url | url }}">{{ a.data.titreArticle }}</a>
+    <span class="discret">Publié le {{ a.data.date | dateFr }}</span>
+    <p>{{ a.data.resume }}</p>
+  </li>
+{%- endfor %}
+</ul>
