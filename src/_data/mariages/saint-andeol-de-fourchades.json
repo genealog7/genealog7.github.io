@@ -4,7 +4,7 @@
     "nom": "Saint-Andéol-de-Fourchades",
     "slug": "saint-andeol-de-fourchades"
   },
-  "misAJourLe": "2026-12-18",
+  "misAJourLe": "2026-12-19",
   "registres": [
     {
       "annee": 1823,
@@ -1020,7 +1020,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtae047d8e2103dac3a/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-17",
+      "modifieLe": "2026-12-19",
       "mariages": [
         {
           "acte": 1,
@@ -1100,7 +1100,7 @@
           "prenoms1": "Joseph",
           "nom2": "FAURE",
           "prenoms2": "Françoise",
-          "notes": "Lui dit MOULIN"
+          "notes": "Dit MOULIN"
         },
         {
           "acte": 9,

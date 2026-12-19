@@ -4,7 +4,7 @@
     "nom": "Dornas",
     "slug": "dornas"
   },
-  "misAJourLe": "2026-12-13",
+  "misAJourLe": "2026-12-19",
   "registres": [
     {
       "annee": 1803,
@@ -6799,7 +6799,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta27d36b80c9576545/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-10",
+      "modifieLe": "2026-12-19",
       "mariages": [
         {
           "acte": 1,
@@ -6829,7 +6829,7 @@
           "prenoms1": "Claude Henry Célestin",
           "nom2": "PARIS",
           "prenoms2": "Marie Victorine Justine",
-          "notes": "Henri ?"
+          "notes": ""
         },
         {
           "acte": 4,
@@ -6889,7 +6889,7 @@
           "prenoms1": "Jean Louis Pierre",
           "nom2": "DEFOUR",
           "prenoms2": "Marie Justine Rosalie",
-          "notes": "Hilaire ?"
+          "notes": ""
         },
         {
           "acte": 10,
@@ -8904,7 +8904,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1088085/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-12",
+      "modifieLe": "2026-12-19",
       "mariages": [
         {
           "acte": 1,
@@ -8944,7 +8944,7 @@
           "prenoms1": "Jean François Régis",
           "nom2": "ROMÉAS",
           "prenoms2": "Justine",
-          "notes": "Suit le 30 avril => 5 mai ?"
+          "notes": "Après 30/04 => 5 mai ?"
         },
         {
           "acte": 5,

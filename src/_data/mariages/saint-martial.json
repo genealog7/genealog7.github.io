@@ -11,7 +11,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtab5cb51abdff06379/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-17",
+      "modifieLe": "2026-12-19",
       "mariages": [
         {
           "acte": 1,
@@ -21,7 +21,7 @@
           "prenoms1": "Jean Pierre",
           "nom2": "VEY",
           "prenoms2": "Marie Rose",
-          "notes": "Tout relu, 4 noms à vérifier"
+          "notes": ""
         },
         {
           "acte": 2,
@@ -1402,7 +1402,7 @@
     {
       "annee": 1850,
       "complet": true,
-      "url": "https://archives.ardeche.fr/archive/resultats/etatcivil/n:96?RECH_comm=%22Saint-Martial+%28commune+%3B+Ard%C3%A8che%2C+France%29%22&RECH_doc=EC&RECH_acte2=%2Aariage%2A&RECH_unitdate_debut=1850&RECH_unitdate_fin=1850&type=etatcivil",
+      "url": "https://archives.ardeche.fr/ark:/39673/vta105761e9af4b8295/daogrp/0/1/",
       "notes": "",
       "modifieLe": "2026-12-19",
       "mariages": [
@@ -2595,9 +2595,9 @@
     {
       "annee": 1857,
       "complet": true,
-      "url": "https://archives.ardeche.fr/ark:/39673/vtae06e0da1036236e1/manifeste",
+      "url": "https://archives.ardeche.fr/ark:/39673/vtae06e0da1036236e1/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-16",
+      "modifieLe": "2026-12-19",
       "mariages": [
         {
           "acte": 1,
@@ -6354,7 +6354,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta02dad2e00427b999/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-15",
+      "modifieLe": "2026-12-19",
       "mariages": [
         {
           "acte": 1,
@@ -6504,7 +6504,7 @@
           "prenoms1": "Hélie Séraphin",
           "nom2": "CHANUT",
           "prenoms2": "Marie Judith",
-          "notes": "Henri ?"
+          "notes": ""
         }
       ]
     },
@@ -6513,7 +6513,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta348e31188d97fbc5/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-15",
+      "modifieLe": "2026-12-19",
       "mariages": [
         {
           "acte": 1,
@@ -6543,7 +6543,7 @@
           "prenoms1": "Philippe Arcenne",
           "nom2": "COURTY",
           "prenoms2": "Marie Agathe",
-          "notes": "Arsène ?"
+          "notes": ""
         },
         {
           "acte": 4,
@@ -6811,7 +6811,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtaa9557a2af82c582f/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-14",
+      "modifieLe": "2026-12-19",
       "mariages": [
         {
           "acte": 1,
@@ -6871,7 +6871,7 @@
           "prenoms1": "Louis",
           "nom2": "CORTIAL",
           "prenoms2": "Marie Octavie",
-          "notes": "Ou Courtial"
+          "notes": ""
         },
         {
           "acte": 7,
