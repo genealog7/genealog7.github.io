@@ -7,6 +7,771 @@
   "misAJourLe": "2026-12-19",
   "registres": [
     {
+      "annee": 1838,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta4fe34c2916e455cf/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-19",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1838-02-13",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Antoine",
+          "nom2": "CHANEAC",
+          "prenoms2": "Anne Marie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1838-02-16",
+          "nom1": "CHASTANIER",
+          "prenoms1": "Louis",
+          "nom2": "VAREAUD",
+          "prenoms2": "Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1838-02-17",
+          "nom1": "REYNAUD",
+          "prenoms1": "Jean Etienne",
+          "nom2": "CHARE",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1838-02-17",
+          "nom1": "MARION",
+          "prenoms1": "Jean Pierre",
+          "nom2": "NURY",
+          "prenoms2": "Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1838-02-18",
+          "nom1": "FARGIER",
+          "prenoms1": "Jean Claude",
+          "nom2": "ROCHE",
+          "prenoms2": "Victoire Marie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1838-02-19",
+          "nom1": "CHENEBERT",
+          "prenoms1": "François",
+          "nom2": "CARLE",
+          "prenoms2": "Thérèse",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1838-02-21",
+          "nom1": "CHANUT",
+          "prenoms1": "Jean Baptiste",
+          "nom2": "BLANCHARD",
+          "prenoms2": "Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1838-02-21",
+          "nom1": "SAUZON",
+          "prenoms1": "Jean Louis",
+          "nom2": "ALIROL",
+          "prenoms2": "Marie Anne",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1838-02-22",
+          "nom1": "REY",
+          "prenoms1": "Jean Antoine",
+          "nom2": "SAUZON",
+          "prenoms2": "Marie Magdelaine",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1838-02-26",
+          "nom1": "VIGNE",
+          "prenoms1": "Jean Antoine",
+          "nom2": "BOUCHET",
+          "prenoms2": "Marianne Rose",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1838-02-27",
+          "nom1": "DUCHAMPS",
+          "prenoms1": "Jean Jacques",
+          "nom2": "ALLYEAUD",
+          "prenoms2": "Catherine",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1838-04-30",
+          "nom1": "FAURE",
+          "prenoms1": "Jean Antoine",
+          "nom2": "CHARE",
+          "prenoms2": "Rose",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1838-05-31",
+          "nom1": "CHENEBERT",
+          "prenoms1": "Jean Antoine",
+          "nom2": "RANCHON",
+          "prenoms2": "Anne Marie",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 15,
+          "date": "1838-07-01",
+          "nom1": "CARLE",
+          "prenoms1": "Jean Antoine",
+          "nom2": "CHARRE",
+          "prenoms2": "Rose",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 16,
+          "date": "1838-10-21",
+          "nom1": "DALLARD",
+          "prenoms1": "Jean Louis Victor",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 17,
+          "date": "1838-10-25",
+          "nom1": "ROBIN",
+          "prenoms1": "Joseph Louis Alexandre",
+          "nom2": "BRIOUDE",
+          "prenoms2": "Françoise",
+          "notes": ""
+        },
+        {
+          "acte": 17,
+          "scan": 18,
+          "date": "1838-11-27",
+          "nom1": "CHARE",
+          "prenoms1": "Jacques",
+          "nom2": "CHAUSSINAND",
+          "prenoms2": "Marie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1839,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtaa56470352da28032/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-19",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1839-01-17",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Antoine",
+          "nom2": "TEYSSIER",
+          "prenoms2": "Dorothée",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1839-01-17",
+          "nom1": "DALLARD",
+          "prenoms1": "Joseph",
+          "nom2": "FAURE",
+          "prenoms2": "Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1839-02-04",
+          "nom1": "MOUNIER",
+          "prenoms1": "Victor",
+          "nom2": "MOUNIER",
+          "prenoms2": "Margueritte",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1839-04-11",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Jean",
+          "nom2": "MARION",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1839-05-20",
+          "nom1": "ALEXIS",
+          "prenoms1": "Louis",
+          "nom2": "CHARRE",
+          "prenoms2": "Rose",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1839-06-21",
+          "nom1": "CHOLVY",
+          "prenoms1": "Victor",
+          "nom2": "CHANUT",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1839-06-22",
+          "nom1": "RIOU",
+          "prenoms1": "Jean Louis",
+          "nom2": "NOHARET",
+          "prenoms2": "Marie Thérèse",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1839-07-04",
+          "nom1": "ROUX",
+          "prenoms1": "Claude",
+          "nom2": "CHOLVY",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1839-07-05",
+          "nom1": "CHAMBON",
+          "prenoms1": "François",
+          "nom2": "MARIAC",
+          "prenoms2": "Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1839-08-19",
+          "nom1": "SOULIER",
+          "prenoms1": "Claude",
+          "nom2": "FAURE",
+          "prenoms2": "Catherine",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1839-10-17",
+          "nom1": "RANCHON",
+          "prenoms1": "François",
+          "nom2": "MARION",
+          "prenoms2": "Marie Thérèse",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1840,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta18dd9dfdf83ce0d7/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-19",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1840-02-10",
+          "nom1": "VIALLE",
+          "prenoms1": "Jean Pierre",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1840-02-27",
+          "nom1": "CLAUZIER",
+          "prenoms1": "Célestin",
+          "nom2": "MATHON",
+          "prenoms2": "Adélaïde Octavie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1840-03-01",
+          "nom1": "BRUNEL",
+          "prenoms1": "Jean Antoine",
+          "nom2": "MARION",
+          "prenoms2": "Marie Modeste",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1840-03-03",
+          "nom1": "BRIOUDE",
+          "prenoms1": "François",
+          "nom2": "RIOU",
+          "prenoms2": "Marie Marte",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1840-03-15",
+          "nom1": "FRAYSSE",
+          "prenoms1": "Jean Louis",
+          "nom2": "FRAYSSE",
+          "prenoms2": "Thérèse",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1840-04-23",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Jean Louis",
+          "nom2": "RIFFARD",
+          "prenoms2": "Magdelaine",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1840-04-27",
+          "nom1": "VILLE",
+          "prenoms1": "Jean Antoine",
+          "nom2": "CHAZALON",
+          "prenoms2": "Anne",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1840-04-30",
+          "nom1": "FAURE",
+          "prenoms1": "Jean François Régis",
+          "nom2": "COURTIAL",
+          "prenoms2": "Anne Marie",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1840-05-02",
+          "nom1": "TEYSSIER",
+          "prenoms1": "Jean Pierre",
+          "nom2": "CHANUT",
+          "prenoms2": "Anne Marie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1840-05-20",
+          "nom1": "PRADIER",
+          "prenoms1": "Jean Louis",
+          "nom2": "BESSON",
+          "prenoms2": "Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1840-11-08",
+          "nom1": "MOUNIER",
+          "prenoms1": "Jean André",
+          "nom2": "COURTIAL",
+          "prenoms2": "Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1840-11-21",
+          "nom1": "MOUNIER",
+          "prenoms1": "Joseph",
+          "nom2": "TESTE",
+          "prenoms2": "Marie Anne",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1840-11-25",
+          "nom1": "MOURIER",
+          "prenoms1": "Benoit",
+          "nom2": "EXBRAYAT",
+          "prenoms2": "Marie Anne",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1841,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta07dc715f8476d3f3/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-19",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1841-02-17",
+          "nom1": "REY",
+          "prenoms1": "Urbain",
+          "nom2": "PERREL",
+          "prenoms2": "Marie Rose",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1841-02-17",
+          "nom1": "AULAGNIER",
+          "prenoms1": "Victor Philippe",
+          "nom2": "BESSON",
+          "prenoms2": "Anastasie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1841-02-20",
+          "nom1": "SARTRE",
+          "prenoms1": "Jean",
+          "nom2": "COURTIAL",
+          "prenoms2": "Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1841-02-22",
+          "nom1": "REDON",
+          "prenoms1": "Joseph",
+          "nom2": "AUBERT",
+          "prenoms2": "Marie Rosalie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1841-02-22",
+          "nom1": "AULAGNIT",
+          "prenoms1": "Jean Baptiste",
+          "nom2": "BOUCHET",
+          "prenoms2": "Marie Jeanne Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1841-04-30",
+          "nom1": "GUIGON",
+          "prenoms1": "Joseph",
+          "nom2": "SALQUET",
+          "prenoms2": "Marie Jeanne",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1841-08-02",
+          "nom1": "BOUVIER",
+          "prenoms1": "Pierre",
+          "nom2": "BESSON",
+          "prenoms2": "Marie Anne",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1841-10-22",
+          "nom1": "ARMAND",
+          "prenoms1": "Jean Jacques",
+          "nom2": "ROMEAS",
+          "prenoms2": "Anne Victoire",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1841-11-14",
+          "nom1": "BLANC",
+          "prenoms1": "Joachim",
+          "nom2": "ALLAYAUD",
+          "prenoms2": "Catherine",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1841-11-21",
+          "nom1": "VILLE",
+          "prenoms1": "Pierre",
+          "nom2": "CHEVALIER",
+          "prenoms2": "Marie Madelaine",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1842,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta06f43132eb9f8cfe/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-19",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1842-01-12",
+          "nom1": "CROUZET",
+          "prenoms1": "Jean Louis",
+          "nom2": "CURINIER",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1842-01-19",
+          "nom1": "ALEXIS",
+          "prenoms1": "Jean Antoine",
+          "nom2": "NOHARET",
+          "prenoms2": "Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1842-01-26",
+          "nom1": "EXBRAYAT",
+          "prenoms1": "Antoine",
+          "nom2": "PIZOT",
+          "prenoms2": "Margueritte",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 5,
+          "date": "1842-02-01",
+          "nom1": "COURTY",
+          "prenoms1": "Jean Louis",
+          "nom2": "DALLARD",
+          "prenoms2": "Marie Anne",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 6,
+          "date": "1842-02-02",
+          "nom1": "BESSON",
+          "prenoms1": "Jean Pierre Régis",
+          "nom2": "MOUNIER",
+          "prenoms2": "Marie Rose",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 7,
+          "date": "1842-02-04",
+          "nom1": "CHARRE",
+          "prenoms1": "Jean Pierre",
+          "nom2": "CHARRAIRON",
+          "prenoms2": "Rose",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 8,
+          "date": "1842-02-05",
+          "nom1": "GANDON",
+          "prenoms1": "Jean",
+          "nom2": "LAVIS",
+          "prenoms2": "Marie Anne",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 9,
+          "date": "1842-02-06",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Jean Louis",
+          "nom2": "RIFFARD",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 10,
+          "date": "1842-02-07",
+          "nom1": "CHANEAC",
+          "prenoms1": "Jean François",
+          "nom2": "NURY",
+          "prenoms2": "Anne Marie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 11,
+          "date": "1842-04-11",
+          "nom1": "FRAYSSE",
+          "prenoms1": "Jean Pierre",
+          "nom2": "FAURE",
+          "prenoms2": "Marie Rose",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 12,
+          "date": "1842-04-16",
+          "nom1": "BESSON",
+          "prenoms1": "Maurice",
+          "nom2": "CHARRE",
+          "prenoms2": "Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 13,
+          "date": "1842-05-09",
+          "nom1": "COURTIAL",
+          "prenoms1": "Jean Louis",
+          "nom2": "MARION",
+          "prenoms2": "Rose Félicité",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 14,
+          "date": "1842-06-14",
+          "nom1": "BESSON",
+          "prenoms1": "Julien",
+          "nom2": "MAZA",
+          "prenoms2": "Marie Henriette Sophie",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 15,
+          "date": "1842-06-19",
+          "nom1": "FAURE",
+          "prenoms1": "Philippe",
+          "nom2": "ALEXIS",
+          "prenoms2": "Marie Magdelaine",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 16,
+          "date": "1842-07-31",
+          "nom1": "MATHON",
+          "prenoms1": "Basile",
+          "nom2": "SABATTON",
+          "prenoms2": "Mathilde",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 17,
+          "date": "1842-08-04",
+          "nom1": "FARGIER",
+          "prenoms1": "Louis",
+          "nom2": "EXBRAYAT",
+          "prenoms2": "Rose",
+          "notes": ""
+        },
+        {
+          "acte": 17,
+          "scan": 18,
+          "date": "1842-09-05",
+          "nom1": "ARNAUD",
+          "prenoms1": "Jean Pierre",
+          "nom2": "BRIOUDE",
+          "prenoms2": "Marie Magdelaine",
+          "notes": ""
+        },
+        {
+          "acte": 18,
+          "scan": 19,
+          "date": "1842-09-18",
+          "nom1": "BERTRAND",
+          "prenoms1": "Jean Antoine",
+          "nom2": "AUBERT",
+          "prenoms2": "Rose",
+          "notes": ""
+        },
+        {
+          "acte": 19,
+          "scan": 20,
+          "date": "1842-10-17",
+          "nom1": "DEBARD",
+          "prenoms1": "Jean Joseph",
+          "nom2": "DESESTREYT",
+          "prenoms2": "Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 20,
+          "scan": 21,
+          "date": "1842-10-24",
+          "nom1": "BLANC",
+          "prenoms1": "Louis",
+          "nom2": "NURY",
+          "prenoms2": "Marie Thérèse",
+          "notes": ""
+        },
+        {
+          "acte": 21,
+          "scan": 22,
+          "date": "1842-11-20",
+          "nom1": "ISSARTEL",
+          "prenoms1": "Jean Pierre",
+          "nom2": "TESTON",
+          "prenoms2": "Madelaine",
+          "notes": ""
+        }
+      ]
+    },
+    {
       "annee": 1843,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtab5cb51abdff06379/daogrp/0/1/",
