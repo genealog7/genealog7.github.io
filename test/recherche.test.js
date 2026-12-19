@@ -36,6 +36,12 @@ test("prénoms : orthographes rapprochées, mais pas masculin/féminin ni faux a
   for (const [a, b] of [["JEAN", "JEANNE"], ["ADRIEN", "ADRIENNE"], ["MARCEL", "MARCELLE"], ["JUSTIN", "JUSTINE"], ["ANNE", "ANAIS"], ["VICTORIN", "VICTORINE"], ["GERMAIN", "GERMAINE"]]) {
     assert.ok(niv(a, b) === null || niv(a, b) === NIVEAU.PROCHE, `${a} / ${b} ne doivent pas être rapprochés d'office`);
   }
+  // « e » muet après « i » : Phanie, Fanie, Fannie, Fany et Fanny se rapprochent tous, dans les deux sens
+  const fany = ["Phanie", "Fanie", "Fannie", "Fany", "Fanny"];
+  for (const a of fany) for (const b of fany) {
+    assert.ok(niv(a, b) !== null && niv(a, b) <= NIVEAU.PHONETIQUE, `${a} / ${b}`);
+  }
+  assert.ok(niv("Marie", "Mary") <= NIVEAU.PHONETIQUE);
   // Pour un nom de famille, la fin de mot reste ignorée
   assert.equal(niveau("LACOUR", "LACOURT"), NIVEAU.PHONETIQUE);
 });
