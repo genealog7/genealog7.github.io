@@ -104,6 +104,9 @@ summary { cursor: pointer; color: var(--lien); }
 .recherche input[name="p"] { width: 11rem; }
 .recherche input[type="number"] { width: 5.5rem; }
 .recherche .coche { display: flex; gap: .5rem; align-items: baseline; }
+.recherche .types-ligne { margin: .5rem 0; }
+.recherche .types { display: inline-flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin-left: .5rem; }
+.recherche .types label { display: inline-flex; gap: .3rem; align-items: baseline; cursor: pointer; }
 code { padding: 0 .25rem; background: var(--entete); border-radius: 3px; }
 
 .noms h3 { margin-top: 1.5rem; font-size: 1rem; }

@@ -27,7 +27,7 @@ Application MVC (local, SQLite)  --Exporter vers Eleventy-->  src/_data/mariages
 | `/<commune>/mariages/` | `src/mariages.njk` : une page par fichier JSON de `src/_data/mariages/` |
 | `/<commune>/naissances/` | `src/naissances.njk` : une page par fichier JSON de `src/_data/naissances/` ; sous-menu Mariages \| Naissances (`src/_includes/onglets.njk`) quand la commune a les deux |
 | `/recherche/` | `src/recherche.njk` + `src/js/recherche-page.js` : recherche dans toutes les communes (voir ci-dessous) |
-| `/recherche/index.json` | `src/recherche-index.njk` : index de tous les mariages, chargé par la page de recherche |
+| `/recherche/index.json` | `src/recherche-index.njk` : index des personnes (mariages, divorces, naissances), chargé par la page de recherche |
 | `/blog/` | `src/blog/index.njk` : liste des articles (collection `blog`) |
 | `/blog/<article>/` | un fichier `src/blog/<article>.njk` avec `tags: blog`, `titreArticle`, `date` (texte « AAAA-MM-JJ »), `resume` |
 
@@ -41,7 +41,7 @@ et la page d'accueil la liste automatiquement.
 * `sexe` : `M` ou `F` (affiché « Garçon » / « Fille »). Tous les registres exportés sont complets ; un registre complet sans naissance est listé dans « années sans naissance ».
 * Calculs : `lib/naissances.js` (`analyserNaissances`, `miseAJourGlobale`) ; le graphique décennal est celui des mariages (`graphiqueDecennal(…, { cle: "naissances", mot: "naissance" })`).
 * Tant qu'aucun fichier n'existe, `eleventy.config.js` fournit un objet vide (`addGlobalData("naissances", {})`) : le build ne plante pas.
-* Pas encore dans la recherche générale (`/recherche/` ne cherche que les mariages).
+* Les naissances sont dans la recherche générale (voir plus bas).
 
 ## Blog
 
@@ -73,11 +73,20 @@ Tant que le site n'est pas annoncé, `<meta name="robots" content="noindex">` re
 Tout se passe dans le navigateur : la page charge `recherche/index.json` (généré au build par `lib/index-recherche.js`)
 et `lib/recherche.js` (recopié en `js/recherche.js`) fait les calculs. Pas de serveur.
 
+**Une ligne par personne et par acte** (depuis le 20/12/2026) : un mariage ou un divorce donne deux lignes (l'époux « avec » l'épouse, et l'inverse), une naissance une ligne
+(les notes, qui portent la filiation, sont affichées telles quelles). Format de l'index : `lignes: [[commune, annee, acte, date, type, nom, prenoms, avec, notes, lienActe, complet], …]`,
+`type` = `M` mariage, `D` divorce (notes exactement « Divorce »), `N` naissance. Les lignes d'une même personne **ne sont pas reliées** : ce sont des correspondances de noms
+(deux homonymes d'une même commune ne se distinguent pas). Ajouter un type d'acte (décès, matricule) = ajouter ses lignes dans `lib/index-recherche.js` et son libellé dans `TYPES` (`lib/recherche.js`).
+
+* **Types d'actes** : cases à cocher (Mariages, Divorces, Naissances), construites d'après l'index ; adresse `ty=M,N` quand tout n'est pas coché.
+* **Ordre** : par nom (les graphies voisines DUPOND / DUPONT côte à côte), puis prénoms, puis date : la naissance et le mariage d'un même nom se suivent. Les colonnes restent triables.
+* Le conjoint n'est pas cherché (pas de recherche « marié avec ») : il est seulement lisible dans la colonne Détail.
+
 * **Nom** : identique (accents, casse et apostrophes ignorés), **même prononciation** (LAFOND → LAFONT, LAFFONT ;
   FRAISSE → FRAYSSE), et, en pastilles **non cochées** à cocher à la main (ou toutes d'office avec la case « Cocher d'office les noms proches »), les noms à **une lettre d'écart** (FAURE / FAVRE ; u/v, u/n, c/e, l/t... comptent
   pour une demi-faute, ce sont les confusions de lecture des vieux actes). Chaque nom trouvé est une pastille cochable. La particule d'un nom est facultative (`ABRIGEON` trouve `D'ABRIGEON`, `ABRIGEON (D')` et `DABRIGEON`).
 * **Jokers** : `*` (suite de lettres) et `?` (une lettre) : `DUP*`, `*OND`, `SOU*AND`, `FA?RE`. Avec un joker, pas de flou.
-* **Prénom** : même moteur, séparé du nom, mais la fin des mots compte (JEAN ≠ JEANNE, ANNE ≠ ANAÏS ; HENRY = HENRI, FANNY = FANY) ; si les deux sont saisis, le prénom doit être celui de l'époux qui porte le nom.
+* **Prénom** : même moteur, séparé du nom, mais la fin des mots compte (JEAN ≠ JEANNE, ANNE ≠ ANAÏS ; HENRY = HENRI, FANNY = FANY) ; si les deux sont saisis, le prénom doit être celui de la personne qui porte le nom (jamais celui de son conjoint).
 * `src/_data/equivalences.json` : `noms` = variantes que la phonétique ne relie pas (ex. BRUGIERE / BRUYERE),
   `separes` = noms à ne jamais mélanger,
   `prenoms` = écritures d'un même prénom (ex. `["MARIANNE", "MARIANE", "MARIE ANNE"]` : chercher `Marianne` trouve Marianne et Marie Anne, dans cet ordre dans les actes, mais pas Anne Marie ;
@@ -87,5 +96,5 @@ et `lib/recherche.js` (recopié en `js/recherche.js`) fait les calculs. Pas de s
 
 ## Divers
 
-* `npm test` : tests des calculs (`lib/mariages.js` : décennies, années sans mariage, lien vers l'acte ; `lib/recherche.js` : phonétique, tolérance, jokers).
+* `npm test` : tests des calculs (`lib/mariages.js` : décennies, années sans mariage, lien vers l'acte ; `lib/recherche.js` : phonétique, tolérance, jokers, index de personnes ; `lib/naissances.js`).
 * `src/js/js-table-*.js` sont des copies de `wwwroot/js/` du projet MVC.

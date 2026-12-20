@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { NIVEAU, cle, creerComparateur, distance, estMotif, filtrer, lettres, mot, motifVersRegex, preparer, trouverNoms } from "../lib/recherche.js";
 import { indexRecherche } from "../lib/index-recherche.js";
+import { TYPES } from "../lib/recherche.js";
 
 const comparateur = creerComparateur({ noms: [["BRUGIERE", "BRUYERE"]], separes: [["MOREL", "MAUREL"]] });
 const niveau = (a, b) => comparateur(mot(a), mot(b));
@@ -102,6 +103,7 @@ const donnees = {
       { annee: 1900, complet: true, url: "https://a.fr/x/daogrp/0/1/", mariages: [
         { acte: 1, scan: 2, date: "1900-02-01", nom1: "LAFFONT", prenoms1: "Jean Régis", nom2: "FRAYSSE", prenoms2: "Marie", notes: "" },
         { acte: 2, scan: 3, date: "1900-02-09", nom1: "BRUYERE", prenoms1: "Louis", nom2: "FAURE", prenoms2: "Rose", notes: "" },
+        { acte: 3, scan: 4, date: "1900-03-01", nom1: "LAFFONT", prenoms1: "Jean Régis", nom2: "FRAYSSE", prenoms2: "Marie", notes: "Divorce" },
       ] },
     ],
   },
@@ -115,53 +117,119 @@ const donnees = {
     ],
   },
 };
-const index = JSON.parse(JSON.stringify(indexRecherche(donnees, { noms: [["BRUGIERE", "BRUYERE"]] })));
+const naissances = {
+  "le-chambon": {
+    commune: { slug: "le-chambon", nom: "Le Chambon" },
+    registres: [
+      { annee: 1903, complet: true, url: "https://a.fr/y/daogrp/0/1/", naissances: [
+        { acte: 1, scan: 2, date: "1903-02-01", sexe: "F", nom: "FRAISSE", prenoms: "Régina", notes: "(Jean + Rose Faure)" },
+      ] },
+    ],
+  },
+  // Commune qui n'a que des naissances : elle apparaît quand même dans l'index
+  "saint-martial": {
+    commune: { slug: "saint-martial", nom: "Saint-Martial" },
+    registres: [{ annee: 1900, complet: true, url: "", naissances: [{ acte: 1, scan: 2, date: "1900-01-05", sexe: "M", nom: "LAFOND", prenoms: "Jean", notes: "" }] }],
+  },
+};
+const index = JSON.parse(JSON.stringify(indexRecherche(donnees, { noms: [["BRUGIERE", "BRUYERE"]] }, naissances)));
 const prep = preparer(index);
 const formes = (saisie) => trouverNoms(prep, saisie).map((n) => n.l);
-const cherche = (crit) => filtrer(prep, crit).map((r) => `${r.ligne.date}`);
+const cherche = (crit) => filtrer(prep, crit).map((l) => `${l.date}`);
+const ligneDe = (nom, type) => index.lignes.find((l) => l[5] === nom && l[4] === type);
 
-test("index : communes triées, lien vers l'acte, registre à vérifier", () => {
-  assert.deepEqual(index.communes.map((c) => c.slug), ["dornas", "le-chambon"]);
-  assert.equal(index.lignes.length, 4);
-  assert.equal(index.lignes[0][9], "https://a.fr/x/daogrp/0/2/");
-  assert.equal(index.lignes[2][10], 0);
+test("index : une ligne par personne, communes triées, lien vers l'acte, registre à vérifier", () => {
+  assert.deepEqual(index.communes.map((c) => c.slug), ["dornas", "le-chambon", "saint-martial"]);
+  // 5 mariages ou divorces = 10 personnes, 2 naissances
+  assert.equal(index.lignes.length, 12);
+  // [commune, annee, acte, date, type, nom, prenoms, avec, notes, lienActe, complet]
+  assert.deepEqual(ligneDe("LAFFONT", "M"), [0, 1900, 1, "1900-02-01", "M", "LAFFONT", "Jean Régis", "Marie FRAYSSE", "", "https://a.fr/x/daogrp/0/2/", 1]);
+  assert.deepEqual(index.lignes.find((l) => l[5] === "FRAYSSE" && l[4] === "M").slice(5, 8), ["FRAYSSE", "Marie", "Jean Régis LAFFONT"]);
+  assert.equal(ligneDe("LAFONT", "M")[10], 0);
+});
+
+test("index : un divorce est un type à part (sans la mention « Divorce » dans les notes)", () => {
+  const d = index.lignes.filter((l) => l[4] === "D");
+  assert.equal(d.length, 2);
+  assert.deepEqual(d.map((l) => [l[5], l[7], l[8]]), [["LAFFONT", "Marie FRAYSSE", ""], ["FRAYSSE", "Jean Régis LAFFONT", ""]]);
+});
+
+test("index : une naissance = une ligne, notes (filiation) conservées, lien vers l'acte", () => {
+  const n = index.lignes.filter((l) => l[4] === "N");
+  assert.equal(n.length, 2);
+  assert.deepEqual(ligneDe("FRAISSE", "N"), [1, 1903, 1, "1903-02-01", "N", "FRAISSE", "Régina", "", "(Jean + Rose Faure)", "https://a.fr/y/daogrp/0/2/", 1]);
+  assert.equal(ligneDe("LAFOND", "N")[0], 2);
+});
+
+test("index : sans naissances, comme avant (mariages seuls)", () => {
+  const seul = indexRecherche(donnees, {});
+  assert.equal(seul.lignes.length, 10);
+  assert.deepEqual(seul.communes.map((c) => c.slug), ["dornas", "le-chambon"]);
+  assert.equal(indexRecherche(donnees, {}, undefined).lignes.length, 10);
 });
 
 test("trouverNoms : exact, phonétique, proches, équivalences", () => {
-  assert.deepEqual(formes("LAFOND"), ["LAFFONT", "LAFONT"]); // plus fréquent d'abord, puis alphabétique
+  assert.deepEqual(formes("LAFOND"), ["LAFOND", "LAFFONT", "LAFONT"]); // identique, puis plus fréquent d'abord, puis alphabétique
   assert.deepEqual(formes("FRAISSE"), ["FRAISSE", "FRAYSSE"]);
   assert.deepEqual(formes("BRUGIERE"), ["BRUGIERE", "BRUYERE"]);
   const faure = trouverNoms(prep, "FAURE");
   assert.deepEqual(faure.map((n) => [n.l, n.niveau]), [["FAURE", NIVEAU.IDENTIQUE], ["FAVRE", NIVEAU.PROCHE]]);
-  assert.deepEqual(formes("LA*"), ["LAFFONT", "LAFONT"]);
+  assert.deepEqual(formes("LA*"), ["LAFFONT", "LAFOND", "LAFONT"]);
   assert.deepEqual(formes("*ONT"), ["LAFFONT", "LAFONT"]);
   assert.deepEqual(formes("ZZZ"), []);
 });
 
-test("filtrer : nom, prénom, commune, période", () => {
+test("filtrer : nom, prénom, commune, période, type", () => {
   const noms = new Set(formes("LAFOND"));
-  assert.deepEqual(cherche({ noms }), ["1900-02-01", "1910-05-02"]);
-  assert.deepEqual(cherche({ noms, prenom: "Régis" }), ["1900-02-01"]);
-  assert.deepEqual(cherche({ noms, prenom: "Rég*" }), ["1900-02-01"]);
+  // Triées par nom (graphies voisines côte à côte), puis prénoms, puis date
+  assert.deepEqual(cherche({ noms }), ["1900-02-01", "1900-03-01", "1900-01-05", "1910-05-02"]);
+  assert.deepEqual(cherche({ noms, prenom: "Régis" }), ["1900-02-01", "1900-03-01"]);
+  assert.deepEqual(cherche({ noms, prenom: "Rég*" }), ["1900-02-01", "1900-03-01"]);
   assert.deepEqual(cherche({ noms, commune: 1 }), ["1910-05-02"]);
   assert.deepEqual(cherche({ noms, de: 1905 }), ["1910-05-02"]);
-  assert.deepEqual(cherche({ noms, a: 1905 }), ["1900-02-01"]);
-  // Le prénom doit appartenir à l'époux qui porte le nom (pas à son conjoint)
+  assert.deepEqual(cherche({ noms, a: 1905 }), ["1900-02-01", "1900-03-01", "1900-01-05"]);
+  // Type d'acte : mariage, divorce, naissance
+  assert.deepEqual(cherche({ noms, types: new Set(["N"]) }), ["1900-01-05"]);
+  assert.deepEqual(cherche({ noms, types: new Set(["D"]) }), ["1900-03-01"]);
+  assert.deepEqual(cherche({ noms, types: new Set(["M", "N"]) }), ["1900-02-01", "1900-01-05", "1910-05-02"]);
+  // Le prénom doit être celui de la personne qui porte le nom, jamais celui de son conjoint
   assert.deepEqual(cherche({ noms: new Set(formes("LAFFONT")), prenom: "Marie" }), []);
-  // Sans nom : recherche par prénom seul, chez l'époux comme chez l'épouse
-  assert.deepEqual(cherche({ prenom: "Marie" }), ["1900-02-01"]);
+  // Sans nom : recherche par prénom seul
+  assert.deepEqual(cherche({ prenom: "Marie" }), ["1900-02-01", "1900-03-01"]);
   // Prénom approché : seulement avec la tolérance
-  assert.deepEqual(cherche({ prenom: "Regina" }), ["1910-05-02"]);
+  assert.deepEqual(cherche({ prenom: "Regina" }), ["1903-02-01", "1910-05-02"]);
   assert.deepEqual(cherche({ prenom: "Reginal" }), []);
-  assert.deepEqual(cherche({ prenom: "Reginal", tolerance: true }), ["1910-05-02"]);
+  assert.deepEqual(cherche({ prenom: "Reginal", tolerance: true }), ["1903-02-01", "1910-05-02"]);
+});
+
+test("filtrer : le conjoint n'est pas cherché, mais il est lisible dans le résultat", () => {
+  // FRAYSSE est la conjointe de LAFFONT : chercher FRAYSSE ne remonte que ses propres lignes
+  const lignes = filtrer(prep, { noms: new Set(["FRAYSSE"]) });
+  assert.deepEqual(lignes.map((l) => [l.nom, l.type, l.avec]), [
+    ["FRAYSSE", "M", "Jean Régis LAFFONT"],
+    ["FRAYSSE", "D", "Jean Régis LAFFONT"],
+  ]);
+});
+
+test("filtrer : la naissance et le mariage d'un même nom se suivent", () => {
+  const lignes = filtrer(prep, { noms: new Set(["FRAISSE"]) });
+  assert.deepEqual(lignes.map((l) => [l.type, l.date, l.nom, l.prenoms]), [
+    ["N", "1903-02-01", "FRAISSE", "Régina"],
+    ["M", "1910-05-02", "FRAISSE", "Régina"],
+  ]);
+  assert.equal(lignes[0].notes, "(Jean + Rose Faure)");
+});
+
+test("TYPES : les trois types d'acte indexés", () => {
+  assert.deepEqual(Object.keys(TYPES), ["M", "D", "N"]);
 });
 
 test("particule reconnue sur une écriture : vaut pour le nom entier", () => {
   const p = preparer({
     communes: [{ slug: "x", nom: "X" }], equivalences: {},
     lignes: [
-      [0, 1900, 1, "1900-01-01", "DABRIGEON", "Jean", "FAURE", "Rose", "", "", 1],
-      [0, 1900, 2, "1900-01-02", "D'ABRIGEON", "Louis", "FAURE", "Anne", "", "", 1],
+      [0, 1900, 1, "1900-01-01", "M", "DABRIGEON", "Jean", "Rose FAURE", "", "", 1],
+      [0, 1900, 2, "1900-01-02", "M", "D'ABRIGEON", "Louis", "Anne FAURE", "", "", 1],
     ],
   });
   const trouves = trouverNoms(p, "ABRIGEON");
@@ -169,7 +237,7 @@ test("particule reconnue sur une écriture : vaut pour le nom entier", () => {
 });
 
 test("prénoms équivalents : ordre imposé pour Marianne, libre pour Marie Anne / Anne Marie", () => {
-  const ligne = (acte, prenoms2) => [0, 1810, acte, `1810-01-${String(acte).padStart(2, "0")}`, "DESSUS", "Jean", "RANC", prenoms2, "", "", 1];
+  const ligne = (acte, prenoms) => [0, 1810, acte, `1810-01-${String(acte).padStart(2, "0")}`, "M", "RANC", prenoms, "Jean DESSUS", "", "", 1];
   const p = preparer({
     communes: [{ slug: "x", nom: "X" }],
     equivalences: { prenoms: [["MARIANNE", "MARIANE", "MARIE ANNE"]] },
@@ -178,7 +246,7 @@ test("prénoms équivalents : ordre imposé pour Marianne, libre pour Marie Anne
       ligne(5, "Mariane"), ligne(6, "Marie Louise Anne"), ligne(7, "Marie"), ligne(8, "Anne"), ligne(9, "Victoire Marianne"), ligne(10, "Marie Anaïs"), ligne(11, "Anaïs Marie"),
     ],
   });
-  const actes = (prenom, tolerance = false) => filtrer(p, { prenom, tolerance }).map((r) => r.ligne.acte);
+  const actes = (prenom, tolerance = false) => filtrer(p, { prenom, tolerance }).map((l) => l.acte).sort((a, b) => a - b);
   // Marianne : Marianne, Mariane, Marie Anne (dans cet ordre), mais pas Anne Marie ni Marie Louise Anne
   const marianne = [1, 2, 3, 5, 9];
   for (const saisie of ["Marianne", "marianne", "MARIANE"]) assert.deepEqual(actes(saisie), marianne, saisie);
@@ -195,10 +263,5 @@ test("prénoms équivalents : ordre imposé pour Marianne, libre pour Marie Anne
   assert.deepEqual(actes("Marie"), [2, 3, 4, 6, 7, 10, 11]);
   // Sans équivalence déclarée, Marianne ne trouve pas Marie Anne
   const sans = preparer({ communes: [{ slug: "x", nom: "X" }], equivalences: {}, lignes: [ligne(1, "Marianne"), ligne(2, "Marie Anne")] });
-  assert.deepEqual(filtrer(sans, { prenom: "Marianne" }).map((r) => r.ligne.acte), [1]);
-});
-
-test("filtrer : dit lequel des deux époux correspond", () => {
-  const [r] = filtrer(prep, { noms: new Set(["FRAYSSE"]) });
-  assert.deepEqual(r.trouve, [false, true]);
+  assert.deepEqual(filtrer(sans, { prenom: "Marianne" }).map((l) => l.acte), [1]);
 });

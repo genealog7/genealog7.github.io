@@ -1,18 +1,17 @@
 ---
 layout: layout.njk
 title: Recherche dans tous les registres – Genealog7
-description: Rechercher un nom ou un prénom dans tous les mariages relevés, avec variantes d'orthographe et jokers.
+description: Rechercher une personne (nom, prénom) dans tous les mariages et naissances relevés, avec variantes d'orthographe et jokers.
 permalink: /recherche/
 scripts:
   - /js/js-table-sorter-v2.js
 modules:
   - /js/recherche-page.js
 eleventyComputed:
-  miseAJour: "{{ (mariages | communes).misAJourLe }}"
+  miseAJour: "{{ [mariages, naissances] | miseAJourGlobale }}"
 ---
-{%- set accueil = mariages | communes -%}
 <h2>Recherche</h2>
-<p class="discret">Dans tous les mariages relevés, toutes communes confondues.</p>
+<p class="discret">Une ligne par personne et par acte, toutes communes confondues : un mariage apparaît pour chacun des deux conjoints, une naissance pour l'enfant.</p>
 
 <form id="recherche" class="recherche" role="search" action="{{ '/recherche/' | url }}"
       data-index="{{ '/recherche/index.json' | url }}" data-base="{{ '/' | url }}">
@@ -22,19 +21,22 @@ eleventyComputed:
     <label>Commune
       <select name="c">
         <option value="">Toutes</option>
-        {% for c in accueil.liste %}<option value="{{ c.slug }}">{{ c.nom }}</option>
-        {% endfor %}
       </select>
     </label>
     <label>De <input name="de" type="number" inputmode="numeric" placeholder="1803"></label>
     <label>à <input name="a" type="number" inputmode="numeric" placeholder="1932"></label>
   </div>
+  <p id="types-ligne" class="types-ligne" hidden>Actes : <span id="types" class="types"></span></p>
   <label class="coche"><input type="checkbox" name="t" value="1"> Cocher d'office les noms proches (une lettre d'écart : <em>FAURE</em> / <em>FAVRE</em>, lectures douteuses)</label>
   <p class="discret">
     Les variantes d'orthographe qui se prononcent pareil sont trouvées automatiquement (<em>LAFOND</em> → LAFONT, LAFFONT ; <em>FRAISSE</em> → FRAYSSE).
     Jokers : <code>*</code> remplace une suite de lettres, <code>?</code> une seule lettre.
     Exemples : <code>DUP*</code> · <code>*OND</code> · <code>SOU*AND</code> · <code>FA?RE</code>.
     Accents et majuscules sont ignorés.
+  </p>
+  <p class="discret">
+    Les lignes d'une même personne ne sont pas reliées entre elles : ce sont des correspondances de noms (deux homonymes de la même commune ne se distinguent pas).
+    Les naissances ne sont publiées qu'après 100 ans : elles s'arrêtent donc bien avant les mariages.
   </p>
 </form>
 <noscript><p>Cette recherche a besoin de JavaScript.</p></noscript>
@@ -53,12 +55,11 @@ eleventyComputed:
         <tr>
           <th scope="col" data-sort="string">Commune</th>
           <th scope="col" data-sort="date">Date</th>
-          <th scope="col" data-sort="string">Époux</th>
+          <th scope="col" data-sort="string">Type</th>
+          <th scope="col" data-sort="string">Nom</th>
           <th scope="col" data-sort="string">Prénoms</th>
-          <th scope="col" data-sort="string">Épouse</th>
-          <th scope="col" data-sort="string">Prénoms</th>
-          <th scope="col">Notes</th>
-          <th scope="col"><span class="sr-only">Acte</span></th>
+          <th scope="col">Détail</th>
+          <th scope="col"><span class="sr-only">Lien vers l'acte</span></th>
         </tr>
       </thead>
       <tbody></tbody>
