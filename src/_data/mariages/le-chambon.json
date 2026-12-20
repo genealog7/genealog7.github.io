@@ -4,7 +4,7 @@
     "nom": "Le Chambon",
     "slug": "le-chambon"
   },
-  "misAJourLe": "2026-12-13",
+  "misAJourLe": "2026-12-20",
   "registres": [
     {
       "annee": 1904,
@@ -498,7 +498,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1091463/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-12",
+      "modifieLe": "2026-12-20",
       "mariages": [
         {
           "acte": 1,
@@ -518,7 +518,7 @@
           "prenoms1": "Louis",
           "nom2": "AYMARD",
           "prenoms2": "Marie Julie Judith",
-          "notes": "Rectification"
+          "notes": "Rectification mariage 1880"
         }
       ]
     },

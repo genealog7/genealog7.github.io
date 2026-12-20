@@ -4,7 +4,7 @@
     "nom": "Saint-Andéol-de-Fourchades",
     "slug": "saint-andeol-de-fourchades"
   },
-  "misAJourLe": "2026-12-19",
+  "misAJourLe": "2026-12-20",
   "registres": [
     {
       "annee": 1813,
@@ -6344,7 +6344,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta400832612e3ef86d/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-13",
+      "modifieLe": "2026-12-20",
       "mariages": [
         {
           "acte": 1,
@@ -6404,7 +6404,7 @@
           "prenoms1": "Jean Louis",
           "nom2": "AYMARD",
           "prenoms2": "Rosalie",
-          "notes": ""
+          "notes": "Erreur prénom rectifiée en 1917"
         },
         {
           "acte": 7,
