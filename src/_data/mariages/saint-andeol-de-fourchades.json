@@ -7,6 +7,666 @@
   "misAJourLe": "2026-12-20",
   "registres": [
     {
+      "annee": 1803,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtac7db865ea561d6ca/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-20",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 5,
+          "date": "1803-10-26",
+          "nom1": "NURY",
+          "prenoms1": "Jean Louis",
+          "nom2": "FRAISSE",
+          "prenoms2": "Suzanne",
+          "notes": "3 brumaire an 12"
+        }
+      ]
+    },
+    {
+      "annee": 1804,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtac7db865ea561d6ca/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-20",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 6,
+          "date": "1804-02-13",
+          "nom1": "BESSON",
+          "prenoms1": "Jean Antoine",
+          "nom2": "FERRATTIER",
+          "prenoms2": "Anne",
+          "notes": "23 pluviôse an 12"
+        },
+        {
+          "acte": 2,
+          "scan": 7,
+          "date": "1804-02-13",
+          "nom1": "ROUX",
+          "prenoms1": "Jacques",
+          "nom2": "COUDERC",
+          "prenoms2": "Anne",
+          "notes": "23 pluviôse an 12"
+        },
+        {
+          "acte": 3,
+          "scan": 8,
+          "date": "1804-02-13",
+          "nom1": "FOULIER",
+          "prenoms1": "Jean Antoine",
+          "nom2": "NOHARET",
+          "prenoms2": "Marie",
+          "notes": "23 pluviôse an 12"
+        },
+        {
+          "acte": 4,
+          "scan": 9,
+          "date": "1804-02-13",
+          "nom1": "NURY",
+          "prenoms1": "Jean",
+          "nom2": "RIFFARD",
+          "prenoms2": "Marie",
+          "notes": "23 pluviôse an 12"
+        },
+        {
+          "acte": 5,
+          "scan": 11,
+          "date": "1804-10-07",
+          "nom1": "AULHANIER",
+          "prenoms1": "Jean Antoine",
+          "nom2": "MOURIER",
+          "prenoms2": "Marianne",
+          "notes": "15 vendémiaire an 13"
+        },
+        {
+          "acte": 6,
+          "scan": 12,
+          "date": "1804-11-25",
+          "nom1": "MATHON",
+          "prenoms1": "Jean Pierre",
+          "nom2": "ARNAUD",
+          "prenoms2": "Marianne",
+          "notes": "4 frimaire an 13"
+        }
+      ]
+    },
+    {
+      "annee": 1805,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtac7db865ea561d6ca/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-20",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 13,
+          "date": "1805-02-26",
+          "nom1": "VOLLE",
+          "prenoms1": "Vincent",
+          "nom2": "PALLIES",
+          "prenoms2": "Rose",
+          "notes": "7 ventôse an 13"
+        },
+        {
+          "acte": 2,
+          "scan": 14,
+          "date": "1805-02-26",
+          "nom1": "MATHON",
+          "prenoms1": "Jacques",
+          "nom2": "VIGNE",
+          "prenoms2": "Marianne",
+          "notes": "7 ventôse an 13"
+        },
+        {
+          "acte": 3,
+          "scan": 15,
+          "date": "1805-02-26",
+          "nom1": "ARNAUD",
+          "prenoms1": "Jean Antoine",
+          "nom2": "CHARE",
+          "prenoms2": "Rose",
+          "notes": "7 ventôse an 13"
+        },
+        {
+          "acte": 4,
+          "scan": 17,
+          "date": "1805-11-26",
+          "nom1": "MICHEL",
+          "prenoms1": "Pierre",
+          "nom2": "SAGNIAL",
+          "prenoms2": "Marianne",
+          "notes": "5 frimaire an 14"
+        },
+        {
+          "acte": 5,
+          "scan": 18,
+          "date": "1805-11-26",
+          "nom1": "VINSON",
+          "prenoms1": "Pierre",
+          "nom2": "BLANC",
+          "prenoms2": "Marie",
+          "notes": "5 frimaire an 14"
+        }
+      ]
+    },
+    {
+      "annee": 1806,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtac7db865ea561d6ca/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-20",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 19,
+          "date": "1806-02-17",
+          "nom1": "PETIT",
+          "prenoms1": "Jean Pierre",
+          "nom2": "MATHON",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 20,
+          "date": "1806-02-17",
+          "nom1": "FAURE",
+          "prenoms1": "Jean Jacques",
+          "nom2": "BONNAUD",
+          "prenoms2": "Jeanne Marie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 21,
+          "date": "1806-02-17",
+          "nom1": "SOULIER",
+          "prenoms1": "Jean Pierre",
+          "nom2": "VIGNE",
+          "prenoms2": "Catherine",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1807,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtac7db865ea561d6ca/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-20",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 23,
+          "date": "1807-02-10",
+          "nom1": "FAURE",
+          "prenoms1": "Jean Pierre",
+          "nom2": "CHAREYRE",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 24,
+          "date": "1807-02-10",
+          "nom1": "MARION",
+          "prenoms1": "Jean",
+          "nom2": "NOYER",
+          "prenoms2": "Anne",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 25,
+          "date": "1807-02-10",
+          "nom1": "SOUCHE",
+          "prenoms1": "Jean Pierre",
+          "nom2": "NOYER",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 26,
+          "date": "1807-02-10",
+          "nom1": "AUBERT",
+          "prenoms1": "Jacques",
+          "nom2": "MARION",
+          "prenoms2": "Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 27,
+          "date": "1807-05-28",
+          "nom1": "MARION",
+          "prenoms1": "Jean Pierre",
+          "nom2": "MOURIER",
+          "prenoms2": "Madeleine",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1808,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtac7db865ea561d6ca/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-20",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 30,
+          "date": "1808-01-13",
+          "nom1": "CARLE",
+          "prenoms1": "Augustin",
+          "nom2": "CHAZALON",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 31,
+          "date": "1808-01-28",
+          "nom1": "FRAISSE",
+          "prenoms1": "Jean Antoine",
+          "nom2": "VIGNE",
+          "prenoms2": "Françoise",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 32,
+          "date": "1808-02-29",
+          "nom1": "MATHON",
+          "prenoms1": "Jean Pierre",
+          "nom2": "FAURE",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 33,
+          "date": "1808-03-01",
+          "nom1": "DEMOLINES",
+          "prenoms1": "Jean",
+          "nom2": "AYBRAÏAC",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 34,
+          "date": "1808-03-01",
+          "nom1": "CROZE",
+          "prenoms1": "Pierre",
+          "nom2": "VIGNE",
+          "prenoms2": "Catherine",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 35,
+          "date": "1808-03-01",
+          "nom1": "MATHON",
+          "prenoms1": "Jean Pierre",
+          "nom2": "NOYER",
+          "prenoms2": "Hyzabeau",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 36,
+          "date": "1808-03-01",
+          "nom1": "CHANEAC",
+          "prenoms1": "Joseph",
+          "nom2": "MARION",
+          "prenoms2": "Catherine",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 37,
+          "date": "1808-06-07",
+          "nom1": "MATHON",
+          "prenoms1": "Jean Antoine",
+          "nom2": "VIGNE",
+          "prenoms2": "Madelaine",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 38,
+          "date": "1808-10-18",
+          "nom1": "PASCHAL",
+          "prenoms1": "Michel",
+          "nom2": "ISSARTEL",
+          "prenoms2": "Marie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1809,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtac7db865ea561d6ca/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-20",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 40,
+          "date": "1809-01-31",
+          "nom1": "VINSON",
+          "prenoms1": "Jean",
+          "nom2": "BOURDELY",
+          "prenoms2": "Madeleine",
+          "notes": "Mal daté 1808"
+        },
+        {
+          "acte": 2,
+          "scan": 41,
+          "date": "1809-02-13",
+          "nom1": "CHAUSSINAND",
+          "prenoms1": "Jacques",
+          "nom2": "NURY",
+          "prenoms2": "Thérèse",
+          "notes": "Mal daté 1808"
+        },
+        {
+          "acte": 3,
+          "scan": 42,
+          "date": "1809-02-14",
+          "nom1": "MARION",
+          "prenoms1": "Jean Antoine",
+          "nom2": "FAURE",
+          "prenoms2": "Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 43,
+          "date": "1809-10-04",
+          "nom1": "VINSON",
+          "prenoms1": "Jean Antoine",
+          "nom2": "MOURIER",
+          "prenoms2": "Marie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1810,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtac7db865ea561d6ca/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-20",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 47,
+          "date": "1810-02-13",
+          "nom1": "MATHON",
+          "prenoms1": "Jean",
+          "nom2": "COURTI",
+          "prenoms2": "Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 48,
+          "date": "1810-02-13",
+          "nom1": "FAURE",
+          "prenoms1": "Jean Louis",
+          "nom2": "CROZE",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 49,
+          "date": "1810-02-27",
+          "nom1": "CHARRE",
+          "prenoms1": "Claude",
+          "nom2": "PETIT",
+          "prenoms2": "Thérèse",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 50,
+          "date": "1810-03-05",
+          "nom1": "DALARD",
+          "prenoms1": "Claude",
+          "nom2": "MARION",
+          "prenoms2": "Jeanne",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 51,
+          "date": "1810-07-10",
+          "nom1": "FARGE",
+          "prenoms1": "Joseph",
+          "nom2": "FAURE",
+          "prenoms2": "Madelaine",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 52,
+          "date": "1810-07-26",
+          "nom1": "FRAISSE",
+          "prenoms1": "Jean",
+          "nom2": "CHAUSSIGNAND",
+          "prenoms2": "Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 53,
+          "date": "1810-10-30",
+          "nom1": "CHAUSSIGNAND",
+          "prenoms1": "Jean Louis",
+          "nom2": "NICOLAS",
+          "prenoms2": "Catherine",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 54,
+          "date": "1810-11-05",
+          "nom1": "FAURE",
+          "prenoms1": "Jean",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie Rose dite Madelleine",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1811,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtac7db865ea561d6ca/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-20",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 57,
+          "date": "1811-01-23",
+          "nom1": "DESCOURT",
+          "prenoms1": "Etienne",
+          "nom2": "RIFFARD",
+          "prenoms2": "Thérèse",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 58,
+          "date": "1811-02-05",
+          "nom1": "NOYER",
+          "prenoms1": "Jacque",
+          "nom2": "PEYRONNET",
+          "prenoms2": "Jeanne",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 59,
+          "date": "1811-02-05",
+          "nom1": "FRAISSE",
+          "prenoms1": "André",
+          "nom2": "CHARRE",
+          "prenoms2": "Marie dite Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 60,
+          "date": "1811-02-19",
+          "nom1": "PEYRONNET",
+          "prenoms1": "Pierre",
+          "nom2": "MATHON",
+          "prenoms2": "Catherine",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 61,
+          "date": "1811-02-19",
+          "nom1": "AULAGNIT",
+          "prenoms1": "Jacque",
+          "nom2": "CHANEAC",
+          "prenoms2": "Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 62,
+          "date": "1811-02-26",
+          "nom1": "MARION",
+          "prenoms1": "Baptiste",
+          "nom2": "DESPERT",
+          "prenoms2": "Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 63,
+          "date": "1811-05-11",
+          "nom1": "MARION",
+          "prenoms1": "Jean Louis dit Julien",
+          "nom2": "FRAISSE",
+          "prenoms2": "Catherine",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 64,
+          "date": "1811-07-05",
+          "nom1": "VILLE",
+          "prenoms1": "Joseph",
+          "nom2": "ARNEAUD",
+          "prenoms2": "Marie",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 65,
+          "date": "1811-09-15",
+          "nom1": "NICOLAS",
+          "prenoms1": "Jean Pierre",
+          "nom2": "CARLE",
+          "prenoms2": "Anne",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1812,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtac7db865ea561d6ca/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-20",
+      "mariages": [
+        {
+          "acte": 1,
+          "scan": 69,
+          "date": "1812-02-10",
+          "nom1": "MARION",
+          "prenoms1": "Jean Louis",
+          "nom2": "VINSON",
+          "prenoms2": "Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 70,
+          "date": "1812-01-20",
+          "nom1": "NOHARET",
+          "prenoms1": "Jacques",
+          "nom2": "CLUTIER",
+          "prenoms2": "Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 71,
+          "date": "1812-02-10",
+          "nom1": "VIGOUROUX",
+          "prenoms1": "Pierre",
+          "nom2": "NOYER",
+          "prenoms2": "Rose",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 72,
+          "date": "1812-01-20",
+          "nom1": "RAVEAUD",
+          "prenoms1": "Jean dit Régis",
+          "nom2": "VEDECHE",
+          "prenoms2": "Elisabeth",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 73,
+          "date": "1812-02-10",
+          "nom1": "RIFFARD",
+          "prenoms1": "Jean Antoine",
+          "nom2": "CHAZALET",
+          "prenoms2": "Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 74,
+          "date": "1812-09-16",
+          "nom1": "RIFFARD",
+          "prenoms1": "Louis",
+          "nom2": "VIGNE",
+          "prenoms2": "Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 75,
+          "date": "1812-09-18",
+          "nom1": "FRAISSE",
+          "prenoms1": "Louis",
+          "nom2": "MATHON",
+          "prenoms2": "Anne",
+          "notes": ""
+        }
+      ]
+    },
+    {
       "annee": 1813,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtacd912177997f5a6d/daogrp/0/1/",
