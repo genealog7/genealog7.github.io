@@ -4,7 +4,7 @@
     "nom": "Dornas",
     "slug": "dornas"
   },
-  "misAJourLe": "2026-12-19",
+  "misAJourLe": "2026-12-20",
   "registres": [
     {
       "annee": 1803,
@@ -855,44 +855,44 @@
     },
     {
       "annee": 1816,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta602373bdf6c894b9/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-10",
+      "modifieLe": "2026-12-20",
       "mariages": [
         {
           "acte": 1,
-          "scan": 2,
+          "scan": 3,
           "date": "1816-01-23",
           "nom1": "BERTHOLET",
           "prenoms1": "Jean Pierre",
-          "nom2": "MOUGON",
+          "nom2": "MOUYON",
           "prenoms2": "Marguerite",
           "notes": ""
         },
         {
           "acte": 2,
-          "scan": 3,
+          "scan": 4,
           "date": "1816-01-27",
           "nom1": "DOUSSON",
           "prenoms1": "François",
-          "nom2": "RIFFARD",
+          "nom2": "RIFARD",
           "prenoms2": "Rose",
           "notes": ""
         },
         {
           "acte": 3,
-          "scan": 4,
+          "scan": 5,
           "date": "1816-02-05",
           "nom1": "FAURE",
           "prenoms1": "Jean Pierre",
           "nom2": "MARION",
-          "prenoms2": "Marie Anne",
+          "prenoms2": "Marianne",
           "notes": ""
         },
         {
           "acte": 4,
-          "scan": 5,
+          "scan": 6,
           "date": "1816-02-22",
           "nom1": "BOURG",
           "prenoms1": "Jean Antoine",
@@ -902,7 +902,7 @@
         },
         {
           "acte": 5,
-          "scan": 6,
+          "scan": 7,
           "date": "1816-02-27",
           "nom1": "DUCHAMP",
           "prenoms1": "Louis",
@@ -912,9 +912,9 @@
         },
         {
           "acte": 6,
-          "scan": 7,
+          "scan": 8,
           "date": "1816-02-27",
-          "nom1": "EYRAND",
+          "nom1": "EYRAUD",
           "prenoms1": "Jean",
           "nom2": "BRUGIERE",
           "prenoms2": "Blandine",
@@ -922,27 +922,27 @@
         },
         {
           "acte": 7,
-          "scan": 8,
+          "scan": 9,
           "date": "1816-04-16",
           "nom1": "RIOU",
           "prenoms1": "Jean François",
           "nom2": "COMBE",
-          "prenoms2": "Marie Magdeleine",
+          "prenoms2": "Marie Magdelaine",
           "notes": ""
         },
         {
           "acte": 8,
-          "scan": 9,
+          "scan": 10,
           "date": "1816-07-08",
           "nom1": "FERRATIER",
           "prenoms1": "Jean François",
           "nom2": "BOUSCHET",
-          "prenoms2": "Marie Anne",
+          "prenoms2": "Marianne",
           "notes": ""
         },
         {
           "acte": 9,
-          "scan": 10,
+          "scan": 11,
           "date": "1816-11-27",
           "nom1": "PINEDE",
           "prenoms1": "Louis",
@@ -954,73 +954,73 @@
     },
     {
       "annee": 1817,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtaa3559e0621114d0a/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-10",
+      "modifieLe": "2026-12-20",
       "mariages": [
         {
           "acte": 1,
-          "scan": 2,
+          "scan": 3,
           "date": "1817-02-06",
           "nom1": "MATHON",
-          "prenoms1": "Jean François",
+          "prenoms1": "Jean François dit Guilhere",
           "nom2": "CHALAYE",
-          "prenoms2": "Marie Anne",
+          "prenoms2": "Marianne",
           "notes": ""
         },
         {
           "acte": 2,
-          "scan": 3,
+          "scan": 4,
           "date": "1817-02-18",
           "nom1": "VALLETTE",
           "prenoms1": "Jean François",
           "nom2": "NURY",
-          "prenoms2": "Marie Anne Veronique",
+          "prenoms2": "Marianne Veronique",
           "notes": ""
         },
         {
           "acte": 3,
-          "scan": 4,
+          "scan": 5,
           "date": "1817-09-22",
           "nom1": "CHAUSSINAUD",
           "prenoms1": "Alexis",
-          "nom2": "AULAGUER",
+          "nom2": "AULAGNER",
           "prenoms2": "Anne",
           "notes": ""
         },
         {
           "acte": 4,
-          "scan": 5,
+          "scan": 6,
           "date": "1817-11-03",
-          "nom1": "JALLAS",
+          "nom1": "JALLA",
           "prenoms1": "Jean",
           "nom2": "BRUGIERE",
-          "prenoms2": "Marie Anne",
+          "prenoms2": "Marianne",
           "notes": ""
         },
         {
           "acte": 5,
-          "scan": 6,
+          "scan": 7,
           "date": "1817-11-13",
-          "nom1": "BOURRET",
+          "nom1": "BOURET",
           "prenoms1": "Alizier",
           "nom2": "GIFFON",
-          "prenoms2": "Marie Cecile",
+          "prenoms2": "Marie Cecille",
           "notes": ""
         }
       ]
     },
     {
       "annee": 1818,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta31dee31c4757fa4b/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-10",
+      "modifieLe": "2026-12-20",
       "mariages": [
         {
           "acte": 1,
-          "scan": 2,
+          "scan": 3,
           "date": "1818-01-24",
           "nom1": "MARIJON",
           "prenoms1": "Paul",
@@ -1030,37 +1030,37 @@
         },
         {
           "acte": 2,
-          "scan": 3,
+          "scan": 4,
           "date": "1818-02-05",
           "nom1": "RIFFARD",
           "prenoms1": "Louis",
           "nom2": "LAFONT",
-          "prenoms2": "Magdeleine",
+          "prenoms2": "Magdelaine",
           "notes": ""
         },
         {
           "acte": 3,
-          "scan": 4,
+          "scan": 5,
           "date": "1818-04-16",
           "nom1": "BOIS",
-          "prenoms1": "Antoine",
+          "prenoms1": "Jean Antoine",
           "nom2": "SEITE",
           "prenoms2": "Marie Magdelaine",
           "notes": ""
         },
         {
           "acte": 4,
-          "scan": 5,
+          "scan": 6,
           "date": "1818-04-16",
           "nom1": "DESSUS",
           "prenoms1": "Louis",
-          "nom2": "PERELE",
-          "prenoms2": "Thérèse",
+          "nom2": "PEREL",
+          "prenoms2": "Thérèze",
           "notes": ""
         },
         {
           "acte": 5,
-          "scan": 6,
+          "scan": 7,
           "date": "1818-05-07",
           "nom1": "GAILLARD",
           "prenoms1": "Jean Pierre",
@@ -1070,7 +1070,7 @@
         },
         {
           "acte": 6,
-          "scan": 7,
+          "scan": 8,
           "date": "1818-05-11",
           "nom1": "IMBERT",
           "prenoms1": "Jean Joseph",
@@ -1080,28 +1080,28 @@
         },
         {
           "acte": 7,
-          "scan": 8,
+          "scan": 9,
           "date": "1818-10-08",
           "nom1": "NURY",
           "prenoms1": "Louis",
           "nom2": "BOURDELY",
-          "prenoms2": "Marie",
+          "prenoms2": "Marie dite Catherine",
           "notes": ""
         },
         {
           "acte": 8,
-          "scan": 9,
+          "scan": 10,
           "date": "1818-12-03",
           "nom1": "CROZE",
           "prenoms1": "François",
           "nom2": "RANC",
-          "prenoms2": "Marie Rose",
+          "prenoms2": "Marie Roze",
           "notes": ""
         },
         {
           "acte": 9,
-          "scan": 10,
-          "date": "1818-12-13",
+          "scan": 11,
+          "date": "1818-12-10",
           "nom1": "AIMARD",
           "prenoms1": "Jean Antoine",
           "nom2": "BOURRET",
@@ -1112,54 +1112,54 @@
     },
     {
       "annee": 1819,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta624f14249e7ad8f7/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-10",
+      "modifieLe": "2026-12-20",
       "mariages": [
         {
           "acte": 1,
-          "scan": 2,
+          "scan": 3,
           "date": "1819-02-01",
           "nom1": "FRAISSE",
           "prenoms1": "Jean Claude",
           "nom2": "CHANAL",
-          "prenoms2": "Marie Anne",
+          "prenoms2": "Marianne",
           "notes": ""
         },
         {
           "acte": 2,
-          "scan": 3,
-          "date": "1819-02-25",
-          "nom1": "PARIS",
-          "prenoms1": "Jacques",
-          "nom2": "ROUZET",
-          "prenoms2": "Marie Anne",
-          "notes": ""
-        },
-        {
-          "acte": 3,
           "scan": 4,
           "date": "1819-02-25",
           "nom1": "ROUX",
           "prenoms1": "Jean Louis",
-          "nom2": "SOUBEIRAN",
+          "nom2": "SOUBEYRAND",
           "prenoms2": "Anne",
           "notes": ""
         },
         {
-          "acte": 4,
+          "acte": 3,
           "scan": 5,
+          "date": "1819-02-25",
+          "nom1": "PARIS",
+          "prenoms1": "Jacques",
+          "nom2": "ROUZET",
+          "prenoms2": "Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 6,
           "date": "1819-05-06",
           "nom1": "GALHARD",
           "prenoms1": "Jean Antoine",
           "nom2": "MOULY",
-          "prenoms2": "Marie Anne",
-          "notes": ""
+          "prenoms2": "Marianne",
+          "notes": "GALHARD ?"
         },
         {
           "acte": 5,
-          "scan": 6,
+          "scan": 7,
           "date": "1819-05-18",
           "nom1": "CHARE",
           "prenoms1": "Jean Joseph",
@@ -1169,7 +1169,7 @@
         },
         {
           "acte": 6,
-          "scan": 7,
+          "scan": 8,
           "date": "1819-05-31",
           "nom1": "RIFFARD",
           "prenoms1": "Jean Pierre",
@@ -1179,27 +1179,27 @@
         },
         {
           "acte": 7,
-          "scan": 8,
+          "scan": 9,
           "date": "1819-09-05",
           "nom1": "COTTA",
           "prenoms1": "Just Frédéric",
-          "nom2": "CHAMBARLLAC",
+          "nom2": "CHAMBARLHAC DE SOLEILLAC",
           "prenoms2": "Jeanne Marie Adelaïde",
           "notes": ""
         },
         {
           "acte": 8,
-          "scan": 9,
+          "scan": 10,
           "date": "1819-09-23",
           "nom1": "MATHON",
           "prenoms1": "Louis",
-          "nom2": "LÉVÊQUE",
-          "prenoms2": "Rose",
+          "nom2": "LÉVÈQUE",
+          "prenoms2": "Marie Rose",
           "notes": ""
         },
         {
           "acte": 9,
-          "scan": 10,
+          "scan": 11,
           "date": "1819-11-09",
           "nom1": "SABAROT",
           "prenoms1": "Joseph",
@@ -1211,14 +1211,14 @@
     },
     {
       "annee": 1820,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta7a92112bb6dabcff/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-12",
+      "modifieLe": "2026-12-20",
       "mariages": [
         {
           "acte": 1,
-          "scan": 2,
+          "scan": 3,
           "date": "1820-01-17",
           "nom1": "DESSUS",
           "prenoms1": "Louis",
@@ -1228,16 +1228,6 @@
         },
         {
           "acte": 2,
-          "scan": 3,
-          "date": "1820-01-20",
-          "nom1": "BESSON",
-          "prenoms1": "Louis",
-          "nom2": "NURY",
-          "prenoms2": "Marie Françoise",
-          "notes": ""
-        },
-        {
-          "acte": 3,
           "scan": 4,
           "date": "1820-01-20",
           "nom1": "SOUCHE",
@@ -1247,8 +1237,18 @@
           "notes": ""
         },
         {
-          "acte": 4,
+          "acte": 3,
           "scan": 5,
+          "date": "1820-01-20",
+          "nom1": "BESSON",
+          "prenoms1": "Louis",
+          "nom2": "NURY",
+          "prenoms2": "Marie Françoise",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 6,
           "date": "1820-02-08",
           "nom1": "FRAISSE",
           "prenoms1": "Jean Pierre",
@@ -1258,22 +1258,22 @@
         },
         {
           "acte": 5,
-          "scan": 6,
+          "scan": 7,
           "date": "1820-04-21",
           "nom1": "DALLARD",
-          "prenoms1": "Jacques",
+          "prenoms1": "Jacques dit Alexis",
           "nom2": "BERTHOLET",
           "prenoms2": "Rose",
           "notes": ""
         },
         {
           "acte": 6,
-          "scan": 7,
+          "scan": 8,
           "date": "1820-05-22",
           "nom1": "BRUGIERRE",
           "prenoms1": "Jean",
           "nom2": "RIFFARD",
-          "prenoms2": "Rose",
+          "prenoms2": "Roze",
           "notes": ""
         }
       ]
@@ -1368,10 +1368,10 @@
     },
     {
       "annee": 1823,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta444aead0b5c4d7a2/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-10",
+      "modifieLe": "2026-12-20",
       "mariages": [
         {
           "acte": 1,
@@ -1380,7 +1380,7 @@
           "nom1": "COTTA",
           "prenoms1": "Jean Pierre",
           "nom2": "COTTA",
-          "prenoms2": "Anne",
+          "prenoms2": "Anne Marie Persile",
           "notes": ""
         },
         {
@@ -1388,7 +1388,7 @@
           "scan": 3,
           "date": "1823-01-23",
           "nom1": "AUBERT",
-          "prenoms1": "Jean Pierre",
+          "prenoms1": "Jean Pierre Victor",
           "nom2": "MATHON",
           "prenoms2": "Rose",
           "notes": ""
@@ -1401,7 +1401,7 @@
           "prenoms1": "Jean",
           "nom2": "MARIE",
           "prenoms2": "Anne",
-          "notes": ""
+          "notes": "Dit Surel"
         },
         {
           "acte": 4,
@@ -1419,7 +1419,7 @@
           "date": "1823-02-10",
           "nom1": "COTTA",
           "prenoms1": "Jean Louis",
-          "nom2": "COURTHIAL",
+          "nom2": "COURTIAL",
           "prenoms2": "Agathe",
           "notes": ""
         },
@@ -1428,7 +1428,7 @@
           "scan": 7,
           "date": "1823-02-17",
           "nom1": "RIOU",
-          "prenoms1": "Jean",
+          "prenoms1": "Jean Pierre",
           "nom2": "FIRMIN",
           "prenoms2": "Pauline",
           "notes": ""
@@ -1437,7 +1437,7 @@
           "acte": 7,
           "scan": 8,
           "date": "1823-02-18",
-          "nom1": "DEJOUR",
+          "nom1": "DEJOUX",
           "prenoms1": "Jean",
           "nom2": "BOURG",
           "prenoms2": "Rose",
@@ -1470,7 +1470,7 @@
           "nom1": "GIFFON",
           "prenoms1": "Jean Louis",
           "nom2": "RANC",
-          "prenoms2": "Rose",
+          "prenoms2": "Roze",
           "notes": ""
         },
         {
@@ -1488,7 +1488,7 @@
           "scan": 13,
           "date": "1823-11-18",
           "nom1": "DALARD",
-          "prenoms1": "Jean Pierre",
+          "prenoms1": "Jean Pierre dit Jean-Louis",
           "nom2": "DREVET",
           "prenoms2": "Marie",
           "notes": ""
@@ -1497,10 +1497,10 @@
     },
     {
       "annee": 1824,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta00408844cba1ffca/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-10",
+      "modifieLe": "2026-12-20",
       "mariages": [
         {
           "acte": 1,
@@ -1509,14 +1509,14 @@
           "nom1": "VOLLE",
           "prenoms1": "Jean François",
           "nom2": "AULAGNER",
-          "prenoms2": "Thérèse",
+          "prenoms2": "Thérèze",
           "notes": ""
         },
         {
           "acte": 2,
           "scan": 3,
           "date": "1824-02-17",
-          "nom1": "MOURIER",
+          "nom1": "MARION",
           "prenoms1": "Jean Pierre",
           "nom2": "CHAMBONNET",
           "prenoms2": "Marianne",
@@ -1524,17 +1524,17 @@
         },
         {
           "acte": 3,
-          "scan": 4,
+          "scan": 5,
           "date": "1824-02-23",
           "nom1": "LAVIS",
           "prenoms1": "Joseph",
           "nom2": "PIZOT",
-          "prenoms2": "Rose",
-          "notes": ""
+          "prenoms2": "Marie Rose",
+          "notes": "Procuration vue 4"
         },
         {
           "acte": 4,
-          "scan": 5,
+          "scan": 6,
           "date": "1824-10-01",
           "nom1": "HILAIRE",
           "prenoms1": "Jean Pierre",
@@ -1544,7 +1544,7 @@
         },
         {
           "acte": 5,
-          "scan": 6,
+          "scan": 7,
           "date": "1824-10-18",
           "nom1": "PARIS",
           "prenoms1": "Joseph",
@@ -1554,7 +1554,7 @@
         },
         {
           "acte": 6,
-          "scan": 7,
+          "scan": 8,
           "date": "1824-10-29",
           "nom1": "BRUGÈRE",
           "prenoms1": "Jean François Régis",
@@ -1564,9 +1564,9 @@
         },
         {
           "acte": 7,
-          "scan": 8,
+          "scan": 9,
           "date": "1824-11-09",
-          "nom1": "MARION",
+          "nom1": "MOURIER",
           "prenoms1": "Claude",
           "nom2": "BESSON",
           "prenoms2": "Marianne",
@@ -1576,10 +1576,10 @@
     },
     {
       "annee": 1825,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtaf6f96393fc68aff0/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-10",
+      "modifieLe": "2026-12-20",
       "mariages": [
         {
           "acte": 1,
@@ -1588,7 +1588,7 @@
           "nom1": "CHANEAC",
           "prenoms1": "Paul",
           "nom2": "DEMOLINES",
-          "prenoms2": "Rose",
+          "prenoms2": "Roze",
           "notes": ""
         },
         {
@@ -1596,7 +1596,7 @@
           "scan": 3,
           "date": "1825-02-13",
           "nom1": "BOURG",
-          "prenoms1": "Victor R…",
+          "prenoms1": "Victor Romain",
           "nom2": "PEREL",
           "prenoms2": "Henriette",
           "notes": ""
@@ -1615,7 +1615,7 @@
           "acte": 4,
           "scan": 5,
           "date": "1825-08-25",
-          "nom1": "AULOGNY",
+          "nom1": "AULAGNET",
           "prenoms1": "Joseph",
           "nom2": "VOLLE",
           "prenoms2": "Marie",
@@ -1625,17 +1625,17 @@
           "acte": 5,
           "scan": 6,
           "date": "1825-08-25",
-          "nom1": "DUSSAUD",
+          "nom1": "DUSSAUT",
           "prenoms1": "Antoine",
           "nom2": "VIGNE",
-          "prenoms2": "Marie Thérèse",
+          "prenoms2": "Marie Thérèze",
           "notes": ""
         },
         {
           "acte": 6,
           "scan": 7,
           "date": "1825-09-06",
-          "nom1": "AGMARD",
+          "nom1": "EYMARD",
           "prenoms1": "Louis",
           "nom2": "COTTA",
           "prenoms2": "Marie Rose",
@@ -1645,10 +1645,10 @@
     },
     {
       "annee": 1826,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtadb34718d75fe87ec/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-10",
+      "modifieLe": "2026-12-20",
       "mariages": [
         {
           "acte": 1,
@@ -1665,7 +1665,7 @@
           "scan": 3,
           "date": "1826-01-27",
           "nom1": "RANC",
-          "prenoms1": "Jean François",
+          "prenoms1": "Jean François Régis",
           "nom2": "ROCHE",
           "prenoms2": "Marguerite",
           "notes": ""
@@ -1685,7 +1685,7 @@
           "scan": 5,
           "date": "1826-02-04",
           "nom1": "VIGNE",
-          "prenoms1": "P…",
+          "prenoms1": "Jean Pierre",
           "nom2": "CHARRE",
           "prenoms2": "Magdeleine",
           "notes": ""
@@ -1694,7 +1694,7 @@
           "acte": 5,
           "scan": 6,
           "date": "1826-02-06",
-          "nom1": "CHASSONS",
+          "nom1": "CHASSON",
           "prenoms1": "Jean Pierre",
           "nom2": "RANC",
           "prenoms2": "Marianne",
@@ -1706,7 +1706,7 @@
           "date": "1826-04-20",
           "nom1": "VALLETTE",
           "prenoms1": "Jean Pierre",
-          "nom2": "CHABON",
+          "nom2": "CHAPON",
           "prenoms2": "Marie",
           "notes": ""
         },
@@ -1724,9 +1724,9 @@
           "acte": 8,
           "scan": 9,
           "date": "1826-08-31",
-          "nom1": "AIMARD",
-          "prenoms1": "Alain",
-          "nom2": "BRUGIERE",
+          "nom1": "AYMARD",
+          "prenoms1": "Alexis",
+          "nom2": "BRUGIÈRE",
           "prenoms2": "Henriette",
           "notes": ""
         },
@@ -1735,8 +1735,8 @@
           "scan": 10,
           "date": "1826-09-16",
           "nom1": "SEYTE",
-          "prenoms1": "Jean",
-          "nom2": "VALLETE",
+          "prenoms1": "Jean Claude",
+          "nom2": "VALETTE",
           "prenoms2": "Catherine",
           "notes": ""
         },
@@ -1754,10 +1754,10 @@
     },
     {
       "annee": 1827,
-      "complet": false,
+      "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta6fecf5206273fa6f/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-10",
+      "modifieLe": "2026-12-20",
       "mariages": [
         {
           "acte": 1,
@@ -1774,16 +1774,16 @@
           "scan": 3,
           "date": "1827-02-12",
           "nom1": "CHABAL",
-          "prenoms1": "Jean Henri",
+          "prenoms1": "Jean Henry",
           "nom2": "FRAISSE",
-          "prenoms2": "Jeanne",
+          "prenoms2": "Françoise dite Suzanne",
           "notes": ""
         },
         {
           "acte": 3,
           "scan": 4,
           "date": "1827-02-19",
-          "nom1": "MOURIER",
+          "nom1": "MONDON",
           "prenoms1": "Pierre",
           "nom2": "ARNAUD",
           "prenoms2": "Marie Rose",
@@ -1794,8 +1794,8 @@
           "scan": 5,
           "date": "1827-02-21",
           "nom1": "BOURG",
-          "prenoms1": "Alexandre",
-          "nom2": "ROLAND",
+          "prenoms1": "Alexandre Victorien",
+          "nom2": "RAVAUD",
           "prenoms2": "Jeanne",
           "notes": ""
         },
@@ -1804,55 +1804,25 @@
           "scan": 6,
           "date": "1827-02-22",
           "nom1": "SAGNES",
-          "prenoms1": "Etienne",
-          "nom2": "BÉAL",
+          "prenoms1": "Etienne Louis",
+          "nom2": "BEAL",
           "prenoms2": "Marianne",
           "notes": ""
         },
         {
           "acte": 6,
           "scan": 7,
-          "date": "1827-02-27",
-          "nom1": "CHABANNE",
-          "prenoms1": "Régis",
-          "nom2": "CROZE",
-          "prenoms2": "Marianne",
-          "notes": ""
-        },
-        {
-          "acte": 7,
-          "scan": 8,
-          "date": "1827-04-30",
-          "nom1": "NURY",
-          "prenoms1": "Jean Pierre",
-          "nom2": "COURTIAL",
-          "prenoms2": "Jeanne Marie",
-          "notes": ""
-        },
-        {
-          "acte": 8,
-          "scan": 9,
-          "date": "1827-05-25",
-          "nom1": "CHARRE",
-          "prenoms1": "Alain",
-          "nom2": "RIFFARD",
-          "prenoms2": "Anne",
-          "notes": ""
-        },
-        {
-          "acte": 9,
-          "scan": 10,
-          "date": "1827-08-24",
+          "date": "1827-02-24",
           "nom1": "BRUGIÈRE",
-          "prenoms1": "Pierre",
+          "prenoms1": "Jean Pierre",
           "nom2": "DEVIDAL",
           "prenoms2": "Rose",
           "notes": ""
         },
         {
-          "acte": 10,
-          "scan": 11,
-          "date": "1827-08-25",
+          "acte": 7,
+          "scan": 8,
+          "date": "1827-02-25",
           "nom1": "BRUGIÈRE",
           "prenoms1": "Jean Pierre",
           "nom2": "CHABRIOL",
@@ -1860,13 +1830,33 @@
           "notes": ""
         },
         {
-          "acte": 11,
-          "scan": 12,
+          "acte": 8,
+          "scan": 9,
+          "date": "1827-02-27",
+          "nom1": "CHABANAS",
+          "prenoms1": "Régis",
+          "nom2": "CROZE",
+          "prenoms2": "Marianne",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 11,
+          "date": "1827-05-25",
+          "nom1": "CHARRE",
+          "prenoms1": "Alexis",
+          "nom2": "RIFFARD",
+          "prenoms2": "Anne",
+          "notes": "Procuration vue 12"
+        },
+        {
+          "acte": 10,
+          "scan": 13,
           "date": "1827-11-05",
           "nom1": "FAURE",
           "prenoms1": "Paul",
           "nom2": "CHARRE",
-          "prenoms2": "Marie Rose",
+          "prenoms2": "Marie Roze",
           "notes": ""
         }
       ]
