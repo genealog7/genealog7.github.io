@@ -1,0 +1,90 @@
+---
+layout: layout.njk
+pagination:
+  data: naissances
+  resolve: values
+  size: 1
+  alias: donnees
+permalink: "/{{ donnees.commune.slug }}/naissances/"
+scripts:
+  - /js/js-table-filter-v2.js
+  - /js/js-table-sorter-v2.js
+eleventyComputed:
+  title: "Naissances {{ donnees.commune.nom | aLieu }} – Genealog7"
+  description: "Liste des naissances {{ donnees.commune.nom | aLieu }} (Ardèche), relevées dans les registres d'état civil de plus de 100 ans."
+  miseAJour: "{{ donnees.misAJourLe }}"
+---
+{%- set a = donnees | analyserNaissances -%}
+{%- set commune = donnees.commune -%}
+{%- set actif = "naissances" -%}
+{% include "onglets.njk" %}
+<h2>Naissances {{ donnees.commune.nom | aLieu }} <span class="periode">({{ a.premiereAnnee }}–{{ a.derniereAnnee }})</span></h2>
+
+<p class="discret">Seuls les registres de naissance de plus de 100 ans sont publiés.</p>
+
+<div class="filtre">
+  <label for="filtre">Filtrer</label>
+  <input id="filtre" type="search" data-table="#naissances" data-count="#compteur" placeholder="Nom, prénom, année…" autocomplete="off">
+  <span id="compteur" class="compteur" aria-live="polite">{{ a.nbNaissances }}</span>
+</div>
+
+<div class="tableau">
+<table id="naissances" class="table-sorter">
+  <thead>
+    <tr>
+      <th scope="col">N°</th>
+      <th scope="col" data-sort="date">Date</th>
+      <th scope="col" data-sort="string">Sexe</th>
+      <th scope="col" data-sort="string">Nom</th>
+      <th scope="col" data-sort="string">Prénoms</th>
+      <th scope="col">Notes</th>
+      <th scope="col"><span class="sr-only">Acte</span></th>
+    </tr>
+  </thead>
+  <tbody>
+  {%- for registre in donnees.registres %}{% for n in registre.naissances %}
+    <tr>
+      <td>{{ n.acte }}</td>
+      <td>{{ n.date | dateFr }}</td>
+      <td>{{ n.sexe | sexeLibelle }}</td>
+      <td>{{ n.nom }}</td>
+      <td>{{ n.prenoms }}</td>
+      <td>{{ n.notes }}</td>
+      <td>{% set lien = registre.url | lienActe(n.scan) %}{% if lien %}<a href="{{ lien }}" target="_blank" rel="noopener noreferrer" class="acte" title="Voir l'acte sur le site des Archives" aria-label="Voir l'acte n° {{ n.acte }} de {{ registre.annee }} sur le site des Archives">{% include "icone-acte.njk" %}</a>{% endif %}</td>
+    </tr>
+  {%- endfor %}{% endfor %}
+  </tbody>
+</table>
+</div>
+
+<section>
+  <h3>{% if a.sansNaissance.length == 0 %}Aucune année sans naissance{% elif a.sansNaissance.length == 1 %}Une année sans naissance{% else %}{{ a.sansNaissance.length }} années sans naissance{% endif %}</h3>
+  {% if a.sansNaissance.length %}
+  <p>Ces années ont été relues en entier et ne contiennent aucun acte de naissance :</p>
+  <ul>
+    {% for r in a.sansNaissance %}<li><strong>{% if r.url %}<a href="{{ r.url }}" target="_blank" rel="noopener noreferrer" title="Ouvrir le registre de {{ r.annee }} sur le site des Archives">{{ r.annee }}</a>{% else %}{{ r.annee }}{% endif %}</strong>{% if r.notes %} – {{ r.notes }}{% endif %}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+</section>
+
+<section>
+  <h3>Naissances par table décennale</h3>
+  <div class="graphique-defilant">
+    {{ a.decennies | graphiqueDecennal("Nombre de naissances " + (donnees.commune.nom | aLieu) + " par table décennale", { cle: "naissances", mot: "naissance" }) | safe }}
+  </div>
+  <p class="discret">
+    Naissances comptées par année de registre. Seules les années relues en entier et vieilles de plus de 100 ans sont publiées :
+    une table décennale peut donc n'être qu'en partie représentée.
+  </p>
+  <details>
+    <summary>Voir les valeurs</summary>
+    <table class="valeurs">
+      <thead><tr><th scope="col">Période</th><th scope="col">Naissances</th></tr></thead>
+      <tbody>
+        {% for t in a.decennies %}<tr><td>{{ t.label }}</td><td>{{ t.naissances }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </details>
+</section>

@@ -15,6 +15,9 @@ eleventyComputed:
   miseAJour: "{{ donnees.misAJourLe }}"
 ---
 {%- set a = donnees | analyser -%}
+{%- set commune = donnees.commune -%}
+{%- set actif = "mariages" -%}
+{% include "onglets.njk" %}
 <h2>Mariages {{ donnees.commune.nom | aLieu }} <span class="periode">({{ a.premiereAnnee }}–{{ a.derniereAnnee }})</span></h2>
 
 <div class="filtre">

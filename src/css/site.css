@@ -84,6 +84,12 @@ summary { cursor: pointer; color: var(--lien); }
 .valeurs { width: auto; margin-top: .5rem; }
 .valeurs td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
 
+/* Sous-menu d'une commune : Mariages | Naissances */
+.onglets { display: flex; gap: 1.5rem; margin: 1rem 0 .25rem; border-bottom: 1px solid var(--trait); }
+.onglets a { padding: .3rem .1rem; margin-bottom: -1px; color: var(--lien); text-decoration: none; border-bottom: 3px solid transparent; }
+.onglets a:hover, .onglets a:focus-visible { border-bottom-color: var(--ciel); }
+.onglets a[aria-current="page"] { color: inherit; font-weight: 600; border-bottom-color: var(--ciel); }
+
 /* Navigation et bouton du champ de recherche de l'accueil */
 .menu { margin-left: auto; }
 .filtre button { padding: .4rem .9rem; font: inherit; color: inherit; background: var(--entete); border: 0; border-left: 1px solid var(--trait); cursor: pointer; }

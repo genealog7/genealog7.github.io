@@ -4,6 +4,7 @@ Publie les données saisies dans l'application MVC (dossier parent : ce dossier 
 
 ```
 Application MVC (local, SQLite)  --Exporter vers Eleventy-->  src/_data/mariages/<commune>.json
+                                                              src/_data/naissances/<commune>.json
                                                                         |
                                                               npm run build  -->  _site/  -->  hébergement
 ```
@@ -12,6 +13,10 @@ Application MVC (local, SQLite)  --Exporter vers Eleventy-->  src/_data/mariages
 
 1. Dans l'application MVC : **Communes → Mariages → « Exporter vers Eleventy »**
    (écrit `src/_data/mariages/<commune>.json`, dossier réglable via `Eleventy:DossierMariages` dans `appsettings.json`).
+   **Naissances** : bouton « Exporter vers Eleventy » de `/Naissances/Index/<commune>` (ou « Tout exporter »), dans `src/_data/naissances/`
+   (`Eleventy:DossierNaissances`). Seuls les registres **complets** et de **plus de 100 ans** sont écrits : jusqu'au registre 1925 en 2026,
+   1926 en 2027, etc. (`ExportEleventy.DerniereAnneeNaissances` = année du jour − 101). Le filtre est dans l'application, jamais dans le site :
+   le dépôt est public et son historique définitif. **Penser à réexporter le 1er janvier** pour publier l'année qui devient communicable.
 2. Ici : `npm run build` (ou `npm run serve` pour prévisualiser sur http://localhost:8080), puis commiter et pousser : l'Action GitHub publie le site.
 
 ## Pages
@@ -20,6 +25,7 @@ Application MVC (local, SQLite)  --Exporter vers Eleventy-->  src/_data/mariages
 |---|---|
 | `/` | `src/index.njk` |
 | `/<commune>/mariages/` | `src/mariages.njk` : une page par fichier JSON de `src/_data/mariages/` |
+| `/<commune>/naissances/` | `src/naissances.njk` : une page par fichier JSON de `src/_data/naissances/` ; sous-menu Mariages \| Naissances (`src/_includes/onglets.njk`) quand la commune a les deux |
 | `/recherche/` | `src/recherche.njk` + `src/js/recherche-page.js` : recherche dans toutes les communes (voir ci-dessous) |
 | `/recherche/index.json` | `src/recherche-index.njk` : index de tous les mariages, chargé par la page de recherche |
 | `/blog/` | `src/blog/index.njk` : liste des articles (collection `blog`) |
@@ -27,6 +33,15 @@ Application MVC (local, SQLite)  --Exporter vers Eleventy-->  src/_data/mariages
 
 Ajouter une commune = exporter son JSON : la page `/<slug>/mariages/` apparaît toute seule
 et la page d'accueil la liste automatiquement.
+
+## Format du JSON des naissances
+
+`{ commune: {id, nom, slug}, misAJourLe, registres: [ {annee, complet, url, notes, modifieLe, naissances: [ {acte, scan, date, sexe, nom, prenoms, notes} ]} ] }`
+
+* `sexe` : `M` ou `F` (affiché « Garçon » / « Fille »). Tous les registres exportés sont complets ; un registre complet sans naissance est listé dans « années sans naissance ».
+* Calculs : `lib/naissances.js` (`analyserNaissances`, `miseAJourGlobale`) ; le graphique décennal est celui des mariages (`graphiqueDecennal(…, { cle: "naissances", mot: "naissance" })`).
+* Tant qu'aucun fichier n'existe, `eleventy.config.js` fournit un objet vide (`addGlobalData("naissances", {})`) : le build ne plante pas.
+* Pas encore dans la recherche générale (`/recherche/` ne cherche que les mariages).
 
 ## Blog
 

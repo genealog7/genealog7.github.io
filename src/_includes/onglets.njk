@@ -1,0 +1,10 @@
+{#- Sous-menu d'une commune : Mariages | Naissances. Variables attendues : commune (objet {slug}) et actif ("mariages" ou "naissances").
+    N'affiche rien si la commune n'a qu'un seul type d'actes publié. -#}
+{%- set aMariages = mariages[commune.slug] and mariages[commune.slug].registres.length -%}
+{%- set aNaissances = naissances[commune.slug] and naissances[commune.slug].registres.length -%}
+{%- if aMariages and aNaissances %}
+<nav class="onglets" aria-label="Types d'actes">
+  <a href="{{ ('/' + commune.slug + '/mariages/') | url }}"{% if actif == "mariages" %} aria-current="page"{% endif %}>Mariages</a>
+  <a href="{{ ('/' + commune.slug + '/naissances/') | url }}"{% if actif == "naissances" %} aria-current="page"{% endif %}>Naissances</a>
+</nav>
+{% endif -%}

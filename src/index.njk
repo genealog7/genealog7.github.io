@@ -4,7 +4,7 @@ title: Genealog7 – Registres d'état civil de l'Ardèche
 description: Mariages relevés dans les registres d'état civil de l'Ardèche, commune par commune.
 permalink: /
 eleventyComputed:
-  miseAJour: "{{ (mariages | communes).misAJourLe }}"
+  miseAJour: "{{ [mariages, naissances] | miseAJourGlobale }}"
 ---
 {%- set accueil = mariages | communes -%}
 <h2>Registres d'état civil de l'Ardèche</h2>
