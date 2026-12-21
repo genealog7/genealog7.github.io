@@ -1,0 +1,433 @@
+{
+  "commune": {
+    "id": "07209",
+    "nom": "Saint-Andéol-de-Fourchades",
+    "slug": "saint-andeol-de-fourchades"
+  },
+  "misAJourLe": "2026-12-21",
+  "registres": [
+    {
+      "annee": 1923,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648255/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-21",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1923-01-12",
+          "sexe": "F",
+          "nom": "CURINIER",
+          "prenoms": "Marie Victoria Régina",
+          "notes": "(Marius Emile Julien + Maria Fanny Noyer)"
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1923-02-28",
+          "sexe": "M",
+          "nom": "RAYNAUD",
+          "prenoms": "Pierre Louis",
+          "notes": "(Louis + Louise Vinson)"
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1923-03-02",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Maria Louise",
+          "notes": "(Régis Joseph + Maria Joséphine Dallard)"
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1923-03-15",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Marius Joseph",
+          "notes": "(Adrien Henri + Séraphie Lévèque)"
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1923-04-01",
+          "sexe": "F",
+          "nom": "BLANC",
+          "prenoms": "Anaïs Victoria",
+          "notes": "(Pierre + Marie Anastasie Redon)"
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1923-05-12",
+          "sexe": "M",
+          "nom": "RIFFARD",
+          "prenoms": "Noë Elie Marius",
+          "notes": "(Elie + Louise Marie Noyer)"
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1923-06-21",
+          "sexe": "F",
+          "nom": "BOURDELY",
+          "prenoms": "Céline Germaine",
+          "notes": "(Pierre + Joséphine Marie Moulin)"
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1923-06-24",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Jeanne Marie Eugénie",
+          "notes": "(Laurent Joseph Valentin + Sophie Marie Raynaud)"
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1923-07-01",
+          "sexe": "M",
+          "nom": "CHÂTAIN",
+          "prenoms": "Aristide Lucien Albert",
+          "notes": "(Pierre Régis + Victorine Descours)"
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1923-07-04",
+          "sexe": "F",
+          "nom": "CHAMPAUZAS",
+          "prenoms": "Marguerite Eugénie Fernande",
+          "notes": "(Félix + Marie Fanny Séraphie Charre)"
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1923-08-02",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Emile Georges",
+          "notes": "(Joseph Pierre + Léonie Victoire Dallard)"
+        },
+        {
+          "acte": 12,
+          "scan": 8,
+          "date": "1923-09-21",
+          "sexe": "M",
+          "nom": "MARTIN",
+          "prenoms": "Marius Lazare",
+          "notes": "(Adolphe + Victoria Maria Charre)"
+        },
+        {
+          "acte": 13,
+          "scan": 7,
+          "date": "1923-09-24",
+          "sexe": "F",
+          "nom": "TEYSSIER",
+          "prenoms": "Cyprienne Herminie",
+          "notes": "(Baptiste + Noëmie Imbert)"
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1923-10-21",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Marie Adrienne",
+          "notes": "(Lorent Edouard + Marie Louise Arnaud)"
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1923-10-31",
+          "sexe": "F",
+          "nom": "BONHOMME",
+          "prenoms": "Régina Félicie Rosalie",
+          "notes": "(Régis + Marie Irma Plantier)"
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1923-12-28",
+          "sexe": "M",
+          "nom": "SOUBEYRAND",
+          "prenoms": "André Rogé",
+          "notes": "(Charles + Eugénie Noémie Reynaud)"
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1923-12-30",
+          "sexe": "F",
+          "nom": "CURINIER",
+          "prenoms": "Marie Régina",
+          "notes": "(Marius + Maria Noyer)"
+        }
+      ]
+    },
+    {
+      "annee": 1924,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648256/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-21",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1924-01-21",
+          "sexe": "F",
+          "nom": "LÉVÈQUE",
+          "prenoms": "Georgette Germaine",
+          "notes": "(Ludovic + Marie Debard)"
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1924-01-22",
+          "sexe": "M",
+          "nom": "CHANÉAC",
+          "prenoms": "Reymon Emile",
+          "notes": "(Emile + Marie Vigne)"
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1924-02-05",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Joseph Marius",
+          "notes": "(Adrien Henri + Séraphie Lévèque)"
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1924-02-11",
+          "sexe": "M",
+          "nom": "BONHOMME",
+          "prenoms": "Gabriel Marius",
+          "notes": "(X + Maria Bonhomme)"
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1924-04-10",
+          "sexe": "M",
+          "nom": "EXBRAYAT",
+          "prenoms": "Rémy Louis",
+          "notes": "(Rémy + Séraphie Vallier)"
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1924-02-21",
+          "sexe": "F",
+          "nom": "CHANÉAC",
+          "prenoms": "Eugénie Marie Céline",
+          "notes": "Acte de notoriété (mais annulé)"
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1924-06-18",
+          "sexe": "M",
+          "nom": "FAURE",
+          "prenoms": "Régis Marcel Henri",
+          "notes": "(Régis + Eugénie Redon)"
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1924-08-03",
+          "sexe": "F",
+          "nom": "LAFFONT",
+          "prenoms": "Marthe Antoinette",
+          "notes": "(Henri + Marie Noyer)"
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1924-09-25",
+          "sexe": "M",
+          "nom": "RAVAUD",
+          "prenoms": "Louis Hilarion",
+          "notes": "(Louis + Eugénie Bourdely)"
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1924-10-06",
+          "sexe": "M",
+          "nom": "CHARRE",
+          "prenoms": "Joseph Célestin Eugène",
+          "notes": "(Joseph + Marie Lévèque)"
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1924-10-23",
+          "sexe": "M",
+          "nom": "BLANCHARD",
+          "prenoms": "Adrien Maurice Valentin",
+          "notes": "(Adrien Louis Valentin + Emilie Vigne)"
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1924-10-24",
+          "sexe": "F",
+          "nom": "CHARRE",
+          "prenoms": "Maria Victoria",
+          "notes": "(Louis Eugène Antonin + Judith Rosalie dite Victoria Mounier)"
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1900-01-14",
+          "sexe": "M",
+          "nom": "BLANCHARD",
+          "prenoms": "Emile Victorin Jérémie",
+          "notes": "Rectification (mais annulée)"
+        },
+        {
+          "acte": 14,
+          "scan": 9,
+          "date": "1906-08-21",
+          "sexe": "F",
+          "nom": "PEYRIN",
+          "prenoms": "Marie Anaïs",
+          "notes": "Jugement déclaratif (mais annulé)"
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1924-12-09",
+          "sexe": "M",
+          "nom": "NURY",
+          "prenoms": "Raoul Fernand",
+          "notes": "1er jumeau (Victor + Marie Ville)"
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1924-12-09",
+          "sexe": "M",
+          "nom": "NURY",
+          "prenoms": "Georges Lucien",
+          "notes": "2ème jumeau (Victor + Marie Ville)"
+        }
+      ]
+    },
+    {
+      "annee": 1925,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648257/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-21",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1900-01-14",
+          "sexe": "M",
+          "nom": "BLANCHARD",
+          "prenoms": "Emile Victorin Jérémie",
+          "notes": "Ordonnance de rectification"
+        },
+        {
+          "acte": 2,
+          "scan": 3,
+          "date": "1906-08-21",
+          "sexe": "F",
+          "nom": "PEYRIN",
+          "prenoms": "Marie Anaïs",
+          "notes": "Jugement déclaratif de naissance"
+        },
+        {
+          "acte": 3,
+          "scan": 4,
+          "date": "1925-03-19",
+          "sexe": "M",
+          "nom": "CURINIER",
+          "prenoms": "Marius Joseph Régis",
+          "notes": "(Marius Emile Julien + Fanny Marie Victoire Noyer)"
+        },
+        {
+          "acte": 4,
+          "scan": 4,
+          "date": "1925-03-23",
+          "sexe": "M",
+          "nom": "CHANEAC",
+          "prenoms": "Baptiste Emile",
+          "notes": "(Joseph Régis Emile + Marie Séraphie Vigne)"
+        },
+        {
+          "acte": 5,
+          "scan": 5,
+          "date": "1925-04-22",
+          "sexe": "F",
+          "nom": "MARION",
+          "prenoms": "Berthe Anais Aline",
+          "notes": "(Louis Adrien + Célina Marie Riffard)"
+        },
+        {
+          "acte": 6,
+          "scan": 5,
+          "date": "1925-04-23",
+          "sexe": "M",
+          "nom": "ARNAUD",
+          "prenoms": "Régis Henri",
+          "notes": "(Régis Joseph + Maria Germaine Fargier)"
+        },
+        {
+          "acte": 7,
+          "scan": 6,
+          "date": "1925-05-31",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Albert Pierre",
+          "notes": "Jumeau (Régis Joseph + Maria Joséphine Dallard)"
+        },
+        {
+          "acte": 8,
+          "scan": 6,
+          "date": "1925-05-31",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Paulette Berthe",
+          "notes": "Jumelle (Régis Joseph + Maria Joséphine Dallard)"
+        },
+        {
+          "acte": 9,
+          "scan": 7,
+          "date": "1925-06-01",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Marius Adrien",
+          "notes": "(Marius Henri + Marie Louise Arnaud)"
+        },
+        {
+          "acte": 10,
+          "scan": 7,
+          "date": "1925-11-08",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Eugénie Victoria",
+          "notes": "(Laurent Joseph Valentin + Sophie Marie Reynaud)"
+        },
+        {
+          "acte": 11,
+          "scan": 8,
+          "date": "1925-12-23",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Joseph Hilarion",
+          "notes": "(Joseph Henri + Hilaria Victoria Morel)"
+        }
+      ]
+    }
+  ]
+}
