@@ -21,7 +21,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("miseAJourGlobale", miseAJourGlobale);
   eleventyConfig.addFilter("sexeLibelle", sexeLibelle);
   // Valeur par défaut tant qu'aucun fichier src/_data/naissances/<commune>.json n'existe (rien exporté, ou rien
-  // de publiable après 100 ans) : sans elle, la page des naissances fait échouer le build. Les fichiers l'emportent.
+  // de publiable après 50 ans) : sans elle, la page des naissances fait échouer le build. Les fichiers l'emportent.
   eleventyConfig.addGlobalData("naissances", {});
   // Blog : nombres au format français (graphiques SVG : lib/graphiques.js, article : lib/saisons.js)
   eleventyConfig.addFilter("fr1", fr1);

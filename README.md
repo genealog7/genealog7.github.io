@@ -14,9 +14,11 @@ Application MVC (local, SQLite)  --Exporter vers Eleventy-->  src/_data/mariages
 1. Dans l'application MVC : **Communes → Mariages → « Exporter vers Eleventy »**
    (écrit `src/_data/mariages/<commune>.json`, dossier réglable via `Eleventy:DossierMariages` dans `appsettings.json`).
    **Naissances** : bouton « Exporter vers Eleventy » de `/Naissances/Index/<commune>` (ou « Tout exporter »), dans `src/_data/naissances/`
-   (`Eleventy:DossierNaissances`). Seuls les registres **complets** et de **plus de 100 ans** sont écrits : jusqu'au registre 1925 en 2026,
-   1926 en 2027, etc. (`ExportEleventy.DerniereAnneeNaissances` = année du jour − 101). Le filtre est dans l'application, jamais dans le site :
-   le dépôt est public et son historique définitif. **Penser à réexporter le 1er janvier** pour publier l'année qui devient communicable.
+   (`Eleventy:DossierNaissances`). Seuls les registres **complets** et de **plus de 50 ans** sont écrits : jusqu'au registre 1975 en 2026,
+   1976 en 2027, etc. (`ExportEleventy.DerniereAnneeNaissances` = année du jour − 51). Jusqu'à 100 ans, les **notes ne sont pas exportées**
+   (filiation, « jumeau »… : données personnelles) et les actes aux notes « !! » sont écartés ; les notes partent à partir du registre
+   1925 en 2026, 1926 en 2027, etc. (`ExportEleventy.DerniereAnneeNotesNaissances` = année du jour − 101). Les filtres sont dans
+   l'application, jamais dans le site : le dépôt est public et son historique définitif. **Penser à réexporter le 1er janvier.**
 2. Ici : `npm run build` (ou `npm run serve` pour prévisualiser sur http://localhost:8080), puis commiter et pousser : l'Action GitHub publie le site.
 
 ## Pages

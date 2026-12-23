@@ -11,7 +11,7 @@ scripts:
   - /js/js-table-sorter-v2.js
 eleventyComputed:
   title: "Naissances {{ donnees.commune.nom | aLieu }} – Genealog7"
-  description: "Liste des naissances {{ donnees.commune.nom | aLieu }} (Ardèche), relevées dans les registres d'état civil de plus de 100 ans."
+  description: "Liste des naissances {{ donnees.commune.nom | aLieu }} (Ardèche), relevées dans les registres d'état civil de plus de 50 ans."
   miseAJour: "{{ donnees.misAJourLe }}"
 ---
 {%- set a = donnees | analyserNaissances -%}
@@ -20,7 +20,7 @@ eleventyComputed:
 {% include "onglets.njk" %}
 <h2>Naissances {{ donnees.commune.nom | aLieu }} <span class="periode">({{ a.premiereAnnee }}–{{ a.derniereAnnee }})</span></h2>
 
-<p class="discret">Seuls les registres de naissance de plus de 100 ans sont publiés.</p>
+<p class="discret">Seuls les registres de naissance de plus de 50 ans sont publiés ; la filiation et les autres mentions ne le sont qu'après 100 ans.</p>
 
 <div class="filtre">
   <label for="filtre">Filtrer</label>
@@ -75,7 +75,7 @@ eleventyComputed:
   </div>
   <p class="discret">
     Naissances comptées par année de registre ; une naissance enregistrée plus d'un an après (jugement) est comptée
-    sur son année de naissance, seulement si le registre de cette année est publié. Seules les années relues en entier et vieilles de plus de 100 ans sont publiées :
+    sur son année de naissance, seulement si le registre de cette année est publié. Seules les années relues en entier et vieilles de plus de 50 ans sont publiées :
     une table décennale peut donc n'être qu'en partie représentée.
     Les rectifications d'anciens actes (notes contenant « !! ») ne sont pas comptées comme des naissances.
   </p>
