@@ -4,7 +4,7 @@
     "nom": "Saint-Andéol-de-Fourchades",
     "slug": "saint-andeol-de-fourchades"
   },
-  "misAJourLe": "2026-12-20",
+  "misAJourLe": "2026-12-23",
   "registres": [
     {
       "annee": 1803,
@@ -6866,7 +6866,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta9f714740f746e51f/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-13",
+      "modifieLe": "2026-12-23",
       "mariages": [
         {
           "acte": 1,
@@ -6896,7 +6896,7 @@
           "prenoms1": "Victor",
           "nom2": "CHAMBA",
           "prenoms2": "Marie Philomène Judith",
-          "notes": "."
+          "notes": ""
         },
         {
           "acte": 4,

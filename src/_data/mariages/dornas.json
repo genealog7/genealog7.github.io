@@ -4,7 +4,7 @@
     "nom": "Dornas",
     "slug": "dornas"
   },
-  "misAJourLe": "2026-12-20",
+  "misAJourLe": "2026-12-23",
   "registres": [
     {
       "annee": 1803,
@@ -1115,7 +1115,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta624f14249e7ad8f7/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-20",
+      "modifieLe": "2026-12-23",
       "mariages": [
         {
           "acte": 1,
@@ -1155,7 +1155,7 @@
           "prenoms1": "Jean Antoine",
           "nom2": "MOULY",
           "prenoms2": "Marianne",
-          "notes": "GALHARD ?"
+          "notes": ""
         },
         {
           "acte": 5,
@@ -1342,7 +1342,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtae509f8026026ac77/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-10",
+      "modifieLe": "2026-12-23",
       "mariages": [
         {
           "acte": 1,
@@ -1352,7 +1352,7 @@
           "prenoms1": "Louis",
           "nom2": "ROMEAS",
           "prenoms2": "Marie",
-          "notes": "Vue2 = procuration marié"
+          "notes": "Procuration marié vue 2"
         },
         {
           "acte": 2,
@@ -3996,7 +3996,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtaa1afff86a4f08219/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-10",
+      "modifieLe": "2026-12-23",
       "mariages": [
         {
           "acte": 1,
@@ -4066,7 +4066,7 @@
           "prenoms1": "Pierre",
           "nom2": "MICHEL",
           "prenoms2": "Marianne",
-          "notes": "Veuve Marion"
+          "notes": ""
         }
       ]
     },
@@ -9348,7 +9348,7 @@
           "prenoms1": "Jean Pierre Louis",
           "nom2": "MAZENCIEUX",
           "prenoms2": "Suzanne",
-          "notes": "Divorce"
+          "notes": "!! Divorce"
         }
       ]
     },

@@ -4,7 +4,7 @@
     "nom": "Le Chambon",
     "slug": "le-chambon"
   },
-  "misAJourLe": "2026-12-20",
+  "misAJourLe": "2026-12-23",
   "registres": [
     {
       "annee": 1904,
@@ -97,9 +97,9 @@
     {
       "annee": 1906,
       "complet": true,
-      "url": "https://archives.ardeche.fr/ark:/39673/1091441/daogrp/0/1/",
+      "url": "https://archives.ardeche.fr/ark:/39673/1091441/daoloc/0/1",
       "notes": "",
-      "modifieLe": "2026-12-11",
+      "modifieLe": "2026-12-23",
       "mariages": [
         {
           "acte": 1,
@@ -133,13 +133,13 @@
         },
         {
           "acte": 4,
-          "scan": 6,
+          "scan": 5,
           "date": "1906-10-11",
           "nom1": "BOUCHET",
           "prenoms1": "Jean François Régis Louis",
           "nom2": "BOUCHET",
-          "prenoms2": "Marie",
-          "notes": "Non scanné ?"
+          "prenoms2": "Marie Sylvie Judith",
+          "notes": ""
         }
       ]
     },
@@ -518,7 +518,7 @@
           "prenoms1": "Louis",
           "nom2": "AYMARD",
           "prenoms2": "Marie Julie Judith",
-          "notes": "Rectification mariage 1880"
+          "notes": "!! Rectification mariage 1880"
         }
       ]
     },
