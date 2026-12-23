@@ -78,7 +78,7 @@ et `lib/recherche.js` (recopié en `js/recherche.js`) fait les calculs. Pas de s
 `type` = `M` mariage, `D` divorce (notes « !! Divorce »), `N` naissance. Les lignes d'une même personne **ne sont pas reliées** : ce sont des correspondances de noms
 (deux homonymes d'une même commune ne se distinguent pas). Ajouter un type d'acte (décès, matricule) = ajouter ses lignes dans `lib/index-recherche.js` et son libellé dans `TYPES` (`lib/recherche.js`).
 
-* **Types d'actes** : cases à cocher (Mariages, Divorces, Naissances), construites d'après l'index ; adresse `ty=M,N` quand tout n'est pas coché.
+* **Types d'actes** : une case par registre (Mariages, Naissances), construites d'après l'index ; les divorces, transcrits dans les registres des mariages, sont cherchés avec eux (la colonne Type les distingue). Adresse `ty=M` ou `ty=N` quand tout n'est pas coché.
 * **Ordre** : par nom (les graphies voisines DUPOND / DUPONT côte à côte), puis prénoms, puis date : la naissance et le mariage d'un même nom se suivent. Les colonnes restent triables.
 * Le conjoint n'est pas cherché (pas de recherche « marié avec ») : il est seulement lisible dans la colonne Détail.
 

@@ -188,10 +188,9 @@ test("filtrer : nom, prénom, commune, période, type", () => {
   assert.deepEqual(cherche({ noms, commune: 1 }), ["1910-05-02"]);
   assert.deepEqual(cherche({ noms, de: 1905 }), ["1910-05-02"]);
   assert.deepEqual(cherche({ noms, a: 1905 }), ["1900-02-01", "1900-03-01", "1900-01-05"]);
-  // Type d'acte : mariage, divorce, naissance
+  // Registre : mariages (divorces compris), naissances
   assert.deepEqual(cherche({ noms, types: new Set(["N"]) }), ["1900-01-05"]);
-  assert.deepEqual(cherche({ noms, types: new Set(["D"]) }), ["1900-03-01"]);
-  assert.deepEqual(cherche({ noms, types: new Set(["M", "N"]) }), ["1900-02-01", "1900-01-05", "1910-05-02"]);
+  assert.deepEqual(cherche({ noms, types: new Set(["M"]) }), ["1900-02-01", "1900-03-01", "1910-05-02"]);
   // Le prénom doit être celui de la personne qui porte le nom, jamais celui de son conjoint
   assert.deepEqual(cherche({ noms: new Set(formes("LAFFONT")), prenom: "Marie" }), []);
   // Sans nom : recherche par prénom seul

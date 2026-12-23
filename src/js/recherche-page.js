@@ -1,5 +1,5 @@
 // Page /recherche/ : interface de lib/recherche.js (copié dans /js/recherche.js par le build).
-import { NIVEAU, TYPES, estMotif, filtrer, preparer, trouverNoms } from "./recherche.js";
+import { NIVEAU, TYPES, estMotif, filtrer, preparer, registre, trouverNoms } from "./recherche.js";
 
 const form = document.querySelector("#recherche");
 const $ = (sel) => document.querySelector(sel);
@@ -26,16 +26,6 @@ function el(tag, attrs = {}, ...enfants) {
 const dateFr = (iso) => iso.split("-").reverse().join("/");
 const libelle = (type, n = 1) => { const m = TYPES[type][n > 1 ? 1 : 0]; return m[0].toUpperCase() + m.slice(1); };
 const s = (n) => (n > 1 ? "s" : "");
-// « 3 301 mariages, 7 divorces et 142 naissances » : actes (un mariage = deux lignes)
-function resumeActes(lignes) {
-  const nb = {};
-  for (const l of lignes) nb[l.type] = (nb[l.type] ?? 0) + 1;
-  const phrases = Object.keys(TYPES).filter((t) => nb[t]).map((t) => {
-    const n = t === "N" ? nb[t] : nb[t] / 2;
-    return `${n.toLocaleString("fr-FR")} ${TYPES[t][n > 1 ? 1 : 0]}`;
-  });
-  return phrases.length > 1 ? `${phrases.slice(0, -1).join(", ")} et ${phrases.at(-1)}` : phrases[0] ?? "";
-}
 const entier = (valeur) => (/^\d{3,4}$/.test(valeur.trim()) ? Number(valeur) : null);
 
 let prep, dernierNom = null;
@@ -54,9 +44,9 @@ async function demarrer() {
     return;
   }
 
-  // Communes et types d'actes proposés : ceux de l'index
+  // Communes et registres proposés : ceux de l'index
   form.elements.c.append(...prep.communes.map((c) => el("option", { value: c.slug }, c.nom)));
-  const presents = Object.keys(TYPES).filter((t) => prep.lignes.some((l) => l.type === t));
+  const presents = Object.keys(TYPES).filter((t) => prep.lignes.some((l) => registre(l.type) === t));
   $("#types").replaceChildren(...presents.map((t) =>
     el("label", {}, el("input", { type: "checkbox", name: "ty", value: t, checked: true }), " ", libelle(t, 2))));
   $("#types-ligne").hidden = presents.length < 2;
@@ -66,7 +56,7 @@ async function demarrer() {
   for (const nom of ["q", "p", "c", "de", "a"]) if (params.has(nom)) form.elements[nom].value = params.get(nom);
   form.elements.t.checked = params.get("t") === "1";
   if (params.has("ty")) {
-    const voulus = params.get("ty").split(",");
+    const voulus = params.get("ty").split(",").map(registre); // ancien lien « ty=D » : les mariages
     for (const c of $("#types").querySelectorAll("input")) c.checked = voulus.includes(c.value);
   }
 
@@ -82,7 +72,7 @@ function rechercher({ garderPuces = false } = {}) {
   const tolerance = f.t.checked;
   const commune = f.c.value ? prep.communes.findIndex((c) => c.slug === f.c.value) : null;
   const de = entier(f.de.value), a = entier(f.a.value);
-  // Types cochés ; tous cochés (ou aucun) = pas de filtre
+  // Registres cochés ; tous cochés (ou aucun) = pas de filtre
   const cases = [...$("#types").querySelectorAll("input")];
   const coches = cases.filter((c) => c.checked).map((c) => c.value);
   const types = coches.length && coches.length < cases.length ? new Set(coches) : null;
@@ -96,7 +86,7 @@ function rechercher({ garderPuces = false } = {}) {
 
   if (!q && !p) {
     $("#noms").hidden = $("#resultats").hidden = true;
-    $("#etat").textContent = `${resumeActes(prep.lignes)} indexés dans ${prep.communes.length} commune${s(prep.communes.length)}. Saisissez un nom ou un prénom.`;
+    $("#etat").textContent = "";
     return;
   }
   $("#etat").textContent = "";
