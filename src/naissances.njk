@@ -74,7 +74,8 @@ eleventyComputed:
     {{ a.decennies | graphiqueDecennal("Nombre de naissances " + (donnees.commune.nom | aLieu) + " par table décennale", { cle: "naissances", mot: "naissance" }) | safe }}
   </div>
   <p class="discret">
-    Naissances comptées par année de registre. Seules les années relues en entier et vieilles de plus de 100 ans sont publiées :
+    Naissances comptées par année de registre ; une naissance enregistrée plus d'un an après (jugement) est comptée
+    sur son année de naissance, seulement si le registre de cette année est publié. Seules les années relues en entier et vieilles de plus de 100 ans sont publiées :
     une table décennale peut donc n'être qu'en partie représentée.
     Les rectifications d'anciens actes (notes commençant par « !! ») ne sont pas comptées comme des naissances.
   </p>

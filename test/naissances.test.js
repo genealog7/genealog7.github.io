@@ -81,3 +81,14 @@ test("rectification (notes « !! ») : un acte du registre, mais pas une naissan
   assert.equal(a.nbNaissances, 4);
   assert.deepEqual(a.sansNaissance, []);
 });
+
+test("naissance tardive : comptée sur son année de naissance, seulement si ce registre est publié", () => {
+  const tardive = { date: "1906-08-21", notes: "Jugement déclaratif de naissance" };
+  const r1925 = reg(1925, 0, { naissances: [tardive, { date: "1924-12-31" }, { date: "1925-03-02" }] });
+  const sans = analyserNaissances({ registres: [r1925] });
+  assert.deepEqual(sans.decennies.map((t) => [t.debut, t.naissances]), [[1923, 2]]);
+  // Avec le registre de 1906 ; la table 1913-1922, sans aucun registre, n'apparaît pas
+  const avec = analyserNaissances({ registres: [reg(1906, 0), r1925] });
+  assert.deepEqual(avec.decennies.map((t) => [t.debut, t.naissances]), [[1903, 1], [1923, 2]]);
+  assert.equal(avec.nbNaissances, 3);
+});

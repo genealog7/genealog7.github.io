@@ -39,7 +39,7 @@ et la page d'accueil la liste automatiquement.
 `{ commune: {id, nom, slug}, misAJourLe, registres: [ {annee, complet, url, notes, modifieLe, naissances: [ {acte, scan, date, sexe, nom, prenoms, notes} ]} ] }`
 
 * `sexe` : `M` ou `F` (affiché « Garçon » / « Fille »). Tous les registres exportés sont complets ; un registre complet sans naissance est listé dans « années sans naissance ».
-* Calculs : `lib/naissances.js` (`analyserNaissances`, `miseAJourGlobale`) ; le graphique décennal est celui des mariages (`graphiqueDecennal(…, { cle: "naissances", mot: "naissance" })`).
+* Calculs : `lib/naissances.js` (`analyserNaissances`, `miseAJourGlobale`) ; le graphique décennal est celui des mariages (`graphiqueDecennal(…, { cle: "naissances", mot: "naissance" })`). Le graphique ignore les notes « !! » (rectifications) ; une naissance datée de plus d'un an d'écart avec son registre est comptée sur son année de naissance si ce registre est publié (`anneeGraphique`), sinon pas du tout.
 * Tant qu'aucun fichier n'existe, `eleventy.config.js` fournit un objet vide (`addGlobalData("naissances", {})`) : le build ne plante pas.
 * Les naissances sont dans la recherche générale (voir plus bas).
 
