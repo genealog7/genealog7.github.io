@@ -119,7 +119,7 @@
           "sexe": "M",
           "nom": "BOURDELY",
           "prenoms": "Aimé",
-          "notes": "(Pierre + Marie Moulin) Acte rectifié en 1926"
+          "notes": "(Pierre + Marie Moulin) Acte rectifié en 1927"
         },
         {
           "acte": 13,
@@ -2432,7 +2432,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1648258/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-21",
+      "modifieLe": "2026-12-23",
       "naissances": [
         {
           "acte": 1,
@@ -2531,6 +2531,555 @@
           "sexe": "M",
           "nom": "CURINIER",
           "prenoms": "Régis Victorin Marius",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1927,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648259/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-23",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1927-04-14",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Adrien Prosper Désiré",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1927-04-17",
+          "sexe": "M",
+          "nom": "CHARRE",
+          "prenoms": "Honoré Ferdinand Jérémie",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1927-04-27",
+          "sexe": "F",
+          "nom": "CHANÉAC",
+          "prenoms": "Victoria Ernestine Louise",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1927-06-16",
+          "sexe": "M",
+          "nom": "ARNISSOLLE",
+          "prenoms": "René Jérémie",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 5,
+          "date": "1927-08-17",
+          "sexe": "F",
+          "nom": "RIFFARD",
+          "prenoms": "Marie Louise Thérèse Jeanne",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1927-12-24",
+          "sexe": "M",
+          "nom": "VIGNE",
+          "prenoms": "Albert Léon Valentin",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 6,
+          "date": "1927-12-26",
+          "sexe": "F",
+          "nom": "CHATAIN",
+          "prenoms": "Noémie Odette",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1927-12-30",
+          "sexe": "F",
+          "nom": "BONHOMME",
+          "prenoms": "Lucie Marthe Adrienne",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1928,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648260/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-23",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1928-02-19",
+          "sexe": "M",
+          "nom": "LÉVÈQUE",
+          "prenoms": "Marcel Adrien",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1928-03-02",
+          "sexe": "F",
+          "nom": "CHARRE",
+          "prenoms": "Marthe Victoria",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1928-03-03",
+          "sexe": "F",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Marie Louise Célie Sylvie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1928-03-06",
+          "sexe": "M",
+          "nom": "MARTIN",
+          "prenoms": "Marcel Lazare",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1928-03-23",
+          "sexe": "F",
+          "nom": "PETIT",
+          "prenoms": "Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1928-05-29",
+          "sexe": "M",
+          "nom": "BLANCHARD",
+          "prenoms": "Roger Valentin Joseph",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1928-06-20",
+          "sexe": "M",
+          "nom": "VIGNE",
+          "prenoms": "Elie Louis",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1928-08-05",
+          "sexe": "M",
+          "nom": "LÉVÈQUE",
+          "prenoms": "Raymond Baptiste",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1928-09-14",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Raoul Marcel",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1929,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648261/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-23",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1929-01-31",
+          "sexe": "F",
+          "nom": "CURINIER",
+          "prenoms": "Henria Marie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1929-02-10",
+          "sexe": "M",
+          "nom": "CHANÉAC",
+          "prenoms": "Régis Marius Victorin",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1929-02-22",
+          "sexe": "F",
+          "nom": "RIFFARD",
+          "prenoms": "Elisa Marguerite Louise",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1929-03-22",
+          "sexe": "M",
+          "nom": "CLAUZIER",
+          "prenoms": "Marcel Gédéon",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1929-05-16",
+          "sexe": "M",
+          "nom": "MARTIN",
+          "prenoms": "Raymond Sylvain Victorin",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1929-07-05",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Régis Germain Gervais",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1929-07-12",
+          "sexe": "F",
+          "nom": "BOURDELY",
+          "prenoms": "Thérèse Célestine",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1929-07-12",
+          "sexe": "F",
+          "nom": "BOURDELY",
+          "prenoms": "Marie Antoinette",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1929-09-04",
+          "sexe": "M",
+          "nom": "LÉVÈQUE",
+          "prenoms": "Henri Joseph",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1930,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648262/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-23",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1930-02-02",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Régis Paul Daniel",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1930-05-03",
+          "sexe": "F",
+          "nom": "VIGNE",
+          "prenoms": "Marie Louise Elise",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1930-06-18",
+          "sexe": "F",
+          "nom": "ARNAUD",
+          "prenoms": "Paulette Adrienne Marie",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1930-07-21",
+          "sexe": "M",
+          "nom": "CHALANCON",
+          "prenoms": "Emile Marcel Fernand",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1930-07-25",
+          "sexe": "F",
+          "nom": "NOYER",
+          "prenoms": "Marie Lydie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1930-08-01",
+          "sexe": "F",
+          "nom": "CHARRE",
+          "prenoms": "Louise Henriette Antoinette",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1930-08-14",
+          "sexe": "M",
+          "nom": "MARTIN",
+          "prenoms": "Victor Louis Zéphirin",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1930-09-08",
+          "sexe": "F",
+          "nom": "RIFFARD",
+          "prenoms": "Marie Antoinette Célie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1930-10-24",
+          "sexe": "F",
+          "nom": "LÉVÈQUE",
+          "prenoms": "Marie Louise",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1931,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648263/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-23",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1931-05-07",
+          "sexe": "M",
+          "nom": "MARION",
+          "prenoms": "David Rémy",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1931-05-22",
+          "sexe": "F",
+          "nom": "CURINIER",
+          "prenoms": "Marie Thérèse Anaïs",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1931-06-26",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Adrien Louis Pierre",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1931-10-13",
+          "sexe": "F",
+          "nom": "MARTIN",
+          "prenoms": "Marie Hermance",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1931-11-24",
+          "sexe": "M",
+          "nom": "MARION",
+          "prenoms": "Pierre Régis",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1931-12-07",
+          "sexe": "M",
+          "nom": "CHANÉAC",
+          "prenoms": "Henri Régis",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1932,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648264/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-23",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1932-01-08",
+          "sexe": "F",
+          "nom": "CORTIAL",
+          "prenoms": "Victoria Marie",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1932-01-17",
+          "sexe": "F",
+          "nom": "ARNAUD",
+          "prenoms": "Antoinette Raymonde Paulette",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1932-02-01",
+          "sexe": "F",
+          "nom": "CLAUZIER",
+          "prenoms": "Marcelle Henria Anaïs",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1932-02-02",
+          "sexe": "F",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Emilie Hélène Louise",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1932-02-09",
+          "sexe": "F",
+          "nom": "ARNAUD",
+          "prenoms": "Louise Henria Germaine",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1932-02-13",
+          "sexe": "F",
+          "nom": "CHALANCON",
+          "prenoms": "Maria Louise",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1932-02-28",
+          "sexe": "F",
+          "nom": "VIGNE",
+          "prenoms": "Joséphine Augusta Louise",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1932-04-13",
+          "sexe": "M",
+          "nom": "DEBARD",
+          "prenoms": "Daniel Georges",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1932-05-12",
+          "sexe": "M",
+          "nom": "CHANÉAC",
+          "prenoms": "Emile Léon Alfred",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1932-08-14",
+          "sexe": "M",
+          "nom": "RIFFARD",
+          "prenoms": "Raymond Marius",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1932-09-02",
+          "sexe": "M",
+          "nom": "LÉVÈQUE",
+          "prenoms": "Maurice Henri Louis",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1932-10-07",
+          "sexe": "M",
+          "nom": "CHARRE",
+          "prenoms": "René Fernand Lucien",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1932-12-25",
+          "sexe": "M",
+          "nom": "BLANCHARD",
+          "prenoms": "Raymond Marius Noël",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1932-12-30",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Maurice Adrien Louis",
           "notes": ""
         }
       ]
