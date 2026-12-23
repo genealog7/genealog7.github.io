@@ -4,7 +4,7 @@
     "nom": "Le Chambon",
     "slug": "le-chambon"
   },
-  "misAJourLe": "2026-12-20",
+  "misAJourLe": "2026-12-23",
   "registres": [
     {
       "annee": 1904,
@@ -245,7 +245,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1091419/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-20",
+      "modifieLe": "2026-12-23",
       "naissances": [
         {
           "acte": 1,
@@ -362,7 +362,7 @@
           "sexe": "F",
           "nom": "BOURDELY",
           "prenoms": "Joséphine Maria",
-          "notes": "Jumelle (Joseph + Virginie Courtial)"
+          "notes": "(Joseph + Virginie Courtial) Jumelle"
         },
         {
           "acte": 14,
@@ -371,7 +371,7 @@
           "sexe": "M",
           "nom": "BOURDELY",
           "prenoms": "Joseph Jérémie",
-          "notes": "Jumeau (Joseph + Virginie Courtial)"
+          "notes": "(Joseph + Virginie Courtial) Jumeau"
         },
         {
           "acte": 15,
@@ -524,7 +524,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1091421/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-20",
+      "modifieLe": "2026-12-23",
       "naissances": [
         {
           "acte": 1,
@@ -560,7 +560,7 @@
           "sexe": "F",
           "nom": "CHAREYRE",
           "prenoms": "Marthe Louise Régina",
-          "notes": "Jumelle (Régis + Marie Courtial)"
+          "notes": "(Régis + Marie Courtial) Jumelle"
         },
         {
           "acte": 5,
@@ -569,7 +569,7 @@
           "sexe": "F",
           "nom": "CHAREYRE",
           "prenoms": "Hélène Séraphie",
-          "notes": "Jumelle (Régis + Marie Courtial)"
+          "notes": "(Régis + Marie Courtial) Jumelle"
         },
         {
           "acte": 6,
@@ -686,7 +686,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1091422/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-20",
+      "modifieLe": "2026-12-23",
       "naissances": [
         {
           "acte": 1,
@@ -794,7 +794,7 @@
           "sexe": "F",
           "nom": "CHASSON",
           "prenoms": "Mélina Eugénie Marcelle",
-          "notes": "Jumelle (Louis + Eugénie Chareyre)"
+          "notes": "(Louis + Eugénie Chareyre) Jumelle"
         },
         {
           "acte": 13,
@@ -803,7 +803,7 @@
           "sexe": "M",
           "nom": "CHASSON",
           "prenoms": "Régis Pierre",
-          "notes": "Jumeau (Louis + Eugénie Chareyre)"
+          "notes": "(Louis + Eugénie Chareyre) Jumeau"
         },
         {
           "acte": 14,
@@ -1595,7 +1595,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1091430/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-20",
+      "modifieLe": "2026-12-23",
       "naissances": [
         {
           "acte": 1,
@@ -1676,7 +1676,7 @@
           "sexe": "F",
           "nom": "AYMARD",
           "prenoms": "Marie Julie dite Judith",
-          "notes": "Naissance reconstituée par jugement"
+          "notes": "(Louis + Rosalie Marion) Naissance reconstituée par jugement"
         },
         {
           "acte": 10,
@@ -2018,7 +2018,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1091434/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-20",
+      "modifieLe": "2026-12-23",
       "naissances": [
         {
           "acte": 1,
@@ -2135,7 +2135,7 @@
           "sexe": "F",
           "nom": "CHARRE",
           "prenoms": "Marie Louise Amélie",
-          "notes": "Jugement déclaratif de naissance"
+          "notes": "(Martin + Justine Faure) Jugement déclaratif de naissance"
         }
       ]
     },

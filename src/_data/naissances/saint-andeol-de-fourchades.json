@@ -7,6 +7,195 @@
   "misAJourLe": "2026-12-23",
   "registres": [
     {
+      "annee": 1908,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1095765/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-23",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1908-01-08",
+          "sexe": "M",
+          "nom": "ESCHALIER",
+          "prenoms": "Raymond Emile",
+          "notes": "(Raymond Emile + Marie Chambon)"
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1908-02-23",
+          "sexe": "M",
+          "nom": "NOYER",
+          "prenoms": "Camile Marius Remy",
+          "notes": "(Remy + Eugénie Dabrigeon)"
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1908-03-08",
+          "sexe": "M",
+          "nom": "CHANÉAC",
+          "prenoms": "Régis Auguste",
+          "notes": "(Emile + Anaïs Imbert)"
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1908-03-12",
+          "sexe": "F",
+          "nom": "RUFFIN",
+          "prenoms": "Marguerite Marie",
+          "notes": "(Emile Joseph + Emilie Volle) Légitimée en 1909"
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1908-03-31",
+          "sexe": "M",
+          "nom": "NURY",
+          "prenoms": "Jérémie Victor",
+          "notes": "(Jérémie + Marie Chaussinand)"
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1908-07-04",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Judith Berthe",
+          "notes": "(Laurent Joseph + Léonie Chareyre)"
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1908-07-10",
+          "sexe": "F",
+          "nom": "BLANCHARD",
+          "prenoms": "Emilie Marie Sophie",
+          "notes": "(Séraphin + Marie Teyssier)"
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1908-07-22",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Emile Marius Auguste",
+          "notes": "(Auguste + Marie Louise Rosalie Chanal)"
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1908-08-04",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Marcel Henri",
+          "notes": "(Adrien + Marie Chanéac)"
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1908-08-06",
+          "sexe": "F",
+          "nom": "DEJOUX",
+          "prenoms": "Marie Victoire",
+          "notes": "(Ferdinand + Marie Arnaud)"
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1908-08-07",
+          "sexe": "F",
+          "nom": "MARCON",
+          "prenoms": "Emilie Séraphie Léonie",
+          "notes": "(Henri + Emilie Teyssier)"
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1908-08-30",
+          "sexe": "M",
+          "nom": "BOURDELY",
+          "prenoms": "Aimé",
+          "notes": "(Pierre + Marie Moulin) Acte rectifié en 1926"
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1908-09-08",
+          "sexe": "F",
+          "nom": "MARION",
+          "prenoms": "Marie Judith Victoria",
+          "notes": "(Célestin + Judith Bonhomme)"
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1908-09-25",
+          "sexe": "M",
+          "nom": "CROS",
+          "prenoms": "Félix Gaston",
+          "notes": "(Félix + Marie Charre)"
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1908-09-29",
+          "sexe": "M",
+          "nom": "PEYRIN",
+          "prenoms": "Régis Louis Joseph",
+          "notes": "(Louis + Henriette Bacconnier)"
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1908-10-25",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Paul Henri",
+          "notes": "(Jérémie + Marie Cholvy)"
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1908-11-25",
+          "sexe": "F",
+          "nom": "VIGNE",
+          "prenoms": "Maria Célina Judith",
+          "notes": "(André Elie + Judith Chaussinand)"
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1908-12-11",
+          "sexe": "F",
+          "nom": "TEYSSIER",
+          "prenoms": "Fanny Louise Marie",
+          "notes": "(Baptiste + Noémie Imbert)"
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1908-12-12",
+          "sexe": "F",
+          "nom": "VALLIER",
+          "prenoms": "Marie Eugénie Emilie",
+          "notes": "(Louis Joseph Léon + Fanny Marie Eugénie Martin)"
+        },
+        {
+          "acte": 20,
+          "scan": 11,
+          "date": "1908-12-27",
+          "sexe": "M",
+          "nom": "MOREL",
+          "prenoms": "Régis Victor",
+          "notes": "(Régis + Julie Gonin)"
+        }
+      ]
+    },
+    {
       "annee": 1909,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1095767/daogrp/0/1/",
@@ -128,7 +317,7 @@
           "sexe": "F",
           "nom": "BACCONNIER",
           "prenoms": "Philomène",
-          "notes": "Plutôt novembre ou décembre ? (Régis + Anastasie Chanéac)"
+          "notes": "(Régis + Anastasie Chanéac) Plutôt novembre ou décembre ?"
         },
         {
           "acte": 14,
@@ -344,7 +533,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1095771/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-22",
+      "modifieLe": "2026-12-23",
       "naissances": [
         {
           "acte": 1,
@@ -380,7 +569,7 @@
           "sexe": "F",
           "nom": "MAZA",
           "prenoms": "Maria Fanny",
-          "notes": "1ère jumelle (Henri + Marie Noyer)"
+          "notes": "(Henri + Marie Noyer) 1ère jumelle"
         },
         {
           "acte": 5,
@@ -389,7 +578,7 @@
           "sexe": "F",
           "nom": "MAZA",
           "prenoms": "Marie Eugénie",
-          "notes": "2ème jumelle (Henri + Marie Noyer)"
+          "notes": "(Henri + Marie Noyer) 2ème jumelle"
         },
         {
           "acte": 6,
@@ -452,7 +641,7 @@
           "sexe": "F",
           "nom": "VALLIER",
           "prenoms": "Irma Rosine",
-          "notes": "1ère jumelle (Louis + Marie Martin)"
+          "notes": "(Louis + Marie Martin) 1ère jumelle"
         },
         {
           "acte": 13,
@@ -461,7 +650,7 @@
           "sexe": "F",
           "nom": "VALLIER",
           "prenoms": "Louise Colombe",
-          "notes": "2ème jumelle (Louis + Marie Martin)"
+          "notes": "(Louis + Marie Martin) 2ème jumelle"
         },
         {
           "acte": 14,
@@ -533,7 +722,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1095774/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-22",
+      "modifieLe": "2026-12-23",
       "naissances": [
         {
           "acte": 1,
@@ -632,7 +821,7 @@
           "sexe": "M",
           "nom": "SOULIER",
           "prenoms": "Firmin",
-          "notes": "Jugement supplétif (Casimir + Victoire Noharet)"
+          "notes": "(Casimir + Victoire Noharet) Jugement supplétif"
         }
       ]
     },
@@ -641,7 +830,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1095776/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-21",
+      "modifieLe": "2026-12-23",
       "naissances": [
         {
           "acte": 1,
@@ -776,7 +965,7 @@
           "sexe": "M",
           "nom": "VOLLE",
           "prenoms": "Martin Auguste",
-          "notes": "Jugement supplétif (Louis Célestin Joseph +  Marie Julie Chatain)"
+          "notes": "(Louis Célestin Joseph +  Marie Julie Chatain) Jugement supplétif"
         }
       ]
     },
@@ -785,7 +974,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1095778/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-21",
+      "modifieLe": "2026-12-23",
       "naissances": [
         {
           "acte": 1,
@@ -812,7 +1001,7 @@
           "sexe": "M",
           "nom": "LAFFONT",
           "prenoms": "Marius Adrien Clovis",
-          "notes": "Acte 3bis (Marius + Virginie Volle)"
+          "notes": "(Marius + Virginie Volle) Acte 3bis"
         },
         {
           "acte": 4,
@@ -938,7 +1127,7 @@
           "sexe": "M",
           "nom": "ANISSOLLE",
           "prenoms": "Marius Joseph",
-          "notes": "Jumeau (Régis + Marie Lévèque)"
+          "notes": "(Régis + Marie Lévèque) Jumeau"
         },
         {
           "acte": 18,
@@ -947,7 +1136,7 @@
           "sexe": "F",
           "nom": "ANISSOLLE",
           "prenoms": "Marie Sophie",
-          "notes": "Jumelle (Régis + Marie Lévèque)"
+          "notes": "(Régis + Marie Lévèque) Jumelle"
         },
         {
           "acte": 19,
@@ -992,7 +1181,7 @@
           "sexe": "F",
           "nom": "VINSON",
           "prenoms": "Marie Hélène Rosa",
-          "notes": "Jumelle (Joseph Marius Régis + Marie Rosalie Curinier)"
+          "notes": "(Joseph Marius Régis + Marie Rosalie Curinier) Jumelle"
         },
         {
           "acte": 24,
@@ -1001,7 +1190,7 @@
           "sexe": "M",
           "nom": "VINSON",
           "prenoms": "Henri Régis",
-          "notes": "Jumeau (Joseph Marius Régis + Marie Rosalie Curinier)"
+          "notes": "(Joseph Marius Régis + Marie Rosalie Curinier) Jumeau"
         },
         {
           "acte": 25,
@@ -1010,7 +1199,7 @@
           "sexe": "M",
           "nom": "CHANÉAC",
           "prenoms": "Henri",
-          "notes": "Jugement supplétif (Régis + Victoire Moulin)"
+          "notes": "(Régis + Victoire Moulin) Jugement supplétif"
         }
       ]
     },
@@ -1046,7 +1235,7 @@
           "sexe": "M",
           "nom": "FRAYSSE",
           "prenoms": "Félix Gabriel",
-          "notes": "Légitimé en 1916 (Félix Louis + Marie Judith Vinson)"
+          "notes": "(Félix Louis + Marie Judith Vinson) Légitimé en 1916"
         },
         {
           "acte": 4,
@@ -1289,7 +1478,7 @@
           "sexe": "F",
           "nom": "BÉAL",
           "prenoms": "Louise Augusta",
-          "notes": "!! Jugement de rectification (Régis + Marie Vialle)"
+          "notes": "(Régis + Marie Vialle) !! Jugement de rectification"
         },
         {
           "acte": 3,
@@ -1316,7 +1505,7 @@
           "sexe": "M",
           "nom": "ISSARTEL",
           "prenoms": "Jean Baptiste",
-          "notes": "Jugement déclaratif (Etienne + Rosalie Martin)"
+          "notes": "(Etienne + Rosalie Martin) Jugement déclaratif"
         },
         {
           "acte": 6,
@@ -1352,7 +1541,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1095788/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-21",
+      "modifieLe": "2026-12-23",
       "naissances": [
         {
           "acte": 1,
@@ -1379,7 +1568,7 @@
           "sexe": "F",
           "nom": "VINSON",
           "prenoms": "Daniel",
-          "notes": "Jumeau (Joseph Marius Régis + Marie Rosalie Curinier)"
+          "notes": "(Joseph Marius Régis + Marie Rosalie Curinier) Jumeau"
         },
         {
           "acte": 4,
@@ -1388,7 +1577,7 @@
           "sexe": "M",
           "nom": "VINSON",
           "prenoms": "Anaïs",
-          "notes": "Jumelle (Joseph Marius Régis + Marie Rosalie Curinier)"
+          "notes": "(Joseph Marius Régis + Marie Rosalie Curinier) Jumelle"
         },
         {
           "acte": 5,
@@ -1433,7 +1622,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1095790/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-21",
+      "modifieLe": "2026-12-23",
       "naissances": [
         {
           "acte": 1,
@@ -1442,7 +1631,7 @@
           "sexe": "M",
           "nom": "BLANCHARD",
           "prenoms": "Joseph Séraphin Pierre",
-          "notes": "Jugement déclaratif (Jean Louis + Marie Fraysse)"
+          "notes": "(Jean Louis + Marie Fraysse) Jugement déclaratif"
         },
         {
           "acte": 2,
@@ -1469,7 +1658,7 @@
           "sexe": "F",
           "nom": "SOULIER",
           "prenoms": "Marie Louise Fanny",
-          "notes": "Jugement déclaratif (Louis Scipion Julien Marius + Henriette Fanny Vigne)"
+          "notes": "(Louis Scipion Julien Marius + Henriette Fanny Vigne) Jugement déclaratif"
         },
         {
           "acte": 5,
@@ -1496,7 +1685,7 @@
           "sexe": "F",
           "nom": "CHANÉAC",
           "prenoms": "Maria Louise",
-          "notes": "Jugement déclaratif (Régis + Marie Rosalie Reine Moulin)"
+          "notes": "(Régis + Marie Rosalie Reine Moulin) Jugement déclaratif"
         },
         {
           "acte": 8,
@@ -1568,7 +1757,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1095792/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-21",
+      "modifieLe": "2026-12-23",
       "naissances": [
         {
           "acte": 1,
@@ -1676,7 +1865,7 @@
           "sexe": "F",
           "nom": "IMBERT",
           "prenoms": "Marie Anaïs",
-          "notes": "Jugement déclaratif (Joseph + Marie Anaïs Nury)"
+          "notes": "(Joseph + Marie Anaïs Nury) Jugement déclaratif"
         },
         {
           "acte": 13,
@@ -2009,7 +2198,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1648256/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-21",
+      "modifieLe": "2026-12-23",
       "naissances": [
         {
           "acte": 1,
@@ -2117,7 +2306,7 @@
           "sexe": "M",
           "nom": "NURY",
           "prenoms": "Raoul Fernand",
-          "notes": "1er jumeau (Victor + Marie Ville)"
+          "notes": "(Victor + Marie Ville) 1er jumeau"
         },
         {
           "acte": 16,
@@ -2126,7 +2315,7 @@
           "sexe": "M",
           "nom": "NURY",
           "prenoms": "Georges Lucien",
-          "notes": "2ème jumeau (Victor + Marie Ville)"
+          "notes": "(Victor + Marie Ville) 2ème jumeau"
         }
       ]
     },
@@ -2144,7 +2333,7 @@
           "sexe": "M",
           "nom": "BLANCHARD",
           "prenoms": "Emile Victorin Jérémie",
-          "notes": "!! Ordonnance de rectification (Jacques Séraphin + Félicité Ferratier)"
+          "notes": "(Jacques Séraphin + Félicité Ferratier) !! Ordonnance de rectification"
         },
         {
           "acte": 2,
@@ -2153,7 +2342,7 @@
           "sexe": "F",
           "nom": "PEYRIN",
           "prenoms": "Marie Anaïs",
-          "notes": "Jugement déclaratif de naissance"
+          "notes": "(Jean Louis + rosalie Henriette Bacconnier) Jugement déclaratif de naissance"
         },
         {
           "acte": 3,
@@ -2198,7 +2387,7 @@
           "sexe": "M",
           "nom": "DALLARD",
           "prenoms": "Albert Pierre",
-          "notes": "Jumeau (Régis Joseph + Maria Joséphine Dallard)"
+          "notes": "(Régis Joseph + Maria Joséphine Dallard) Jumeau"
         },
         {
           "acte": 8,
@@ -2207,7 +2396,7 @@
           "sexe": "F",
           "nom": "DALLARD",
           "prenoms": "Paulette Berthe",
-          "notes": "Jumelle (Régis Joseph + Maria Joséphine Dallard)"
+          "notes": "(Régis Joseph + Maria Joséphine Dallard) Jumelle"
         },
         {
           "acte": 9,
