@@ -69,3 +69,15 @@ test("miseAJourGlobale : date la plus récente de tous les jeux, un jeu absent e
   assert.equal(miseAJourGlobale([mariages, undefined]), "2026-12-12");
   assert.equal(miseAJourGlobale([undefined, undefined]), "");
 });
+
+test("rectification (notes « !! ») : un acte du registre, mais pas une naissance dans le graphique", () => {
+  const registres = [
+    reg(1913, 0, { naissances: [{ notes: "" }, { notes: "!! Jugement de rectification" }, { notes: "Jumeau !!" }] }),
+    reg(1914, 0, { naissances: [{ notes: "!! Ordonnance de rectification" }] }),
+  ];
+  const a = analyserNaissances({ registres });
+  assert.equal(a.decennies[0].naissances, 2);
+  // Le reste ne change pas : total des actes, et 1914 n'est pas une année « sans naissance »
+  assert.equal(a.nbNaissances, 4);
+  assert.deepEqual(a.sansNaissance, []);
+});
