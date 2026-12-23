@@ -103,7 +103,7 @@ const donnees = {
       { annee: 1900, complet: true, url: "https://a.fr/x/daogrp/0/1/", mariages: [
         { acte: 1, scan: 2, date: "1900-02-01", nom1: "LAFFONT", prenoms1: "Jean Régis", nom2: "FRAYSSE", prenoms2: "Marie", notes: "" },
         { acte: 2, scan: 3, date: "1900-02-09", nom1: "BRUYERE", prenoms1: "Louis", nom2: "FAURE", prenoms2: "Rose", notes: "" },
-        { acte: 3, scan: 4, date: "1900-03-01", nom1: "LAFFONT", prenoms1: "Jean Régis", nom2: "FRAYSSE", prenoms2: "Marie", notes: "Divorce" },
+        { acte: 3, scan: 4, date: "1900-03-01", nom1: "LAFFONT", prenoms1: "Jean Régis", nom2: "FRAYSSE", prenoms2: "Marie", notes: "!! Divorce" },
       ] },
     ],
   },

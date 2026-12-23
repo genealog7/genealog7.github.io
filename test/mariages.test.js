@@ -64,11 +64,12 @@ test("analyser : années sans mariage = registres complets vides", () => {
   assert.equal(a.nbMariages, 9);
 });
 
-test("les divorces (notes = \"Divorce\") ne sont pas comptés comme des mariages", () => {
-  assert.ok(estDivorce({ notes: "Divorce" }));
+test("notes « !! » (divorce, rectification) : un acte du registre, mais pas un mariage", () => {
+  assert.ok(estDivorce({ notes: "!! Divorce" }));
+  assert.ok(!estDivorce({ notes: "!! Rectification mariage 1880" }));
   assert.ok(!estDivorce({ notes: "Divorce le 23/05/1925" })); // note sur un mariage : reste un mariage
   assert.ok(!estDivorce({ notes: "" }));
-  const divorce = { acte: 9, scan: 9, notes: "Divorce" };
+  const divorce = { acte: 9, scan: 9, notes: "!! Divorce" };
   const donnees = {
     registres: [
       reg(1925, 2, { mariages: [{ acte: 1, scan: 2, notes: "Divorce le 23/05/1925" }, { acte: 2, scan: 3, notes: "" }] }),
@@ -80,6 +81,9 @@ test("les divorces (notes = \"Divorce\") ne sont pas comptés comme des mariages
   assert.equal(a.nbLignes, 3);
   assert.equal(a.decennies[a.decennies.length - 1].mariages, 2);
   assert.deepEqual(a.sansMariage.map((r) => r.annee), [1926]);
+  const rectif = { registres: [reg(1917, 2, { mariages: [{ notes: "!! Rectification mariage 1880" }, { notes: "" }] })] };
+  assert.equal(analyser(rectif).nbMariages, 1);
+  assert.equal(analyser(rectif).nbLignes, 2);
 });
 
 test("les données exportées par l'application MVC se lisent", () => {

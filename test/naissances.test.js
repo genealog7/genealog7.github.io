@@ -43,7 +43,7 @@ test("analyserNaissances : totaux, période, années sans naissance, décennies"
 });
 
 test("decennies : par défaut on compte toujours les mariages", () => {
-  const t = decennies([{ annee: 1803, mariages: [{ notes: "" }, { notes: "Divorce" }] }]);
+  const t = decennies([{ annee: 1803, mariages: [{ notes: "" }, { notes: "!! Divorce" }] }]);
   assert.deepEqual(t, [{ debut: 1803, fin: 1812, label: "1803–1812", mariages: 1 }]);
 });
 

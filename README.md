@@ -75,7 +75,7 @@ et `lib/recherche.js` (recopié en `js/recherche.js`) fait les calculs. Pas de s
 
 **Une ligne par personne et par acte** (depuis le 20/12/2026) : un mariage ou un divorce donne deux lignes (l'époux « avec » l'épouse, et l'inverse), une naissance une ligne
 (les notes, qui portent la filiation, sont affichées telles quelles). Format de l'index : `lignes: [[commune, annee, acte, date, type, nom, prenoms, avec, notes, lienActe, complet], …]`,
-`type` = `M` mariage, `D` divorce (notes exactement « Divorce »), `N` naissance. Les lignes d'une même personne **ne sont pas reliées** : ce sont des correspondances de noms
+`type` = `M` mariage, `D` divorce (notes « !! Divorce »), `N` naissance. Les lignes d'une même personne **ne sont pas reliées** : ce sont des correspondances de noms
 (deux homonymes d'une même commune ne se distinguent pas). Ajouter un type d'acte (décès, matricule) = ajouter ses lignes dans `lib/index-recherche.js` et son libellé dans `TYPES` (`lib/recherche.js`).
 
 * **Types d'actes** : cases à cocher (Mariages, Divorces, Naissances), construites d'après l'index ; adresse `ty=M,N` quand tout n'est pas coché.
