@@ -69,6 +69,7 @@ test("notes « !! » (divorce, rectification) : un acte du registre, mais pas un
   assert.ok(!estDivorce({ notes: "!! Rectification mariage 1880" }));
   assert.ok(!estDivorce({ notes: "Divorce le 23/05/1925" })); // note sur un mariage : reste un mariage
   assert.ok(!estDivorce({ notes: "" }));
+  assert.ok(estDivorce({ notes: "(Jean + Rose Faure) !! Divorce" })); // « !! » n'importe où
   const divorce = { acte: 9, scan: 9, notes: "!! Divorce" };
   const donnees = {
     registres: [

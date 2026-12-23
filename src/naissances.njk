@@ -37,7 +37,7 @@ eleventyComputed:
       <th scope="col" data-sort="string">Sexe</th>
       <th scope="col" data-sort="string">Nom</th>
       <th scope="col" data-sort="string">Prénoms</th>
-      <th scope="col">Notes</th>
+      <th scope="col" data-sort="string">Notes</th>
       <th scope="col"><span class="sr-only">Acte</span></th>
     </tr>
   </thead>
@@ -77,7 +77,7 @@ eleventyComputed:
     Naissances comptées par année de registre ; une naissance enregistrée plus d'un an après (jugement) est comptée
     sur son année de naissance, seulement si le registre de cette année est publié. Seules les années relues en entier et vieilles de plus de 100 ans sont publiées :
     une table décennale peut donc n'être qu'en partie représentée.
-    Les rectifications d'anciens actes (notes commençant par « !! ») ne sont pas comptées comme des naissances.
+    Les rectifications d'anciens actes (notes contenant « !! ») ne sont pas comptées comme des naissances.
   </p>
   <details>
     <summary>Voir les valeurs</summary>

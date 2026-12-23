@@ -77,7 +77,7 @@ eleventyComputed:
     {{ a.decennies | graphiqueDecennal("Nombre de mariages " + (donnees.commune.nom | aLieu) + " par table décennale") | safe }}
   </div>
   <p class="discret">
-    Mariages comptés par année, y compris les années « à vérifier ». Les divorces et les rectifications d'anciens actes (notes commençant par « !! ») ne sont pas comptés comme des mariages.
+    Mariages comptés par année, y compris les années « à vérifier ». Les divorces et les rectifications d'anciens actes (notes contenant « !! ») ne sont pas comptés comme des mariages.
   </p>
   <details>
     <summary>Voir les valeurs</summary>
