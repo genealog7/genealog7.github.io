@@ -2426,6 +2426,114 @@
           "notes": "(Joseph Henri + Hilaria Victoria Morel)"
         }
       ]
+    },
+    {
+      "annee": 1926,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1648258/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-21",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1926-01-27",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Cyprien Prosper",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1926-01-31",
+          "sexe": "F",
+          "nom": "BONHOMME",
+          "prenoms": "Emilie Aline",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1926-04-05",
+          "sexe": "M",
+          "nom": "RIFFARD",
+          "prenoms": "Albert Jean Aimé",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1926-06-25",
+          "sexe": "M",
+          "nom": "CHARRE",
+          "prenoms": "Joseph Marius Antonin",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1926-07-13",
+          "sexe": "M",
+          "nom": "ARNAUD",
+          "prenoms": "Victorin Eugène",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1926-08-27",
+          "sexe": "F",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Marie Louise Célina",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1926-09-09",
+          "sexe": "F",
+          "nom": "BLANCHARD",
+          "prenoms": "Emilienne Aline",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1926-10-18",
+          "sexe": "F",
+          "nom": "VIGNE",
+          "prenoms": "Julia Noémie Alice",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1926-12-04",
+          "sexe": "M",
+          "nom": "VIGNE",
+          "prenoms": "Marcel Régis",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1926-12-20",
+          "sexe": "F",
+          "nom": "CHALANCON",
+          "prenoms": "Marie Justine",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1926-12-28",
+          "sexe": "M",
+          "nom": "CURINIER",
+          "prenoms": "Régis Victorin Marius",
+          "notes": ""
+        }
+      ]
     }
   ]
 }
