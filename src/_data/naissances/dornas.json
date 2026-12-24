@@ -7,6 +7,249 @@
   "misAJourLe": "2026-12-24",
   "registres": [
     {
+      "annee": 1922,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1209074/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-24",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1922-01-08",
+          "sexe": "M",
+          "nom": "MONDON",
+          "prenoms": "Emile Henri Valentin",
+          "notes": "(Louis Benoît Émile + Louise Célestine Ravaud)"
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1922-01-12",
+          "sexe": "F",
+          "nom": "RANC",
+          "prenoms": "Adrienne Marie Fernande",
+          "notes": "(Albert Adrien + Marie Sophie Curinier)"
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1922-01-24",
+          "sexe": "F",
+          "nom": "MAUREL",
+          "prenoms": "Jeanne Marie Henria",
+          "notes": "(Pierre Ernest + Irma Noémie Lévêque)"
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1922-02-04",
+          "sexe": "M",
+          "nom": "RIOU",
+          "prenoms": "René Henri Xavier",
+          "notes": "(Marcel Henri Marius + Marie Fanie Rosalie Eymard)"
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1922-02-16",
+          "sexe": "M",
+          "nom": "CLAUZIER",
+          "prenoms": "Edmond Henri Louis",
+          "notes": "(Henri Marius + Amélie Lysa Vigne)"
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1922-02-17",
+          "sexe": "F",
+          "nom": "ARNISSOLLE",
+          "prenoms": "Victoria Joséphine Julia",
+          "notes": "(Joseph Ferdinand + Rose Phanie Victoire Teyssier)"
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1922-03-07",
+          "sexe": "F",
+          "nom": "VOLLE",
+          "prenoms": "Yvonne Louise",
+          "notes": "(Henri Rémy + Marie Julie Alexis)"
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1922-03-11",
+          "sexe": "M",
+          "nom": "FRAYSSE",
+          "prenoms": "Emile Louis Marius",
+          "notes": "(Louis Marius Eugène + Marie Louise Lacour)"
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1922-03-14",
+          "sexe": "M",
+          "nom": "BONNAUD",
+          "prenoms": "Louis Gabriel Germain",
+          "notes": "(Émile + Marie Victorine Volle)"
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1922-03-30",
+          "sexe": "M",
+          "nom": "CHANTEPERDRIX",
+          "prenoms": "Louis Régis",
+          "notes": "(Louis Henri + Marie Louise Dallard)"
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1922-04-02",
+          "sexe": "F",
+          "nom": "BOURG",
+          "prenoms": "Justine Jeanne Maria",
+          "notes": "(Hippolyte Joachim Daniel + Marie Rosalie Arnaud) Nom mère rectifié en 1953"
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1922-04-03",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Marie Louise",
+          "notes": "(Régis Marius + Adélaïde Noëlle Arnaud)"
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1922-04-27",
+          "sexe": "F",
+          "nom": "BOURG",
+          "prenoms": "Louise Célestine",
+          "notes": "(Louis Joseph Benoît + Marie Louise Eugénie Riffard)"
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1922-05-05",
+          "sexe": "F",
+          "nom": "PETIT",
+          "prenoms": "Marthe Régina Marcelle",
+          "notes": "(Adolphe Vincent Daniel + Maria Célestine Faure)"
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1922-05-12",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Jeanne Marie Sophie",
+          "notes": "(Louis Marius + Sophie Louise Léonie Courtial)"
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1922-06-02",
+          "sexe": "F",
+          "nom": "VALLIER",
+          "prenoms": "Jeanne Germaine Marie",
+          "notes": "(Émile Marius + Marie Dussaut)"
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1922-06-21",
+          "sexe": "M",
+          "nom": "DESSUS",
+          "prenoms": "Marcel Louis Emile",
+          "notes": "(Louis François + Marie Victorine Victoire Farge)"
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1922-07-18",
+          "sexe": "F",
+          "nom": "MICHEL",
+          "prenoms": "Marie Louise",
+          "notes": "(X + Eugénie Marie Michel)"
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1922-07-20",
+          "sexe": "F",
+          "nom": "CHABANAS",
+          "prenoms": "Ernestine Joséphine Bernadette",
+          "notes": "(Ernest Louis Émile + Marie Joséphine Philomène Vigne)"
+        },
+        {
+          "acte": 20,
+          "scan": 11,
+          "date": "1922-09-28",
+          "sexe": "M",
+          "nom": "DESSUS",
+          "prenoms": "Fernand Louis",
+          "notes": "(François Louis + Marie Julie Rosalie Ravaud)"
+        },
+        {
+          "acte": 21,
+          "scan": 12,
+          "date": "1922-10-01",
+          "sexe": "F",
+          "nom": "VIGOUROUX",
+          "prenoms": "Marie Madeleine Andréa",
+          "notes": "(Louis Édouard + Marie Louise Berthe Faure)"
+        },
+        {
+          "acte": 22,
+          "scan": 12,
+          "date": "1922-10-04",
+          "sexe": "F",
+          "nom": "SUREL",
+          "prenoms": "Maria Rosalie Germaine",
+          "notes": "(Florentin Marius + Judith Anne Marie Vigne)"
+        },
+        {
+          "acte": 23,
+          "scan": 13,
+          "date": "1922-10-27",
+          "sexe": "F",
+          "nom": "DELENNE",
+          "prenoms": "Hélène Marcelle Berthe",
+          "notes": "(Jules Achille + Augusta Marthe Émilie Riou)"
+        },
+        {
+          "acte": 24,
+          "scan": 13,
+          "date": "1922-11-15",
+          "sexe": "F",
+          "nom": "TEYSSIER",
+          "prenoms": "Berthe Marie",
+          "notes": "(Louis Marius Pierre + Denise Eugénie Reynaud)"
+        },
+        {
+          "acte": 25,
+          "scan": 14,
+          "date": "1922-12-08",
+          "sexe": "M",
+          "nom": "COURTIAL",
+          "prenoms": "Emile Félix Célestin",
+          "notes": "(Jean Émile + Louise Marie Dessus)"
+        },
+        {
+          "acte": 26,
+          "scan": 14,
+          "date": "1922-12-14",
+          "sexe": "F",
+          "nom": "CLAUZIER",
+          "prenoms": "Marie Justine",
+          "notes": "(Marius Émile + Marie Justine Bourg)"
+        }
+      ]
+    },
+    {
       "annee": 1923,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1644222/daogrp/0/1/",
