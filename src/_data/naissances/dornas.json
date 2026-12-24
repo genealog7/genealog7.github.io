@@ -614,7 +614,7 @@
           "sexe": "F",
           "nom": "CHALANCON",
           "prenoms": "Noémie Emilie",
-          "notes": "(Adrien Henri + Emilie Marie Sophie Blanchard) Père signe \"Chalencon\""
+          "notes": "(Adrien Henri + Emilie Marie Sophie Blanchard)"
         },
         {
           "acte": 21,
@@ -633,6 +633,1185 @@
           "nom": "LACOUR",
           "prenoms": "Marthe Marie Louise",
           "notes": "(Gabriel Louis + Marie Louise Aymard)"
+        }
+      ]
+    },
+    {
+      "annee": 1926,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1644225/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-24",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1926-01-15",
+          "sexe": "F",
+          "nom": "CURINIER",
+          "prenoms": "Marie-Louise Adèle",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1926-01-25",
+          "sexe": "M",
+          "nom": "PLANCHON",
+          "prenoms": "Gaston Régis",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1926-02-07",
+          "sexe": "M",
+          "nom": "GUIGON",
+          "prenoms": "Camille Pierre Rémy",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1926-03-22",
+          "sexe": "M",
+          "nom": "PARIS",
+          "prenoms": "Raoul Gabriel",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1926-03-30",
+          "sexe": "F",
+          "nom": "CHABANAS",
+          "prenoms": "Jeanne Marguerite",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1926-04-14",
+          "sexe": "M",
+          "nom": "ROANE",
+          "prenoms": "Marcel Louis",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1926-05-22",
+          "sexe": "M",
+          "nom": "COURTIAL",
+          "prenoms": "Emile Henri",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1926-06-18",
+          "sexe": "F",
+          "nom": "FRAYSSE",
+          "prenoms": "Félicie Marie Thérèse",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1926-06-22",
+          "sexe": "F",
+          "nom": "REYNAUD",
+          "prenoms": "Elise Victoria Marie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1926-07-01",
+          "sexe": "F",
+          "nom": "MATHON",
+          "prenoms": "Marie Thérèse Yvette",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1926-07-04",
+          "sexe": "F",
+          "nom": "CHANEAC",
+          "prenoms": "Georgette Augusta Andrée",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1926-07-29",
+          "sexe": "M",
+          "nom": "BOURG",
+          "prenoms": "Louis Victor Emile",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1926-09-10",
+          "sexe": "F",
+          "nom": "FERRATIER",
+          "prenoms": "Madeleine Marie Simonne",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1926-10-06",
+          "sexe": "F",
+          "nom": "ARISSOLLE",
+          "prenoms": "Simonne Marie",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1926-11-10",
+          "sexe": "M",
+          "nom": "COURTIAL",
+          "prenoms": "Daniel Emile Marius",
+          "notes": ""
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1926-12-26",
+          "sexe": "F",
+          "nom": "BOURG",
+          "prenoms": "Simone Jeanne Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1926-12-30",
+          "sexe": "M",
+          "nom": "CHASSON",
+          "prenoms": "Joseph Régis Henri",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1927,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1644226/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-24",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1927-01-24",
+          "sexe": "M",
+          "nom": "VOLLE",
+          "prenoms": "André Louis",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1927-01-24",
+          "sexe": "M",
+          "nom": "CLAUZIER",
+          "prenoms": "André Gabriel Louis",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1927-02-09",
+          "sexe": "M",
+          "nom": "REYNAUD",
+          "prenoms": "Marcel Adrien",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1927-02-27",
+          "sexe": "F",
+          "nom": "LACOUR",
+          "prenoms": "Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1927-03-13",
+          "sexe": "F",
+          "nom": "RIOU",
+          "prenoms": "Cécile Marie Philomène Lucie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1927-03-30",
+          "sexe": "M",
+          "nom": "VOLLE",
+          "prenoms": "Henri Rémy Marius",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1927-04-20",
+          "sexe": "F",
+          "nom": "MONDON",
+          "prenoms": "Louise Augusta Simone",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1927-04-26",
+          "sexe": "M",
+          "nom": "SUREL",
+          "prenoms": "Henri André Roger",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1927-05-06",
+          "sexe": "M",
+          "nom": "DESPERT",
+          "prenoms": "Marius Félix",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1927-05-21",
+          "sexe": "M",
+          "nom": "FRAYSSE",
+          "prenoms": "Albert Jean Marius Emile",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1927-06-13",
+          "sexe": "M",
+          "nom": "FRAYSSE",
+          "prenoms": "Marcel Louis Emile",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1927-07-20",
+          "sexe": "F",
+          "nom": "REYNAUD",
+          "prenoms": "Adrienne Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1927-08-14",
+          "sexe": "M",
+          "nom": "RIOU",
+          "prenoms": "Roger Pierre Emile",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1927-08-15",
+          "sexe": "M",
+          "nom": "ROINE",
+          "prenoms": "Maurice Jean",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1927-08-15",
+          "sexe": "F",
+          "nom": "GIFFON",
+          "prenoms": "Marie Antoinette",
+          "notes": ""
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1927-08-19",
+          "sexe": "M",
+          "nom": "VALETTE",
+          "prenoms": "Louis Camille",
+          "notes": ""
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1927-09-02",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Rosa Léonie",
+          "notes": ""
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1924-03-20",
+          "sexe": "M",
+          "nom": "GONIN",
+          "prenoms": "Marcel Julien Joseph",
+          "notes": ""
+        },
+        {
+          "acte": 20,
+          "scan": 11,
+          "date": "1927-10-31",
+          "sexe": "M",
+          "nom": "COURTIAL",
+          "prenoms": "Ernest Marcel",
+          "notes": ""
+        },
+        {
+          "acte": 21,
+          "scan": 12,
+          "date": "1927-12-26",
+          "sexe": "F",
+          "nom": "ROCHEDY",
+          "prenoms": "Elise Marie Eugénie",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1928,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1644227/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-24",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1928-01-04",
+          "sexe": "M",
+          "nom": "CHALANCON",
+          "prenoms": "Adrien Emile",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1928-01-16",
+          "sexe": "M",
+          "nom": "BÉAL",
+          "prenoms": "André Auguste Jules",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1928-01-21",
+          "sexe": "M",
+          "nom": "FAURE",
+          "prenoms": "Maurice Marcel",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1928-01-25",
+          "sexe": "M",
+          "nom": "NICOLET",
+          "prenoms": "Raymond Jean Félicien",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1928-02-19",
+          "sexe": "M",
+          "nom": "CURINIER",
+          "prenoms": "Maurice Simon André",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1928-03-27",
+          "sexe": "F",
+          "nom": "COURTIOL",
+          "prenoms": "Jeanne Marguerite Germaine",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1928-03-28",
+          "sexe": "M",
+          "nom": "BLACHÈRE",
+          "prenoms": "Théophile Albert Henri Louis",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1928-03-30",
+          "sexe": "M",
+          "nom": "MATHON",
+          "prenoms": "Jean Maurice",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1928-05-04",
+          "sexe": "M",
+          "nom": "CHABANAS",
+          "prenoms": "Marius Emile",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1928-05-18",
+          "sexe": "M",
+          "nom": "FRAYSSE",
+          "prenoms": "Pierre Louis Robert",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1928-05-19",
+          "sexe": "M",
+          "nom": "BOURG",
+          "prenoms": "Louis Emile",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1928-06-13",
+          "sexe": "F",
+          "nom": "DESSUS",
+          "prenoms": "Jeanne Renée Marie",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1928-06-13",
+          "sexe": "M",
+          "nom": "BÉAL",
+          "prenoms": "Maurice Désiré",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1928-07-19",
+          "sexe": "M",
+          "nom": "CHOLVY",
+          "prenoms": "Henri François Jean",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1928-09-07",
+          "sexe": "F",
+          "nom": "MATHON",
+          "prenoms": "Jeanne Marie Rose",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1928-09-25",
+          "sexe": "M",
+          "nom": "CHALANCON",
+          "prenoms": "Pierre Jérémie",
+          "notes": ""
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1928-10-10",
+          "sexe": "M",
+          "nom": "MATHON",
+          "prenoms": "Daniel Saturnin Just Albert",
+          "notes": ""
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1928-09-07",
+          "sexe": "F",
+          "nom": "MATHON",
+          "prenoms": "Jeanne Marie Rose",
+          "notes": ""
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1928-11-03",
+          "sexe": "F",
+          "nom": "LACOUR",
+          "prenoms": "Gabrielle Georgette",
+          "notes": ""
+        },
+        {
+          "acte": 20,
+          "scan": 11,
+          "date": "1928-11-09",
+          "sexe": "F",
+          "nom": "VOLLE",
+          "prenoms": "Marthe Victoria Thérèse",
+          "notes": ""
+        },
+        {
+          "acte": 21,
+          "scan": 12,
+          "date": "1928-11-14",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Louis Marcel Roger",
+          "notes": ""
+        },
+        {
+          "acte": 22,
+          "scan": 12,
+          "date": "1928-12-07",
+          "sexe": "M",
+          "nom": "MOURIER",
+          "prenoms": "Benjamin Fortuné Rémy",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1929,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1644228/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-24",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1929-01-25",
+          "sexe": "F",
+          "nom": "REYNAUD",
+          "prenoms": "Jeanne Denise Louise",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1929-02-05",
+          "sexe": "F",
+          "nom": "GUIGON",
+          "prenoms": "Simone Marguerite Marcelle",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1929-02-17",
+          "sexe": "M",
+          "nom": "FERRATIER",
+          "prenoms": "Marcel Prosper",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1929-03-08",
+          "sexe": "F",
+          "nom": "BÉAL",
+          "prenoms": "Yvonne Sophie Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1929-05-02",
+          "sexe": "M",
+          "nom": "COURTIAL",
+          "prenoms": "Léon Maurice",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1929-05-23",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Camille André Pierre",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1929-05-28",
+          "sexe": "F",
+          "nom": "RIFFARD",
+          "prenoms": "Marguerite Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1929-06-20",
+          "sexe": "F",
+          "nom": "VOLLE",
+          "prenoms": "Eugénie Louise Marguerite",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1929-07-07",
+          "sexe": "M",
+          "nom": "BLACHÈRE",
+          "prenoms": "Paul Marcel",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1929-07-29",
+          "sexe": "M",
+          "nom": "ROCHEDY",
+          "prenoms": "Henri Just Camille",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1930,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1644229/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-24",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1930-01-02",
+          "sexe": "M",
+          "nom": "VOLLE",
+          "prenoms": "Robert Jean Joseph",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1930-01-16",
+          "sexe": "F",
+          "nom": "FRAYSSE",
+          "prenoms": "Simone Marie Henriette",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1930-02-17",
+          "sexe": "M",
+          "nom": "FAYARD",
+          "prenoms": "André Germain",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1930-02-22",
+          "sexe": "F",
+          "nom": "BOURG",
+          "prenoms": "Gabrielle Adrienne",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1930-03-01",
+          "sexe": "M",
+          "nom": "VOLLE",
+          "prenoms": "Louis Marius",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1930-03-04",
+          "sexe": "F",
+          "nom": "FRAYSSE",
+          "prenoms": "Hélène Marie Fanie Emilie",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1930-03-24",
+          "sexe": "F",
+          "nom": "CHASSON",
+          "prenoms": "Isaline Célina",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1930-04-28",
+          "sexe": "F",
+          "nom": "COTTA",
+          "prenoms": "Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1930-06-02",
+          "sexe": "M",
+          "nom": "NICOLET",
+          "prenoms": "André Louis",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1930-06-15",
+          "sexe": "F",
+          "nom": "FRAYSSE",
+          "prenoms": "Lucie Hélène",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1930-06-24",
+          "sexe": "F",
+          "nom": "JUREL",
+          "prenoms": "Jeanne Marie Louise",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1930-07-01",
+          "sexe": "F",
+          "nom": "GIRY",
+          "prenoms": "Marcelle Odette",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1930-08-01",
+          "sexe": "F",
+          "nom": "NURY",
+          "prenoms": "Marthe Marie Victorine",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1930-08-01",
+          "sexe": "M",
+          "nom": "CHABANAS",
+          "prenoms": "André Victorin",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1930-08-22",
+          "sexe": "M",
+          "nom": "VIALLE",
+          "prenoms": "Emile Just Louis",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1930-10-02",
+          "sexe": "F",
+          "nom": "LACOUR",
+          "prenoms": "Simone Georgette",
+          "notes": ""
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1930-10-29",
+          "sexe": "M",
+          "nom": "VOLLE",
+          "prenoms": "Roger Louis Camille",
+          "notes": ""
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1930-11-06",
+          "sexe": "M",
+          "nom": "CHALANCON",
+          "prenoms": "Jean Louis Léon",
+          "notes": ""
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1930-11-23",
+          "sexe": "F",
+          "nom": "PEYRONNET",
+          "prenoms": "Germaine Constance Georgette",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1931,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1644230/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-24",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1931-01-01",
+          "sexe": "M",
+          "nom": "MATHON",
+          "prenoms": "Marcel",
+          "notes": ""
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1931-01-20",
+          "sexe": "F",
+          "nom": "BOURG",
+          "prenoms": "Eugénie Cyprienne",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1931-01-20",
+          "sexe": "M",
+          "nom": "BOURG",
+          "prenoms": "Désiré Joseph Benoît",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1931-03-10",
+          "sexe": "M",
+          "nom": "FERRATIER",
+          "prenoms": "André Louis",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1931-05-30",
+          "sexe": "M",
+          "nom": "VOLLE",
+          "prenoms": "Henri Louis Raymond",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1931-06-23",
+          "sexe": "M",
+          "nom": "BÉAL",
+          "prenoms": "Pierre Louis Marcellin",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1931-06-30",
+          "sexe": "M",
+          "nom": "BOURG",
+          "prenoms": "Jean Léon Emile",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1931-07-02",
+          "sexe": "M",
+          "nom": "PLANCHON",
+          "prenoms": "Marcel Auguste",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1931-07-06",
+          "sexe": "F",
+          "nom": "GUIGON",
+          "prenoms": "Suzanne Lucie",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1931-07-17",
+          "sexe": "F",
+          "nom": "VIGNE",
+          "prenoms": "Elise Marcelle",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1931-07-18",
+          "sexe": "F",
+          "nom": "CHAPON",
+          "prenoms": "Simone Noélie Marguerite",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1931-07-28",
+          "sexe": "M",
+          "nom": "COURTIAL",
+          "prenoms": "Pierre Edmond Daniel",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1931-08-04",
+          "sexe": "M",
+          "nom": "CHALANCON",
+          "prenoms": "Jean Louis Germain",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1931-08-30",
+          "sexe": "M",
+          "nom": "VIGNE",
+          "prenoms": "Gabriel Joseph",
+          "notes": ""
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1931-11-15",
+          "sexe": "M",
+          "nom": "LACOUR",
+          "prenoms": "Jean Marcel Gabriel",
+          "notes": ""
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1931-11-17",
+          "sexe": "M",
+          "nom": "REYNAUD",
+          "prenoms": "André Henri Marius",
+          "notes": ""
+        },
+        {
+          "acte": 20,
+          "scan": 11,
+          "date": "1931-11-26",
+          "sexe": "F",
+          "nom": "CHABANAS",
+          "prenoms": "Marie Yvonne Victoria",
+          "notes": ""
+        },
+        {
+          "acte": 21,
+          "scan": 12,
+          "date": "1931-12-07",
+          "sexe": "M",
+          "nom": "ROCHEDY",
+          "prenoms": "Pierre Ambroise Maurice",
+          "notes": ""
+        },
+        {
+          "acte": 22,
+          "scan": 12,
+          "date": "1931-12-13",
+          "sexe": "F",
+          "nom": "VOLLE",
+          "prenoms": "Yvonne Germaine Henria",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "annee": 1932,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1644231/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-24",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1932-01-12",
+          "sexe": "F",
+          "nom": "GIRY",
+          "prenoms": "Jeanine Hélène",
+          "notes": ""
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1932-03-11",
+          "sexe": "F",
+          "nom": "REYNAUD",
+          "prenoms": "Marie Louise Victoria",
+          "notes": ""
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1932-03-26",
+          "sexe": "F",
+          "nom": "FERRATIER",
+          "prenoms": "Edmée Maria Elise",
+          "notes": ""
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1932-04-03",
+          "sexe": "F",
+          "nom": "FAYARD",
+          "prenoms": "Julia Henria",
+          "notes": ""
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1932-04-19",
+          "sexe": "M",
+          "nom": "VOLLE",
+          "prenoms": "Henri Louis Séraphin",
+          "notes": ""
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1932-06-13",
+          "sexe": "M",
+          "nom": "PÉREL",
+          "prenoms": "Félix Louis Valentin",
+          "notes": ""
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1932-06-27",
+          "sexe": "M",
+          "nom": "VOLLE",
+          "prenoms": "Jean Lucien Joseph",
+          "notes": ""
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1932-07-16",
+          "sexe": "M",
+          "nom": "NURY",
+          "prenoms": "Roger Henri Victorin",
+          "notes": ""
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1932-08-09",
+          "sexe": "M",
+          "nom": "PLANCHON",
+          "prenoms": "Henri Maurice",
+          "notes": ""
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1932-09-03",
+          "sexe": "F",
+          "nom": "CHABANAS",
+          "prenoms": "Elise Augusta",
+          "notes": ""
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1932-09-03",
+          "sexe": "F",
+          "nom": "BESSON",
+          "prenoms": "Geneviève Marie Elise",
+          "notes": ""
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1932-09-15",
+          "sexe": "F",
+          "nom": "VIGNE",
+          "prenoms": "Simone Marguerite",
+          "notes": ""
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1932-09-19",
+          "sexe": "M",
+          "nom": "FRAYSSE",
+          "prenoms": "Pierre Jean Louis",
+          "notes": ""
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1932-09-26",
+          "sexe": "F",
+          "nom": "COTTA",
+          "prenoms": "Marthe Eugénie",
+          "notes": ""
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1932-10-22",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Lucien Joseph Emile",
+          "notes": ""
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1932-11-30",
+          "sexe": "M",
+          "nom": "PEYRONNET",
+          "prenoms": "André Joseph",
+          "notes": ""
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1932-12-09",
+          "sexe": "M",
+          "nom": "AUBERT",
+          "prenoms": "René Henri",
+          "notes": ""
         }
       ]
     }
