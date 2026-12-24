@@ -7,6 +7,204 @@
   "misAJourLe": "2026-12-24",
   "registres": [
     {
+      "annee": 1923,
+      "complet": true,
+      "url": "https://archives.ardeche.fr/ark:/39673/1644222/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-24",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1923-01-14",
+          "sexe": "F",
+          "nom": "REYNAUD",
+          "prenoms": "Célina Victorine Denise",
+          "notes": "(Adrien Marius + Anastasie Denise Sydonie Reynaud)"
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1923-01-28",
+          "sexe": "M",
+          "nom": "RIOU",
+          "prenoms": "Georges Emile",
+          "notes": "(Emile Henri + Louise Agathe Dessus)"
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1923-01-29",
+          "sexe": "M",
+          "nom": "COMBE",
+          "prenoms": "Daniel Jean René",
+          "notes": "(Marius Daniel + Euphrasie Pailhès)"
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1923-02-15",
+          "sexe": "M",
+          "nom": "VOLLE",
+          "prenoms": "André Paul Louis",
+          "notes": "(Louis François + Fanie Louise Paris)"
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1923-03-22",
+          "sexe": "M",
+          "nom": "REYNAUD",
+          "prenoms": "Eugène",
+          "notes": "(Eugène + Marie Louise Aymard)"
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1923-03-23",
+          "sexe": "F",
+          "nom": "MATHON",
+          "prenoms": "Augusta Victoria",
+          "notes": "(Félix + Marie Louise Irma Charre)"
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1923-03-23",
+          "sexe": "M",
+          "nom": "MONDON",
+          "prenoms": "André Louis Emile",
+          "notes": "(Louis Benoît Emile + Louise Célestine Ravaud)"
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1923-04-18",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Louis Joseph Jean",
+          "notes": "(Marius Louis + Marie Victoria Chabannas)"
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1923-04-18",
+          "sexe": "M",
+          "nom": "CHANTEPERDRIX",
+          "prenoms": "Jean Daniel Louis",
+          "notes": "(Louis Régis + Justine Louise Dupré)"
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1923-05-12",
+          "sexe": "M",
+          "nom": "COURTIAL",
+          "prenoms": "Jean Marius Célestin",
+          "notes": "(Célestin Denis + Célestine Maria Faure)"
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1923-06-16",
+          "sexe": "M",
+          "nom": "DEXPERT",
+          "prenoms": "Jean Louis Pierre",
+          "notes": "(Pierre Louis + Maria Augusta Noyer)"
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1923-06-23",
+          "sexe": "F",
+          "nom": "CHARRE",
+          "prenoms": "Marie Louise",
+          "notes": "(Eugène Régis + Marie Lacourt)"
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1923-07-10",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Louise Marie Sophie",
+          "notes": "(Louis Marius + Sophie Louise Léonie Courtial)"
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1923-08-01",
+          "sexe": "F",
+          "nom": "BOURG",
+          "prenoms": "Lucie Cyprienne",
+          "notes": "(Louis Joseph Benoît + Marie Louise Eugénie Riffard)"
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1923-08-15",
+          "sexe": "M",
+          "nom": "MAZOYER",
+          "prenoms": "René André",
+          "notes": "(Louis François Félix + Marie Eugénie Fraysse)"
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1923-09-05",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Marthe Régina Noélie",
+          "notes": "(Régis Marius + Adélaïde Noélie Arnaud)"
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1923-09-11",
+          "sexe": "M",
+          "nom": "CHARRAS",
+          "prenoms": "Pierre Jean Raymond",
+          "notes": "(Abel Elie + Louise Antoinette Duding)"
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1923-10-29",
+          "sexe": "M",
+          "nom": "BÉAL",
+          "prenoms": "André Jacques",
+          "notes": "(Jean + Marie Victoire Rosalie dite Judith Dallard)"
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1923-12-01",
+          "sexe": "M",
+          "nom": "ARNISSOLLE",
+          "prenoms": "André Joseph",
+          "notes": "(Joseph Ferdinand + Rose Fanny Victoire Teyssier)"
+        },
+        {
+          "acte": 20,
+          "scan": 11,
+          "date": "1923-12-21",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Elise Marie Victoria",
+          "notes": "(Joseph Adrien + Joséphine Maria Dallard)"
+        },
+        {
+          "acte": 21,
+          "scan": 12,
+          "date": "1923-12-23",
+          "sexe": "F",
+          "nom": "FRAYSSE",
+          "prenoms": "Jeanne Marie Louise",
+          "notes": "(Louis Marius Eugène + Marie Louise Lacour)"
+        }
+      ]
+    },
+    {
       "annee": 1924,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1644223/daogrp/0/1/",
