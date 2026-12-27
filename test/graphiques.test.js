@@ -47,17 +47,22 @@ test("graphiqueSemaines et graphiqueChaleur : sans NaN", () => {
   const sem = graphiqueSemaines({ id: "g-s", titre: "T", description: "D", semaines: [{ semaine: -1, n: 10 }, { semaine: 0, n: 0 }, { semaine: 1, n: 1 }] });
   assert.match(sem, /class="g-zone"/);
   assert.doesNotMatch(sem, /NaN|undefined/);
-  const ch = graphiqueChaleur({ id: "g-c", titre: "T", description: "D", lignes: [{ annee: 1914, mois: 1, n: 2 }, { annee: 1914, mois: 2, n: 0 }] });
+  const ch = graphiqueChaleur({ id: "g-c", titre: "T", description: "D", entetes: ["J", "F"], cases: [{ ligne: "1914", colonne: 0, n: 2, infobulle: "a" }, { ligne: "1914", colonne: 1, n: 0, infobulle: "b" }] });
   assert.equal((ch.match(/<g class="g-colonne">/g) ?? []).length, 2);
   assert.doesNotMatch(ch, /NaN|undefined/);
 });
 
 test("saisons : l'article se construit à partir des vraies données agrégées", () => {
-  const d = JSON.parse(readFileSync(new URL("../src/_data/analyses/saisons-mariages-20261214.json", import.meta.url), "utf8"));
+  const d = JSON.parse(readFileSync(new URL("../src/_data/analyses/saisons-mariages-20261227.json", import.meta.url), "utf8"));
   const s = construireSaisons(d);
-  assert.equal(Object.keys(s.svg).length, 8);
+  assert.equal(Object.keys(s.svg).length, 9);
   for (const [nom, svg] of Object.entries(s.svg)) assert.doesNotMatch(svg, /NaN|undefined/, nom);
   assert.equal(d.mois.reduce((n, r) => n + r.total, 0), d.chiffres.total); // les mois somment au total
   assert.equal(d.annees.reduce((n, r) => n + r.n, 0), d.chiffres.total); // les années aussi
+  assert.equal(d.chiffres.dornas + d.chiffres.andeol + d.chiffres.martial, d.chiffres.total);
+  const c1813 = d.conscription;
+  assert.equal(Object.values(c1813.lieux).reduce((n, l) => n + l.n, 0), c1813.total);
+  assert.equal(c1813.grille.filter((r) => r.annee === 1813).reduce((n, r) => n + r.n, 0), c1813.total);
   assert.match(s.t.fevPct, /^\d+,\d$/);
+  for (const [nom, v] of Object.entries(s.t)) assert.notEqual(v, undefined, nom);
 });

@@ -47,12 +47,14 @@ et la page d'accueil la liste automatiquement.
 
 ## Blog
 
-Les articles sont des analyses des données, rédigées à la main. Le premier, `/blog/quand-se-marie-t-on/`, s'appuie sur des chiffres agrégés
-calculés une fois depuis la base de l'application (mariages 1863-1932, Saint-Andéol et Le Chambon réunis) et rangés dans
-`src/_data/analyses/saisons-mariages-20261214.json` (un fichier par étude, daté du jour où les chiffres ont été arrêtés). Ils ne se mettent **pas** à jour avec l'export des mariages : les JSON exportés ne couvrent pas
-toute la période (Saint-Andéol et Saint-Martial seulement à partir de 1903). Pour les actualiser, recalculer ce fichier.
+Les articles sont des analyses des données, rédigées à la main. Le premier, `/blog/quand-se-marie-t-on/`, porte sur les
+mariages de 1803 à 1932 (Saint-Andéol et Le Chambon réunis, actes « !! » exclus). Ses chiffres sont figés dans
+`src/_data/analyses/saisons-mariages-20261227.json` (un fichier par étude, daté du jour où les chiffres ont été arrêtés) :
+ils ne se mettent **pas** à jour avec l'export des mariages. Pour les actualiser, après un export :
+`node scripts/calculer-saisons.mjs AAAA-MM-JJ`, puis faire pointer `src/_data/saisons.js` et `test/graphiques.test.js`
+sur le nouveau fichier et relire le texte de l'article.
 
-* `lib/graphiques.js` : graphiques SVG sans bibliothèque (colonnes, courbes, semaines, grille année × mois), couleurs par classes CSS (`.g-serie-0`…).
+* `lib/graphiques.js` : graphiques SVG sans bibliothèque (colonnes, courbes, semaines, grilles), couleurs par classes CSS (`.g-serie-0`…).
 * `lib/saisons.js` : assemble graphiques, légendes et nombres du texte ; `src/_data/saisons.js` l'expose au gabarit (`saisons`).
 * Pour un nouvel article : un fichier `.njk` dans `src/blog/` ; il apparaît tout seul dans la liste.
 
