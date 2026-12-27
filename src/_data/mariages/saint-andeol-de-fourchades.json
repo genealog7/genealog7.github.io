@@ -4,7 +4,7 @@
     "nom": "Saint-Andéol-de-Fourchades",
     "slug": "saint-andeol-de-fourchades"
   },
-  "misAJourLe": "2026-12-23",
+  "misAJourLe": "2026-12-26",
   "registres": [
     {
       "annee": 1803,
@@ -1514,7 +1514,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vtad1e3676a1a322a49/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-20",
+      "modifieLe": "2026-12-26",
       "mariages": [
         {
           "acte": 1,
@@ -1600,7 +1600,7 @@
           "acte": 9,
           "scan": 11,
           "date": "1820-11-07",
-          "nom1": "L'EVEQUE",
+          "nom1": "LEVEQUE",
           "prenoms1": "Joseph",
           "nom2": "FRAÏSSE",
           "prenoms2": "Marie",
@@ -1623,7 +1623,7 @@
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/vta354531f2c532ef8d/daogrp/0/1/",
       "notes": "",
-      "modifieLe": "2026-12-19",
+      "modifieLe": "2026-12-26",
       "mariages": [
         {
           "acte": 1,
@@ -1652,7 +1652,7 @@
           "nom1": "MATHON",
           "prenoms1": "Jean",
           "nom2": "LEVEQUE",
-          "prenoms2": "Mariame",
+          "prenoms2": "Marianne",
           "notes": ""
         },
         {
