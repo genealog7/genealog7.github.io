@@ -4,8 +4,3437 @@
     "nom": "Saint-Andéol-de-Fourchades",
     "slug": "saint-andeol-de-fourchades"
   },
-  "misAJourLe": "2026-12-24",
+  "misAJourLe": "2026-12-28",
   "registres": [
+    {
+      "annee": 1893,
+      "complet": false,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtabc9d857cc9f15092/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-28",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1893-01-20",
+          "sexe": "M",
+          "nom": "RATELLE",
+          "prenoms": "Sébastien Joseph",
+          "notes": "(Paul + Agathe Cotat)"
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1893-01-24",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Joseph Adrien",
+          "notes": "(Jacques Régis + Eugénie Lévêque)"
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1893-02-14",
+          "sexe": "F",
+          "nom": "ALEXIS",
+          "prenoms": "Augusta Maria",
+          "notes": "(Firmin + Justine Arnaud)"
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1893-02-15",
+          "sexe": "F",
+          "nom": "BOUCHET",
+          "prenoms": "Joséphine Anaïs",
+          "notes": "(André + Fannie Plaire)"
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1893-02-20",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Marie Célina",
+          "notes": "(Emile + Clémentine Sudiquier) Jumelle"
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1893-02-20",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Joseph Emile",
+          "notes": "(Emile + Clémentine Sudiquier) Jumeau"
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1893-03-11",
+          "sexe": "M",
+          "nom": "PETIT",
+          "prenoms": "Auguste Marius",
+          "notes": "(Auguste + Anastasie Blanchard)"
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1893-03-16",
+          "sexe": "M",
+          "nom": "VOLLE",
+          "prenoms": "Augustin Célestin",
+          "notes": "(Augustin + Marie Anne Sophie Bayle)"
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1893-03-17",
+          "sexe": "F",
+          "nom": "BESSON",
+          "prenoms": "Joséphine Célestine",
+          "notes": "(Fortuné + Joséphine Dabrigeon)"
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1893-03-19",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Pierre Félix",
+          "notes": "(Henri + Léonie Nury)"
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1893-03-25",
+          "sexe": "M",
+          "nom": "COURTIAL",
+          "prenoms": "Henri",
+          "notes": "(Louis Benjamin + Mélanie Soulier)"
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1893-04-16",
+          "sexe": "M",
+          "nom": "VINSON",
+          "prenoms": "Baptiste Emile",
+          "notes": "(Pierre Régis + Marie Rosalie Hélène Chareyre)"
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1893-04-18",
+          "sexe": "F",
+          "nom": "BONHOMME",
+          "prenoms": "Marie Judith",
+          "notes": "(Martin + Judith Nury)"
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1893-04-18",
+          "sexe": "F",
+          "nom": "FRAYSSE",
+          "prenoms": "Marie Victoire Fanny",
+          "notes": "(Joseph + Pauline Arnaud)"
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1893-05-03",
+          "sexe": "F",
+          "nom": "RAVAUD",
+          "prenoms": "Louise Célestine",
+          "notes": "(Jean Louis Adrien + Virginie Mathon)"
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1893-05-06",
+          "sexe": "F",
+          "nom": "BÉOL",
+          "prenoms": "Louise Augusta",
+          "notes": "(Régis + Marie Bayle) Jugement rectificatif"
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1893-05-20",
+          "sexe": "F",
+          "nom": "CHARRE",
+          "prenoms": "Marie Louise",
+          "notes": "(Auguste + Séraphie Noyer)"
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1893-05-23",
+          "sexe": "M",
+          "nom": "VIGNE",
+          "prenoms": "Henri Louis",
+          "notes": "(Louis + Philomaine Dallard)"
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1893-06-10",
+          "sexe": "F",
+          "nom": "CURINIER",
+          "prenoms": "Marie Rosalie",
+          "notes": "(Régis + Anaïs Chabal)"
+        },
+        {
+          "acte": 20,
+          "scan": 11,
+          "date": "1893-06-17",
+          "sexe": "F",
+          "nom": "BOUCHET",
+          "prenoms": "Marie Clémentine",
+          "notes": "(Régis + Selvie Peyronnet)"
+        },
+        {
+          "acte": 21,
+          "scan": 12,
+          "date": "1893-07-15",
+          "sexe": "M",
+          "nom": "RAVAUD",
+          "prenoms": "Louis Henri",
+          "notes": "(Joseph + Anaïs Brioude) Jugement rectificatif"
+        },
+        {
+          "acte": 22,
+          "scan": 12,
+          "date": "1893-07-15",
+          "sexe": "F",
+          "nom": "RAVAUD",
+          "prenoms": "Marie Louise",
+          "notes": "(Joseph + Anaïs Brioude) Jumelle ???"
+        },
+        {
+          "acte": 23,
+          "scan": 13,
+          "date": "1893-08-05",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Marius Emile",
+          "notes": "(Régis + Victorine Bertrand)"
+        },
+        {
+          "acte": 24,
+          "scan": 13,
+          "date": "1893-08-20",
+          "sexe": "M",
+          "nom": "NOYER",
+          "prenoms": "Martin Adrien",
+          "notes": "(Martin Valentin + Marie Dallard)"
+        },
+        {
+          "acte": 25,
+          "scan": 14,
+          "date": "1893-09-01",
+          "sexe": "F",
+          "nom": "DABRIGEON",
+          "prenoms": "Marie Rose",
+          "notes": "(Marius + Sophie Vigouroux)"
+        },
+        {
+          "acte": 26,
+          "scan": 14,
+          "date": "1893-09-10",
+          "sexe": "M",
+          "nom": "ARNISOLLE",
+          "prenoms": "Joseph Régis",
+          "notes": "(Régis + Sophie Armand)"
+        },
+        {
+          "acte": 27,
+          "scan": 15,
+          "date": "1893-09-15",
+          "sexe": "M",
+          "nom": "BOURDELY",
+          "prenoms": "Régis Célestin",
+          "notes": "(Régis + Rosalie Vinson)"
+        },
+        {
+          "acte": 28,
+          "scan": 15,
+          "date": "1893-09-23",
+          "sexe": "F",
+          "nom": "CHANÉAC",
+          "prenoms": "Claudine",
+          "notes": "(Pierre + Philippine Faure)"
+        },
+        {
+          "acte": 29,
+          "scan": 16,
+          "date": "1893-10-14",
+          "sexe": "M",
+          "nom": "RAVAUD",
+          "prenoms": "Louis Henri",
+          "notes": "(Cyprien + Judith Dabrigeon)"
+        },
+        {
+          "acte": 30,
+          "scan": 16,
+          "date": "1893-10-15",
+          "sexe": "M",
+          "nom": "CHANUT",
+          "prenoms": "Jean Régis",
+          "notes": "(Régis + Justine Eymard)"
+        },
+        {
+          "acte": 31,
+          "scan": 17,
+          "date": "1893-10-31",
+          "sexe": "F",
+          "nom": "POUZET",
+          "prenoms": "Marie Eugénie",
+          "notes": "(François + Eugénie Bertrand)"
+        },
+        {
+          "acte": 32,
+          "scan": 17,
+          "date": "1893-11-01",
+          "sexe": "M",
+          "nom": "LAFFONT",
+          "prenoms": "Joseph",
+          "notes": "(Louis + Victoire Faure)"
+        },
+        {
+          "acte": 33,
+          "scan": 18,
+          "date": "1893-11-03",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Marie Judith Louise",
+          "notes": "(Laurent + Marie Chareyre)"
+        },
+        {
+          "acte": 34,
+          "scan": 18,
+          "date": "1893-11-11",
+          "sexe": "M",
+          "nom": "MARION",
+          "prenoms": "Louis Baptiste",
+          "notes": "(Louis + Agathe Bonhomme)"
+        },
+        {
+          "acte": 35,
+          "scan": 19,
+          "date": "1893-11-15",
+          "sexe": "F",
+          "nom": "ARNAUD",
+          "prenoms": "Marie Augusta",
+          "notes": "(Auguste + Rosalie Chanut)"
+        },
+        {
+          "acte": 36,
+          "scan": 19,
+          "date": "1893-12-18",
+          "sexe": "F",
+          "nom": "CRESPY",
+          "prenoms": "Anaïs",
+          "notes": "(Louis + Judith Rion)"
+        },
+        {
+          "acte": 37,
+          "scan": 20,
+          "date": "1893-12-15",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Marius Benoît Emmanuel",
+          "notes": "(Louis Jean Antoine + Victorine Dabrigeon)"
+        },
+        {
+          "acte": 38,
+          "scan": 20,
+          "date": "1893-12-25",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Etienne Henri",
+          "notes": "(Henri + Marie Vigouroux)"
+        },
+        {
+          "acte": 39,
+          "scan": 21,
+          "date": "1893-12-26",
+          "sexe": "F",
+          "nom": "MARTIN",
+          "prenoms": "Joséphine Rosalie",
+          "notes": "(Cyprien + Rosalie Michel)"
+        }
+      ]
+    },
+    {
+      "annee": 1894,
+      "complet": false,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtae1635d244d726efd/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-28",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1894-01-01",
+          "sexe": "F",
+          "nom": "NOYER",
+          "prenoms": "Fannie Marie Victoire",
+          "notes": "(Régis + Victoire Maza)"
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1894-01-14",
+          "sexe": "M",
+          "nom": "SOULIER",
+          "prenoms": "Prosper",
+          "notes": "(Casimir + Victoire Nivet)"
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1894-01-26",
+          "sexe": "M",
+          "nom": "BOURDELY",
+          "prenoms": "Gédéon Elie",
+          "notes": "(Régis + Virginie Chanéac)"
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1894-02-14",
+          "sexe": "M",
+          "nom": "VILLE",
+          "prenoms": "Eugène Félix",
+          "notes": "(Eugène + Victoire Cotta)"
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1894-02-21",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Jeanne Félicité",
+          "notes": "(Pierre + Félicité Fraysse)"
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1894-03-06",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Judith Victorine",
+          "notes": "(Régis Henri + Judith Riffard)"
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1894-03-31",
+          "sexe": "M",
+          "nom": "BLANCHARD",
+          "prenoms": "Henri Louis Régis",
+          "notes": "(Séraphin + Félicité Foriel)"
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1894-04-22",
+          "sexe": "F",
+          "nom": "ALEXIS",
+          "prenoms": "Marie Judith",
+          "notes": "(Firmin + Justine Arnaud)"
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1894-04-25",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Marie Louise",
+          "notes": "(Pierre + Philomaine Vinson)"
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1894-05-12",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Marie Louise",
+          "notes": "(Louis Martin + Judith Faure)"
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1894-05-15",
+          "sexe": "M",
+          "nom": "MATHON",
+          "prenoms": "Louis Rémy",
+          "notes": "(Jourdain + Félicité Maza)"
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1894-06-14",
+          "sexe": "F",
+          "nom": "PEYRONNET",
+          "prenoms": "Eugénie Fannie",
+          "notes": "(Célestin + Marie Bourdely)"
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1894-06-15",
+          "sexe": "F",
+          "nom": "ALEXIS",
+          "prenoms": "Marie Sophie",
+          "notes": "(Jacques Julien + Sophie Ranc)"
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1894-06-15",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Célina Joséphine",
+          "notes": "(Alexis + Judith Chabal)"
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1894-06-24",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Henri Jérémie",
+          "notes": "(Régis + Eugénie Lévêque)"
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1894-06-25",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Augusta Elisa",
+          "notes": "(Louis Henri + Marie Chanéac)"
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1894-06-27",
+          "sexe": "F",
+          "nom": "VIGNE",
+          "prenoms": "Marie Judith",
+          "notes": "(Henri + Rosalie Curinier)"
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1894-07-03",
+          "sexe": "M",
+          "nom": "SOULIER",
+          "prenoms": "Marius Claude",
+          "notes": "(Jean Sébastien + Victoire Chanéac)"
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1894-07-23",
+          "sexe": "F",
+          "nom": "VINSON",
+          "prenoms": "Marie Fannie",
+          "notes": "(Louis + Victoire Chabal)"
+        },
+        {
+          "acte": 20,
+          "scan": 11,
+          "date": "1894-07-28",
+          "sexe": "F",
+          "nom": "BONHOMME",
+          "prenoms": "Marie Louise",
+          "notes": "(Auguste + Léontine Issartel)"
+        },
+        {
+          "acte": 21,
+          "scan": 12,
+          "date": "1894-08-05",
+          "sexe": "M",
+          "nom": "MARION",
+          "prenoms": "Louis Adrien",
+          "notes": "(Rémy + Fannie Besson)"
+        },
+        {
+          "acte": 22,
+          "scan": 12,
+          "date": "1894-08-12",
+          "sexe": "F",
+          "nom": "ARNISOLLE",
+          "prenoms": "Marie Louise",
+          "notes": "(Régis + Sophie Armand)"
+        },
+        {
+          "acte": 23,
+          "scan": 13,
+          "date": "1894-08-20",
+          "sexe": "F",
+          "nom": "FRAYSSE",
+          "prenoms": "Marie Julie",
+          "notes": "(Joseph + Pauline Arnaud)"
+        },
+        {
+          "acte": 24,
+          "scan": 13,
+          "date": "1894-08-29",
+          "sexe": "M",
+          "nom": "VINSON",
+          "prenoms": "Régis Emile",
+          "notes": "(Régis + Mélanie Chareyre)"
+        },
+        {
+          "acte": 25,
+          "scan": 14,
+          "date": "1894-09-17",
+          "sexe": "F",
+          "nom": "NURY",
+          "prenoms": "Marie Rosalie",
+          "notes": "(Joseph + Sophie Laffont)"
+        },
+        {
+          "acte": 26,
+          "scan": 14,
+          "date": "1894-09-29",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Marie Victorine Rosalie",
+          "notes": "(Pierre + Rosalie Courty)"
+        },
+        {
+          "acte": 27,
+          "scan": 15,
+          "date": "1894-10-14",
+          "sexe": "M",
+          "nom": "SOULIER",
+          "prenoms": "Adrien Marius",
+          "notes": "(Jean Louis Henri + Rosalie Eymard)"
+        },
+        {
+          "acte": 28,
+          "scan": 15,
+          "date": "1894-10-17",
+          "sexe": "F",
+          "nom": "BOURDELY",
+          "prenoms": "Marie Louise Judith",
+          "notes": "(Régis + Judith Victorine Vinson)"
+        },
+        {
+          "acte": 29,
+          "scan": 16,
+          "date": "1894-10-18",
+          "sexe": "F",
+          "nom": "CHANUT",
+          "prenoms": "Marie Arténise",
+          "notes": "(Louis + Séraphie Courtial)"
+        },
+        {
+          "acte": 30,
+          "scan": 16,
+          "date": "1894-10-20",
+          "sexe": "M",
+          "nom": "VINSON",
+          "prenoms": "Pierre Régis",
+          "notes": "(Régis + Judith Chanéac)"
+        },
+        {
+          "acte": 31,
+          "scan": 17,
+          "date": "1894-10-24",
+          "sexe": "M",
+          "nom": "LAFFONT",
+          "prenoms": "Emile Marius",
+          "notes": "(Henri + Judith Arnaud)"
+        },
+        {
+          "acte": 32,
+          "scan": 17,
+          "date": "1894-11-15",
+          "sexe": "F",
+          "nom": "BOURDELY",
+          "prenoms": "Marie Victoire",
+          "notes": "(Auguste + Judith Bonhomme)"
+        },
+        {
+          "acte": 33,
+          "scan": 18,
+          "date": "1894-11-23",
+          "sexe": "M",
+          "nom": "FRAYSSE",
+          "prenoms": "Emile Joseph Régis",
+          "notes": "(Régis + Rosalie Fraysse)"
+        },
+        {
+          "acte": 34,
+          "scan": 18,
+          "date": "1894-12-04",
+          "sexe": "F",
+          "nom": "LÉVÊQUE",
+          "prenoms": "Marie Joséphine",
+          "notes": "(Joseph + Marie Vinson)"
+        },
+        {
+          "acte": 35,
+          "scan": 19,
+          "date": "1894-12-08",
+          "sexe": "M",
+          "nom": "FRAYSSE",
+          "prenoms": "Marius Joseph",
+          "notes": "(Célestin + Fannie Peyronnet)"
+        },
+        {
+          "acte": 36,
+          "scan": 19,
+          "date": "1894-12-26",
+          "sexe": "F",
+          "nom": "VINSON",
+          "prenoms": "Marie Adelle",
+          "notes": "(Régis Pierre + Louise Héloïse Cotat)"
+        }
+      ]
+    },
+    {
+      "annee": 1895,
+      "complet": false,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta7ca56ebdc4b124b4/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-28",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1895-01-04",
+          "sexe": "M",
+          "nom": "VIGOUROUX",
+          "prenoms": "Henri Hippolyte",
+          "notes": "(Pierre Louis + Marie Rosalie Arnaud)"
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1895-01-07",
+          "sexe": "F",
+          "nom": "VINSON",
+          "prenoms": "Marie Judith",
+          "notes": "(Régis Marius + Anaïs Imbert)"
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1895-01-15",
+          "sexe": "F",
+          "nom": "CHARRE",
+          "prenoms": "Marie Louise",
+          "notes": "(Martin + Justine Faure)"
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1895-01-22",
+          "sexe": "F",
+          "nom": "ALEXIS",
+          "prenoms": "Marie Julie",
+          "notes": "(Pierre + Marie Cotat)"
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1895-01-26",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Marie Louise",
+          "notes": "(Emile + Clémentine Sudiquier)"
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1895-01-25",
+          "sexe": "M",
+          "nom": "CHABAL",
+          "prenoms": "Casimir Marius Henri",
+          "notes": "(Henri + Victorine Charre)"
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1895-02-01",
+          "sexe": "M",
+          "nom": "CHARRE",
+          "prenoms": "Astorie Régis",
+          "notes": "(Joseph Marie + Eugénie Eyraud)"
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1895-02-02",
+          "sexe": "F",
+          "nom": "SOUCHE",
+          "prenoms": "Victorine Maria",
+          "notes": "(Régis + Virginie Ranchon)"
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1895-03-28",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Joséphine Maria",
+          "notes": "(Henri + Marie Vigouroux)"
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1895-04-03",
+          "sexe": "M",
+          "nom": "BÉAL",
+          "prenoms": "Henri Louis",
+          "notes": "(Louis + Victoire Vinson)"
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1895-04-12",
+          "sexe": "F",
+          "nom": "MARION",
+          "prenoms": "Marie Victorine",
+          "notes": "(Henri + Marie Boyer)"
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1895-04-13",
+          "sexe": "F",
+          "nom": "MARION",
+          "prenoms": "Marie Victorine",
+          "notes": "(Louis + Agathe Bonhomme)"
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1895-04-16",
+          "sexe": "F",
+          "nom": "PETIT",
+          "prenoms": "Irma Célina",
+          "notes": "(Auguste + Anastasie Blanchard)"
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1895-04-22",
+          "sexe": "F",
+          "nom": "FOURNET",
+          "prenoms": "Marie Louise Laurentine",
+          "notes": "(Henri Ferdinand + Louise Nivolon)"
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1895-04-23",
+          "sexe": "F",
+          "nom": "RATELLE",
+          "prenoms": "Marie Julie",
+          "notes": "(Paul + Agathe Cotat)"
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1895-04-24",
+          "sexe": "F",
+          "nom": "CHABAL",
+          "prenoms": "Marie Costance",
+          "notes": "(Julien + Judith Chanéac)"
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1895-04-26",
+          "sexe": "M",
+          "nom": "BESSON",
+          "prenoms": "Gustave Cyprien",
+          "notes": "(Fortuné + Joséphine Dabrigeon)"
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1895-04-28",
+          "sexe": "F",
+          "nom": "NOYER",
+          "prenoms": "Louise Marie",
+          "notes": "(Régis + Victoire Maza)"
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1895-05-08",
+          "sexe": "M",
+          "nom": "FRAYSSE",
+          "prenoms": "Adrien Jérémie",
+          "notes": "(Henri + Louise Breysse)"
+        },
+        {
+          "acte": 20,
+          "scan": 11,
+          "date": "1895-05-29",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Emile Augustin",
+          "notes": "(Célestin + Rosalie Ranc)"
+        },
+        {
+          "acte": 21,
+          "scan": 12,
+          "date": "1895-06-05",
+          "sexe": "F",
+          "nom": "BOURDELY",
+          "prenoms": "Augusta Maria",
+          "notes": "(Joseph + Virginie Courtial)"
+        },
+        {
+          "acte": 22,
+          "scan": 12,
+          "date": "1895-06-05",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Augusta Madeleine",
+          "notes": "(Marius + Marie Cros)"
+        },
+        {
+          "acte": 23,
+          "scan": 13,
+          "date": "1895-06-23",
+          "sexe": "F",
+          "nom": "COURTIAL",
+          "prenoms": "Victorine",
+          "notes": "(Benjamin + Victorine Soulier)"
+        },
+        {
+          "acte": 24,
+          "scan": 13,
+          "date": "1895-07-22",
+          "sexe": "F",
+          "nom": "BONHOMME",
+          "prenoms": "Judith Victoria",
+          "notes": "(Martin + Judith Nury)"
+        },
+        {
+          "acte": 25,
+          "scan": 14,
+          "date": "1895-07-30",
+          "sexe": "M",
+          "nom": "RAVAUD",
+          "prenoms": "Louis Frédéric",
+          "notes": "(Cyprien + Judith Dabrigeon)"
+        },
+        {
+          "acte": 26,
+          "scan": 14,
+          "date": "1895-08-08",
+          "sexe": "M",
+          "nom": "BLANCHARD",
+          "prenoms": "Marius Elie",
+          "notes": "(Valentin + Judith Riffard)"
+        },
+        {
+          "acte": 27,
+          "scan": 15,
+          "date": "1895-08-19",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Gabriel Henri",
+          "notes": "(Jean Antoine Louis + Victorine Hortense Dabrigeon)"
+        },
+        {
+          "acte": 28,
+          "scan": 15,
+          "date": "1895-08-21",
+          "sexe": "M",
+          "nom": "ARNAUD",
+          "prenoms": "Jean François Régis",
+          "notes": "(Jean François Régis dit Louis + Victorine Bayle)"
+        },
+        {
+          "acte": 29,
+          "scan": 16,
+          "date": "1895-08-22",
+          "sexe": "F",
+          "nom": "MARTIN",
+          "prenoms": "Marie",
+          "notes": "(Louis + Marie Volle)"
+        },
+        {
+          "acte": 30,
+          "scan": 16,
+          "date": "1895-09-02",
+          "sexe": "F",
+          "nom": "BÉAL",
+          "prenoms": "Marie Eugénie",
+          "notes": "(Jean François Régis + Marie Sophie Vialle)"
+        },
+        {
+          "acte": 31,
+          "scan": 17,
+          "date": "1895-09-26",
+          "sexe": "F",
+          "nom": "BONHOMME",
+          "prenoms": "Marie Léontine",
+          "notes": "(Auguste + Léontine Issartel)"
+        },
+        {
+          "acte": 32,
+          "scan": 17,
+          "date": "1895-09-28",
+          "sexe": "M",
+          "nom": "VINSON",
+          "prenoms": "Casimir Régis",
+          "notes": "(Casimir + Marie Arnaud)"
+        },
+        {
+          "acte": 33,
+          "scan": 18,
+          "date": "1895-10-05",
+          "sexe": "M",
+          "nom": "FRAYSSE",
+          "prenoms": "Louis Joseph",
+          "notes": "(Joseph + Elisa Chanéac)"
+        },
+        {
+          "acte": 34,
+          "scan": 18,
+          "date": "1895-10-16",
+          "sexe": "F",
+          "nom": "VINSON",
+          "prenoms": "Mélanie Emilie",
+          "notes": "(Régis + Mélanie Chareyre)"
+        },
+        {
+          "acte": 35,
+          "scan": 19,
+          "date": "1895-12-04",
+          "sexe": "M",
+          "nom": "BESSON",
+          "prenoms": "Joseph Adrien",
+          "notes": "(Adrien + Justine Dallard)"
+        }
+      ]
+    },
+    {
+      "annee": 1896,
+      "complet": false,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta9ab0888a2df7aad7/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-28",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1896-01-23",
+          "sexe": "M",
+          "nom": "MICHEL",
+          "prenoms": "Henri Jérémie",
+          "notes": "(Régis + Rosalie Chanéac)"
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1896-01-27",
+          "sexe": "F",
+          "nom": "BOURDELY",
+          "prenoms": "Augusta Louise",
+          "notes": "(Auguste + Judith Bonhomme)"
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1896-02-09",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Joseph Louis",
+          "notes": "(Joseph + Virginie Haond)"
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1896-02-14",
+          "sexe": "F",
+          "nom": "ARNAUD",
+          "prenoms": "Judith Louise",
+          "notes": "(Auguste + Rosalie Chanut)"
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1896-02-18",
+          "sexe": "F",
+          "nom": "NOYER",
+          "prenoms": "Fannie Marie Louise",
+          "notes": "(Rémy + Eugénie Dabrigeon)"
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1896-02-19",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Marie Fannie",
+          "notes": "(Régis + Judith Riffard)"
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1896-02-19",
+          "sexe": "M",
+          "nom": "PEYRONNET",
+          "prenoms": "Joseph Victorin Marius",
+          "notes": "(Louis + Sophie Dallard)"
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1896-02-24",
+          "sexe": "M",
+          "nom": "HAOND",
+          "prenoms": "Régis Gaston",
+          "notes": "(Jacques + Marie Degrand)"
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1896-02-24",
+          "sexe": "F",
+          "nom": "DABRIGEON",
+          "prenoms": "Emilie Louise",
+          "notes": "(Marius + Sophie Vigouroux)"
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1896-03-01",
+          "sexe": "F",
+          "nom": "VINSON",
+          "prenoms": "Marie Louise Judith",
+          "notes": "(Henri + Marie Vigne)"
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1896-03-05",
+          "sexe": "F",
+          "nom": "MARTIN",
+          "prenoms": "Marie Eugénie",
+          "notes": "(Baptiste + Eugénie Breysse) Jumelle"
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1896-03-05",
+          "sexe": "M",
+          "nom": "MARTIN",
+          "prenoms": "Victor Lazare",
+          "notes": "(Baptiste + Eugénie Breysse) Jumeau"
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1896-03-09",
+          "sexe": "F",
+          "nom": "ALEXIS",
+          "prenoms": "Judith Marie",
+          "notes": "(Julien + Sophie Ranc)"
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1896-03-10",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Marie",
+          "notes": "(Pierre + Félicité Fraysse)"
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1896-03-13",
+          "sexe": "F",
+          "nom": "BRIOUDE",
+          "prenoms": "Emilie Louise",
+          "notes": "(Pierre + Fanny Dexpert) Jumelle"
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1896-03-13",
+          "sexe": "M",
+          "nom": "BRIOUDE",
+          "prenoms": "Henri Joseph Pierre",
+          "notes": "(Pierre + Fanny Dexpert) Jumeau"
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1896-03-14",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Marie Louise",
+          "notes": "(Régis + Victorine Bertrand)"
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1896-03-15",
+          "sexe": "F",
+          "nom": "BOURDELY",
+          "prenoms": "Marie Judith",
+          "notes": "(Régis + Judith Vinson)"
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1896-03-18",
+          "sexe": "F",
+          "nom": "PETIT",
+          "prenoms": "Irma Célina",
+          "notes": "(Auguste + Anastasie Blanchard)"
+        },
+        {
+          "acte": 20,
+          "scan": 11,
+          "date": "1896-03-18",
+          "sexe": "F",
+          "nom": "VIGOUROUX",
+          "prenoms": "Judith Maria",
+          "notes": "(Régis + Judith Arnaud)"
+        },
+        {
+          "acte": 21,
+          "scan": 12,
+          "date": "1896-03-19",
+          "sexe": "F",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Marie Joséphine Philomaine",
+          "notes": "(Henri + Marie Boissy)"
+        },
+        {
+          "acte": 22,
+          "scan": 12,
+          "date": "1896-03-20",
+          "sexe": "M",
+          "nom": "VIGNE",
+          "prenoms": "Joseph Henri",
+          "notes": "(Henri + Félicité Curinier)"
+        },
+        {
+          "acte": 23,
+          "scan": 13,
+          "date": "1896-03-26",
+          "sexe": "M",
+          "nom": "CRESPY",
+          "prenoms": "Marius Joseph",
+          "notes": "(Louis + Judith Rion)"
+        },
+        {
+          "acte": 24,
+          "scan": 13,
+          "date": "1896-05-07",
+          "sexe": "F",
+          "nom": "NOYER",
+          "prenoms": "Marie Louise Anastasie",
+          "notes": "(Martin Valentin + Séraphie Dallard)"
+        },
+        {
+          "acte": 25,
+          "scan": 14,
+          "date": "1896-06-03",
+          "sexe": "F",
+          "nom": "NOYER",
+          "prenoms": "Marie Louise",
+          "notes": "(Régis + Victoire Maza)"
+        },
+        {
+          "acte": 26,
+          "scan": 14,
+          "date": "1896-07-03",
+          "sexe": "M",
+          "nom": "FAURE",
+          "prenoms": "Astorie Clovis",
+          "notes": "(Alexis + Judith Chabal)"
+        },
+        {
+          "acte": 27,
+          "scan": 15,
+          "date": "1896-07-15",
+          "sexe": "M",
+          "nom": "BLANCHARD",
+          "prenoms": "Jean Baptiste Séraphin",
+          "notes": "(Séraphin + Marie Teyssier)"
+        },
+        {
+          "acte": 28,
+          "scan": 15,
+          "date": "1896-07-22",
+          "sexe": "M",
+          "nom": "CURINIER",
+          "prenoms": "Joseph Camille",
+          "notes": "(Régis + Anaïs Chabal)"
+        },
+        {
+          "acte": 29,
+          "scan": 16,
+          "date": "1896-07-22",
+          "sexe": "M",
+          "nom": "FAURE",
+          "prenoms": "Marius Prosper",
+          "notes": "(Louis + Judith Faure)"
+        },
+        {
+          "acte": 30,
+          "scan": 16,
+          "date": "1896-08-15",
+          "sexe": "M",
+          "nom": "FARGIER",
+          "prenoms": "Régis",
+          "notes": "(Régis + Rosalie Soyère)"
+        },
+        {
+          "acte": 31,
+          "scan": 17,
+          "date": "1896-08-25",
+          "sexe": "M",
+          "nom": "BOURDELY",
+          "prenoms": "Régis Hilarion",
+          "notes": "(Régis + Virginie Chanéac)"
+        },
+        {
+          "acte": 32,
+          "scan": 17,
+          "date": "1896-08-25",
+          "sexe": "F",
+          "nom": "VINSON",
+          "prenoms": "Marie Léonie",
+          "notes": "(Pierre + Léonie Vigne)"
+        },
+        {
+          "acte": 33,
+          "scan": 18,
+          "date": "1896-08-26",
+          "sexe": "F",
+          "nom": "VOLLE",
+          "prenoms": "Marie Ernestine",
+          "notes": "(Augustin + Marie Bayle)"
+        },
+        {
+          "acte": 34,
+          "scan": 18,
+          "date": "1896-08-29",
+          "sexe": "M",
+          "nom": "ROUX",
+          "prenoms": "Séraphin Julien Léon",
+          "notes": "(Julien + Sophie Teyssier)"
+        },
+        {
+          "acte": 35,
+          "scan": 19,
+          "date": "1896-09-14",
+          "sexe": "F",
+          "nom": "CHABAL",
+          "prenoms": "Marie Léontine Victorine",
+          "notes": "(Henri + Victorine Charre)"
+        },
+        {
+          "acte": 36,
+          "scan": 19,
+          "date": "1896-09-17",
+          "sexe": "M",
+          "nom": "FAURE",
+          "prenoms": "Marius Henri Louis",
+          "notes": "(Marius + Marie Cros)"
+        },
+        {
+          "acte": 37,
+          "scan": 20,
+          "date": "1896-10-11",
+          "sexe": "F",
+          "nom": "IMBERT",
+          "prenoms": "Sophie Marie Louise",
+          "notes": "(Henri + Anaïs Nury)"
+        },
+        {
+          "acte": 38,
+          "scan": 20,
+          "date": "1896-10-19",
+          "sexe": "M",
+          "nom": "SOUCHE",
+          "prenoms": "Emile Henri",
+          "notes": "(Henri Régis + Virginie Ranchon)"
+        },
+        {
+          "acte": 39,
+          "scan": 21,
+          "date": "1896-11-04",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Régis Joseph",
+          "notes": "(Henri + Marie Vigouroux)"
+        },
+        {
+          "acte": 40,
+          "scan": 21,
+          "date": "1896-11-09",
+          "sexe": "F",
+          "nom": "BESSON",
+          "prenoms": "Marie Justine",
+          "notes": "(Adrien + Justine Dallard)"
+        },
+        {
+          "acte": 41,
+          "scan": 22,
+          "date": "1896-11-26",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Adrien Henri",
+          "notes": "(Adrien + Rosalie Chanéac)"
+        },
+        {
+          "acte": 42,
+          "scan": 22,
+          "date": "1896-12-25",
+          "sexe": "F",
+          "nom": "ARNAUD",
+          "prenoms": "Marie Louise",
+          "notes": "(Régis + Louise Laffont)"
+        }
+      ]
+    },
+    {
+      "annee": 1897,
+      "complet": false,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta3f7de10b7b92cab1/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-28",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1897-01-03",
+          "sexe": "F",
+          "nom": "DESCOURS",
+          "prenoms": "Marie Louise",
+          "notes": "(Régis + Agathe Aulagnier)"
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1897-01-19",
+          "sexe": "F",
+          "nom": "BLANCHARD",
+          "prenoms": "Marie Emilie Victorine",
+          "notes": "(Séraphin + Félicité Foriel)"
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1897-01-26",
+          "sexe": "M",
+          "nom": "CHABAL",
+          "prenoms": "Régis Pierre Augustin",
+          "notes": "(Régis + Sophie Vialle)"
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1897-01-26",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Prosper Henri",
+          "notes": "(Henri + Marie Nury)"
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1897-01-26",
+          "sexe": "M",
+          "nom": "VINSON",
+          "prenoms": "Jean Marius",
+          "notes": "(Régis + Judith Chanéac)"
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1897-02-01",
+          "sexe": "F",
+          "nom": "RATELLE",
+          "prenoms": "Joséphine Marie Agathe",
+          "notes": "(Paul + Agathe Cotta)"
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1897-02-15",
+          "sexe": "M",
+          "nom": "DIDIER",
+          "prenoms": "Julien Ludovic",
+          "notes": "(Ludovic + Judith Roux)"
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1897-02-15",
+          "sexe": "M",
+          "nom": "CHABAL",
+          "prenoms": "Louis Marius Jérémie",
+          "notes": "(Julien + Judith Chanéac)"
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1897-02-18",
+          "sexe": "F",
+          "nom": "FRAYSSE",
+          "prenoms": "Marie Fanny Louise",
+          "notes": "(Célestin + Fanny Peyronnet)"
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1897-02-18",
+          "sexe": "M",
+          "nom": "RIFFARD",
+          "prenoms": "Pierre Henri Elie",
+          "notes": "(Pierre + Marie Léonie Vigne)"
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1897-03-05",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Pierre Henri",
+          "notes": "(Pierre + Rosalie Courty)"
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1897-03-22",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Augusta Fanny",
+          "notes": "(Régis + Eugénie Lévêque)"
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1897-03-22",
+          "sexe": "M",
+          "nom": "ALEXIS",
+          "prenoms": "Pierre Joseph Marius",
+          "notes": "(Pierre + Marie Cotta)"
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1897-03-23",
+          "sexe": "F",
+          "nom": "ARNAUD",
+          "prenoms": "Marie Anaïs Iza",
+          "notes": "(Louis + Victorine Bayle)"
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1897-04-13",
+          "sexe": "M",
+          "nom": "VILLE",
+          "prenoms": "Henri Jérémie",
+          "notes": "(X + Adelle Victorine Ville)"
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1897-05-17",
+          "sexe": "F",
+          "nom": "SOULIER",
+          "prenoms": "Marie Augusta",
+          "notes": "(Jean Louis Henri + Rosalie Eymard)"
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1897-05-26",
+          "sexe": "M",
+          "nom": "MICHEL",
+          "prenoms": "Adrien Emile",
+          "notes": "(Régis + Rosalie Chanéac)"
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1897-06-04",
+          "sexe": "F",
+          "nom": "NOYER",
+          "prenoms": "Marie Adelle",
+          "notes": "(Rémy + Eugénie Dabrigeon)"
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1897-06-14",
+          "sexe": "F",
+          "nom": "BÉAL",
+          "prenoms": "Marie",
+          "notes": "(Régis + Marie Sophie Vialle)"
+        },
+        {
+          "acte": 20,
+          "scan": 11,
+          "date": "1897-06-20",
+          "sexe": "F",
+          "nom": "MARION",
+          "prenoms": "Judith Joséphine",
+          "notes": "(Henri + Marie Boyer)"
+        },
+        {
+          "acte": 21,
+          "scan": 12,
+          "date": "1897-07-12",
+          "sexe": "M",
+          "nom": "MARION",
+          "prenoms": "Paul Pierre Vincent",
+          "notes": "(Louis + Agathe Bonhomme)"
+        },
+        {
+          "acte": 22,
+          "scan": 12,
+          "date": "1897-07-13",
+          "sexe": "M",
+          "nom": "BONHOMME",
+          "prenoms": "Henri Louis Joseph",
+          "notes": "(Henri + Marie Bonnaud)"
+        },
+        {
+          "acte": 23,
+          "scan": 13,
+          "date": "1897-08-15",
+          "sexe": "M",
+          "nom": "CHANUT",
+          "prenoms": "Régis Emile Henri",
+          "notes": "(Régis + Justine Eymard)"
+        },
+        {
+          "acte": 24,
+          "scan": 13,
+          "date": "1897-08-15",
+          "sexe": "M",
+          "nom": "BLANCHARD",
+          "prenoms": "Jean Adrien",
+          "notes": "(Séraphin + Marie Teyssier)"
+        },
+        {
+          "acte": 25,
+          "scan": 14,
+          "date": "1897-08-19",
+          "sexe": "F",
+          "nom": "BONHOMME",
+          "prenoms": "Rosalie Julie",
+          "notes": "(Auguste + Léontine Issartel)"
+        },
+        {
+          "acte": 26,
+          "scan": 14,
+          "date": "1897-08-22",
+          "sexe": "M",
+          "nom": "MARION",
+          "prenoms": "Henri David",
+          "notes": "(Jean Pierre + Marie Charre)"
+        },
+        {
+          "acte": 27,
+          "scan": 15,
+          "date": "1897-08-23",
+          "sexe": "F",
+          "nom": "FRAYSSE",
+          "prenoms": "Marie Eugénie Fannie",
+          "notes": "(Régis + Rosalie Fraysse)"
+        },
+        {
+          "acte": 28,
+          "scan": 15,
+          "date": "1897-08-23",
+          "sexe": "F",
+          "nom": "BOURDELY",
+          "prenoms": "Fanny Louise",
+          "notes": "(Auguste + Judith Bonhomme)"
+        },
+        {
+          "acte": 29,
+          "scan": 16,
+          "date": "1897-09-09",
+          "sexe": "F",
+          "nom": "RAVAUD",
+          "prenoms": "Marie Adelle",
+          "notes": "(Cyprien + Judith Dabrigeon)"
+        },
+        {
+          "acte": 30,
+          "scan": 16,
+          "date": "1897-09-23",
+          "sexe": "F",
+          "nom": "BESSON",
+          "prenoms": "Emilie Marie Joséphine",
+          "notes": "(Fortuné + Joséphine Dabrigeon)"
+        },
+        {
+          "acte": 31,
+          "scan": 17,
+          "date": "1897-09-26",
+          "sexe": "M",
+          "nom": "ROUX",
+          "prenoms": "Jean Baptiste Daniel",
+          "notes": "(Julien + Sophie Teyssier)"
+        },
+        {
+          "acte": 32,
+          "scan": 17,
+          "date": "1897-09-29",
+          "sexe": "M",
+          "nom": "COURTIAL",
+          "prenoms": "Joseph Marius",
+          "notes": "(Louis Benjamin + Victorine Teissier)"
+        },
+        {
+          "acte": 33,
+          "scan": 18,
+          "date": "1897-10-20",
+          "sexe": "F",
+          "nom": "HAOND",
+          "prenoms": "Marie",
+          "notes": "(Jacques + Marie Degrand)"
+        },
+        {
+          "acte": 34,
+          "scan": 18,
+          "date": "1897-10-28",
+          "sexe": "M",
+          "nom": "FARGIER",
+          "prenoms": "Louis Cyprien Régis",
+          "notes": "(Régis + Rosalie Soyère)"
+        },
+        {
+          "acte": 35,
+          "scan": 19,
+          "date": "1897-11-02",
+          "sexe": "M",
+          "nom": "CHANUT",
+          "prenoms": "Gabriel Jérémie",
+          "notes": "(Julien Louis + Séraphie Courtial)"
+        },
+        {
+          "acte": 36,
+          "scan": 19,
+          "date": "1897-11-03",
+          "sexe": "F",
+          "nom": "FRAYSSE",
+          "prenoms": "Marie Agathe",
+          "notes": "(Joseph + Elisa Chanéac)"
+        },
+        {
+          "acte": 37,
+          "scan": 20,
+          "date": "1897-11-08",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Jeanne Marie",
+          "notes": "(Pierre + Marie Sophie Chaussinand)"
+        },
+        {
+          "acte": 38,
+          "scan": 20,
+          "date": "1897-11-26",
+          "sexe": "M",
+          "nom": "VIGOUROUX",
+          "prenoms": "Régis",
+          "notes": "(Régis + Judith Arnaud)"
+        },
+        {
+          "acte": 39,
+          "scan": 21,
+          "date": "1897-12-02",
+          "sexe": "M",
+          "nom": "VILLE",
+          "prenoms": "Eugène Joseph",
+          "notes": "(Eugène + Victoire Cotta)"
+        },
+        {
+          "acte": 40,
+          "scan": 21,
+          "date": "1897-12-09",
+          "sexe": "M",
+          "nom": "FAURE",
+          "prenoms": "Marius Claude",
+          "notes": "(Marius + Marie Cros)"
+        },
+        {
+          "acte": 41,
+          "scan": 22,
+          "date": "1897-12-14",
+          "sexe": "M",
+          "nom": "CHATIN",
+          "prenoms": "Louis Régis Henri",
+          "notes": "(Louis + Sophie Vialle)"
+        },
+        {
+          "acte": 42,
+          "scan": 22,
+          "date": "1897-12-15",
+          "sexe": "M",
+          "nom": "BONNAUD",
+          "prenoms": "Régis Joseph",
+          "notes": "(Louis + Judith Eymard)"
+        },
+        {
+          "acte": 43,
+          "scan": 23,
+          "date": "1897-12-17",
+          "sexe": "F",
+          "nom": "RIFFARD",
+          "prenoms": "Célina Alixie",
+          "notes": "(Pierre + Marie Dallard)"
+        },
+        {
+          "acte": 44,
+          "scan": 23,
+          "date": "1897-12-18",
+          "sexe": "M",
+          "nom": "CHANÉAC",
+          "prenoms": "Prosper Auguste",
+          "notes": "(Auguste + Sophie Chareyre)"
+        },
+        {
+          "acte": 45,
+          "scan": 24,
+          "date": "1897-12-19",
+          "sexe": "F",
+          "nom": "VINSON",
+          "prenoms": "Marie Mélanie",
+          "notes": "(Régis Pierre + Mélanie Chareyre)"
+        },
+        {
+          "acte": 46,
+          "scan": 24,
+          "date": "1897-12-21",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Jeanne Victoria",
+          "notes": "(Célestin + Rosalie Ranc)"
+        },
+        {
+          "acte": 47,
+          "scan": 25,
+          "date": "1897-12-27",
+          "sexe": "M",
+          "nom": "FAURE",
+          "prenoms": "Célin Louis Marie",
+          "notes": "(Régis + Judith Riffard)"
+        },
+        {
+          "acte": 48,
+          "scan": 25,
+          "date": "1897-12-28",
+          "sexe": "F",
+          "nom": "VIGOUROUX",
+          "prenoms": "Marie",
+          "notes": "(Louis Régis Pierre + Marie Arnaud)"
+        },
+        {
+          "acte": 49,
+          "scan": 26,
+          "date": "1897-12-29",
+          "sexe": "F",
+          "nom": "DABRIGEON",
+          "prenoms": "Marie Louise",
+          "notes": "(Marius + Sophie Vigouroux)"
+        }
+      ]
+    },
+    {
+      "annee": 1898,
+      "complet": false,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta5379625b91cdafcb/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-28",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1898-01-03",
+          "sexe": "M",
+          "nom": "VIGNE",
+          "prenoms": "Noël Joseph",
+          "notes": "(Joseph + Victorine Teyssier)"
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1898-01-24",
+          "sexe": "M",
+          "nom": "IMBERT",
+          "prenoms": "Henri Daniel",
+          "notes": "(Régis + Constance Courtial)"
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1898-01-26",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Marius Henri",
+          "notes": "(Adrien + Marie Chanéac)"
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1898-01-28",
+          "sexe": "F",
+          "nom": "VIGNE",
+          "prenoms": "Louise Victorine",
+          "notes": "(Henri + Rosalie Curinier)"
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1898-02-12",
+          "sexe": "F",
+          "nom": "ARNAUD",
+          "prenoms": "Marie Louise",
+          "notes": "(Régis + Louise Laffont)"
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1898-02-12",
+          "sexe": "F",
+          "nom": "ALEXIS",
+          "prenoms": "Marie Rose Angèle",
+          "notes": "(Jacques Julien + Sophie Ranc)"
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1898-02-19",
+          "sexe": "M",
+          "nom": "ARNAUD",
+          "prenoms": "Firmin Louis",
+          "notes": "(Louis + Victorine Bayle)"
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1898-02-22",
+          "sexe": "M",
+          "nom": "CHARRE",
+          "prenoms": "Jules Eugène Antonin",
+          "notes": "(Ferdinand + Marie Dallard)"
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1898-03-08",
+          "sexe": "F",
+          "nom": "MATHON",
+          "prenoms": "Marie Justine",
+          "notes": "(Jourdain + Félicité Maza)"
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1898-03-14",
+          "sexe": "M",
+          "nom": "BOURDELY",
+          "prenoms": "Adrien Joseph Régis",
+          "notes": "(Augustin + Léontine Charre)"
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1898-03-14",
+          "sexe": "M",
+          "nom": "MATHON",
+          "prenoms": "Auguste Célestin",
+          "notes": "(Auguste + Victoire Chareyre)"
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1898-03-15",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Marie Louise",
+          "notes": "(Henri + Marie Vigouroux)"
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1898-03-29",
+          "sexe": "M",
+          "nom": "RATELLE",
+          "prenoms": "Daniel Sauveur",
+          "notes": "(Paul + Agathe Cotat)"
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1898-03-31",
+          "sexe": "F",
+          "nom": "BOURDELY",
+          "prenoms": "Eugénie Marie",
+          "notes": "(Régis + Eugénie Chanéac)"
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1898-04-07",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Henri Marius Benoît",
+          "notes": "(Henri + Marie Boissy)"
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1898-04-11",
+          "sexe": "F",
+          "nom": "VIGNE",
+          "prenoms": "Marie Judith Philomaine",
+          "notes": "(Régis + Judith Chaussinand)"
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1898-05-06",
+          "sexe": "M",
+          "nom": "VINSON",
+          "prenoms": "Marius Jérémie",
+          "notes": "(Louis + Marie Chabal)"
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1898-05-19",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Marie Louise",
+          "notes": "(Henri + Marie Chanéac)"
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1898-05-19",
+          "sexe": "F",
+          "nom": "BLANCHARD",
+          "prenoms": "Louise Maria",
+          "notes": "(Valentin + Judith Riffard)"
+        },
+        {
+          "acte": 20,
+          "scan": 11,
+          "date": "1898-06-01",
+          "sexe": "F",
+          "nom": "VINSON",
+          "prenoms": "Fannie Victoria",
+          "notes": "(Joseph Henri + Marie Vigne)"
+        },
+        {
+          "acte": 21,
+          "scan": 12,
+          "date": "1898-06-08",
+          "sexe": "M",
+          "nom": "BLANCHARD",
+          "prenoms": "Adrien Joseph Henri",
+          "notes": "(Séraphin + Félicité Foriel)"
+        },
+        {
+          "acte": 22,
+          "scan": 12,
+          "date": "1898-06-13",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Marie Louise",
+          "notes": "(Joseph + Virginie Haond) Jumelle ?"
+        },
+        {
+          "acte": 23,
+          "scan": 13,
+          "date": "1898-06-15",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Francine Joséphine",
+          "notes": "(Joseph + Virginie Haond) Jumelle ?"
+        },
+        {
+          "acte": 24,
+          "scan": 13,
+          "date": "1898-07-13",
+          "sexe": "F",
+          "nom": "FRAYSSE",
+          "prenoms": "Marie Eugénie Judith",
+          "notes": "(Pierre + Judith Vigne)"
+        },
+        {
+          "acte": 25,
+          "scan": 14,
+          "date": "1898-07-24",
+          "sexe": "F",
+          "nom": "BOURDELY",
+          "prenoms": "Julia Marie Héloïse",
+          "notes": "(Régis + Judith Vinson)"
+        },
+        {
+          "acte": 26,
+          "scan": 14,
+          "date": "1898-07-27",
+          "sexe": "M",
+          "nom": "VINSON",
+          "prenoms": "Henri Louis",
+          "notes": "(Régis Pierre + Marie Jallat)"
+        },
+        {
+          "acte": 27,
+          "scan": 15,
+          "date": "1898-07-30",
+          "sexe": "M",
+          "nom": "BOURDELY",
+          "prenoms": "Henri Firmin",
+          "notes": "(Henri + Fannie Soulier)"
+        },
+        {
+          "acte": 28,
+          "scan": 15,
+          "date": "1898-08-04",
+          "sexe": "M",
+          "nom": "CURINIER",
+          "prenoms": "Marius Emile Julien",
+          "notes": "(Régis + Anaïs Chabal)"
+        },
+        {
+          "acte": 29,
+          "scan": 16,
+          "date": "1898-08-05",
+          "sexe": "F",
+          "nom": "CHABAL",
+          "prenoms": "Rosalie Marie Victorine",
+          "notes": "(Régis + Rosalie Aulagnier)"
+        },
+        {
+          "acte": 30,
+          "scan": 16,
+          "date": "1898-09-07",
+          "sexe": "M",
+          "nom": "FAURE",
+          "prenoms": "Julien Clovis",
+          "notes": "(Louis + Judith Chabal)"
+        },
+        {
+          "acte": 31,
+          "scan": 17,
+          "date": "1898-09-07",
+          "sexe": "F",
+          "nom": "NURY",
+          "prenoms": "Marie Louise",
+          "notes": "(Joseph + Sophie Laffont)"
+        },
+        {
+          "acte": 32,
+          "scan": 17,
+          "date": "1898-09-08",
+          "sexe": "F",
+          "nom": "MOREL",
+          "prenoms": "Marie Eugénie Emilie",
+          "notes": "(Ferdinand + Marie Chareyre)"
+        },
+        {
+          "acte": 33,
+          "scan": 18,
+          "date": "1898-09-19",
+          "sexe": "F",
+          "nom": "PETIT",
+          "prenoms": "Marie Louise",
+          "notes": "(Baptiste + Rosine Chanéac)"
+        },
+        {
+          "acte": 34,
+          "scan": 18,
+          "date": "1898-09-26",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Marie Rosalie",
+          "notes": "(Augustin + Julie Philibert)"
+        },
+        {
+          "acte": 35,
+          "scan": 19,
+          "date": "1898-11-07",
+          "sexe": "F",
+          "nom": "MARTIN",
+          "prenoms": "Costance Irma",
+          "notes": "(Louis + Marie Volle)"
+        },
+        {
+          "acte": 36,
+          "scan": 19,
+          "date": "1898-11-17",
+          "sexe": "M",
+          "nom": "MARTIN",
+          "prenoms": "Victor Régis",
+          "notes": "(Baptiste + Eugénie Fraysse)"
+        },
+        {
+          "acte": 37,
+          "scan": 20,
+          "date": "1898-11-27",
+          "sexe": "F",
+          "nom": "NOYER",
+          "prenoms": "Eugénie Célestine",
+          "notes": "(Rémy + Eugénie Dabrigeon)"
+        },
+        {
+          "acte": 38,
+          "scan": 20,
+          "date": "1898-11-28",
+          "sexe": "M",
+          "nom": "FAURE",
+          "prenoms": "Emile Joseph Gatien",
+          "notes": "(Louis + Judith Faure)"
+        },
+        {
+          "acte": 39,
+          "scan": 21,
+          "date": "1898-11-28",
+          "sexe": "F",
+          "nom": "VINSON",
+          "prenoms": "Marie Louise",
+          "notes": "(Jean François Régis + Victoire Noyer)"
+        },
+        {
+          "acte": 40,
+          "scan": 21,
+          "date": "1898-12-08",
+          "sexe": "M",
+          "nom": "MARIGUEN",
+          "prenoms": "Rémy Gustave",
+          "notes": "(Henry + Victorine Eyraud)"
+        },
+        {
+          "acte": 41,
+          "scan": 22,
+          "date": "1898-12-20",
+          "sexe": "M",
+          "nom": "FRAYSSE",
+          "prenoms": "Henri Pierre Noël",
+          "notes": "(Régis + Rosalie Fraysse)"
+        }
+      ]
+    },
+    {
+      "annee": 1899,
+      "complet": false,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta972708042bf15c6b/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-28",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1899-01-08",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Emile Henri",
+          "notes": "(Emile + Clémentine Sudiquier)"
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1899-01-10",
+          "sexe": "F",
+          "nom": "HAOND",
+          "prenoms": "Emilie Victoria",
+          "notes": "(Jacques + Marie Degrand)"
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1899-01-20",
+          "sexe": "F",
+          "nom": "BLANCHARD",
+          "prenoms": "Emilie Marie Sophie",
+          "notes": "(Séraphin + Marie Teyssier)"
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1899-02-11",
+          "sexe": "M",
+          "nom": "NOYER",
+          "prenoms": "Joseph Louis Henri",
+          "notes": "(Martin Valentin + Marie Joséphine Dallard)"
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1899-03-03",
+          "sexe": "F",
+          "nom": "PEYRONNET",
+          "prenoms": "Irma Eugénie",
+          "notes": "(Célestin + Marie Bourdely)"
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1899-03-16",
+          "sexe": "M",
+          "nom": "BÉAL",
+          "prenoms": "Eugène Gabriel",
+          "notes": "(Jean François Régis + Marie Vialle)"
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1899-03-19",
+          "sexe": "M",
+          "nom": "CLAUZIER",
+          "prenoms": "Marcel Gédéon",
+          "notes": "(Marcel + Judith Vinson)"
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1899-04-04",
+          "sexe": "M",
+          "nom": "BONHOMME",
+          "prenoms": "Martin Henri Louis",
+          "notes": "(Martin + Judith Nury)"
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1899-04-13",
+          "sexe": "F",
+          "nom": "BOURDELY",
+          "prenoms": "Judith Rosalie",
+          "notes": "(Auguste + Judith Bonhomme)"
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1899-04-29",
+          "sexe": "F",
+          "nom": "BONHOMME",
+          "prenoms": "Marie Julie",
+          "notes": "(Auguste + Marie Eugénie Issartel)"
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1899-05-13",
+          "sexe": "F",
+          "nom": "VINSON",
+          "prenoms": "Marie Eugénie Louise",
+          "notes": "(Régis + Judith Chanéac)"
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1899-05-14",
+          "sexe": "M",
+          "nom": "PETIT",
+          "prenoms": "Daniel",
+          "notes": "(Auguste + Anastasie Blanchard)"
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1899-05-24",
+          "sexe": "M",
+          "nom": "CRESPY",
+          "prenoms": "Louis Joseph",
+          "notes": "(Louis + Judith Arnaud)"
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1899-06-04",
+          "sexe": "F",
+          "nom": "CHABAL",
+          "prenoms": "Clotilde Marie Victorine",
+          "notes": "(Henri + Victorine Charre)"
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1899-06-05",
+          "sexe": "F",
+          "nom": "MARION",
+          "prenoms": "Marie Célia",
+          "notes": "(Rémy + Fannie Besson)"
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1899-06-08",
+          "sexe": "F",
+          "nom": "NOYER",
+          "prenoms": "Emilie Victorine",
+          "notes": "(Régis + Eulalie Victoire Maza)"
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1899-06-09",
+          "sexe": "M",
+          "nom": "VIGOUROUX",
+          "prenoms": "Emile Régis",
+          "notes": "(Louis Pierre + Marie Arnaud)"
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1862-04-13",
+          "sexe": "M",
+          "nom": "PEYRONNET",
+          "prenoms": "Joseph Régis",
+          "notes": "(Joseph + Marie Victoire Bruc) Jugement de légitimation"
+        },
+        {
+          "acte": 19,
+          "scan": 12,
+          "date": "1879-10-19",
+          "sexe": "M",
+          "nom": "VOLLE",
+          "prenoms": "Joseph",
+          "notes": "(Célestin Joseph + Marie Julie Chabal) Jugement de légitimation"
+        },
+        {
+          "acte": 20,
+          "scan": 13,
+          "date": "1899-08-31",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Marie Victorine Joséphine",
+          "notes": "(Henri + Marie Vigouroux)"
+        },
+        {
+          "acte": 21,
+          "scan": 14,
+          "date": "1899-09-02",
+          "sexe": "M",
+          "nom": "FAURE",
+          "prenoms": "Jean Pierre Martin Emile",
+          "notes": "(Jean Pierre Martin + Philomaine Dinjan)"
+        },
+        {
+          "acte": 22,
+          "scan": 14,
+          "date": "1899-09-07",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Henri Jérémie",
+          "notes": "(Laurent + Marie Philomaine Chareyre)"
+        },
+        {
+          "acte": 23,
+          "scan": 15,
+          "date": "1899-09-27",
+          "sexe": "M",
+          "nom": "VINSON",
+          "prenoms": "Adrien Désiré",
+          "notes": "(Régis + Mélanie Chareyre)"
+        },
+        {
+          "acte": 24,
+          "scan": 15,
+          "date": "1899-09-27",
+          "sexe": "F",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Marie Louise",
+          "notes": "(Adrien + Marie Chanéac)"
+        },
+        {
+          "acte": 25,
+          "scan": 16,
+          "date": "1899-09-30",
+          "sexe": "F",
+          "nom": "LÉVÊQUE",
+          "prenoms": "Marie Emilie",
+          "notes": "(Joseph + Marie Victorine Vinson)"
+        },
+        {
+          "acte": 26,
+          "scan": 16,
+          "date": "1899-10-20",
+          "sexe": "M",
+          "nom": "DESCOURS",
+          "prenoms": "Auguste Henri",
+          "notes": "(Régis + Agathe Aulagnier)"
+        },
+        {
+          "acte": 27,
+          "scan": 17,
+          "date": "1899-10-21",
+          "sexe": "F",
+          "nom": "NURY",
+          "prenoms": "Marie Adrienne",
+          "notes": "(Adrien + Emélie Chareyre)"
+        },
+        {
+          "acte": 28,
+          "scan": 17,
+          "date": "1899-10-27",
+          "sexe": "F",
+          "nom": "BOURDELY",
+          "prenoms": "Marie Judith",
+          "notes": "(Joseph + Mélanie Peyronnet)"
+        },
+        {
+          "acte": 29,
+          "scan": 18,
+          "date": "1899-11-07",
+          "sexe": "M",
+          "nom": "CHANUT",
+          "prenoms": "Emile Louis",
+          "notes": "(Régis + Justine Eymard)"
+        },
+        {
+          "acte": 30,
+          "scan": 18,
+          "date": "1899-11-15",
+          "sexe": "M",
+          "nom": "BOURDELY",
+          "prenoms": "Henri Joseph",
+          "notes": "(Henri + Fanny Soulier)"
+        },
+        {
+          "acte": 31,
+          "scan": 19,
+          "date": "1899-11-18",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Marie Louise",
+          "notes": "(Jacques Régis + Eugénie Lévêque)"
+        },
+        {
+          "acte": 32,
+          "scan": 19,
+          "date": "1899-11-27",
+          "sexe": "F",
+          "nom": "FRAYSSE",
+          "prenoms": "Eugénie Marcelline Valérie",
+          "notes": "(Pierre + Judith Vigne)"
+        },
+        {
+          "acte": 33,
+          "scan": 20,
+          "date": "1899-12-22",
+          "sexe": "M",
+          "nom": "RATELLE",
+          "prenoms": "Noël Sauveur Emmanuel",
+          "notes": "(Paul + Agathe Cotta)"
+        },
+        {
+          "acte": 34,
+          "scan": 20,
+          "date": "1899-12-29",
+          "sexe": "F",
+          "nom": "VINSON",
+          "prenoms": "Anaïs Victoria",
+          "notes": "(Henri + Marie Henriette Vigne)"
+        },
+        {
+          "acte": 35,
+          "scan": 21,
+          "date": "1899-12-29",
+          "sexe": "F",
+          "nom": "BESSON",
+          "prenoms": "Victoria Augusta",
+          "notes": "(Fortuné + Joséphine Dabrigeon)"
+        }
+      ]
+    },
+    {
+      "annee": 1900,
+      "complet": false,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta1a34a0aea7256070/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-28",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1900-01-12",
+          "sexe": "M",
+          "nom": "DABRIGEON",
+          "prenoms": "Camille Joseph Marius",
+          "notes": "(Marius + Sophie Vigouroux)"
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1900-01-13",
+          "sexe": "M",
+          "nom": "ALEXIS",
+          "prenoms": "Abel Régis Emile",
+          "notes": "(Pierre + Marie Cotat)"
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1900-01-23",
+          "sexe": "M",
+          "nom": "MARION",
+          "prenoms": "Vincent Gustave Joseph",
+          "notes": "(Louis + Agathe Bonhomme)"
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1900-01-24",
+          "sexe": "F",
+          "nom": "BLANCHARD",
+          "prenoms": "Emilie Victorine",
+          "notes": "(Séraphin + Félicité Foriel)"
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1900-02-05",
+          "sexe": "M",
+          "nom": "BACCONNIER",
+          "prenoms": "Henri Clovis",
+          "notes": "(Jean Claude dit Louis + Marie Haond)"
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1900-02-05",
+          "sexe": "M",
+          "nom": "RIFFARD",
+          "prenoms": "Louis Abel",
+          "notes": "(Pierre + Marie Dallard)"
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1900-02-09",
+          "sexe": "F",
+          "nom": "VIGNE",
+          "prenoms": "Marie Victorine Blandine",
+          "notes": "(Joseph + Victorine Teyssier)"
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1900-02-12",
+          "sexe": "M",
+          "nom": "RAVAUD",
+          "prenoms": "Joseph Louis",
+          "notes": "(Joseph + Anaïs Brioude)"
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1900-02-14",
+          "sexe": "F",
+          "nom": "FRAYSSE",
+          "prenoms": "Julie Marie Victorine",
+          "notes": "(Joseph + Elisa Chanéac)"
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1900-02-15",
+          "sexe": "F",
+          "nom": "CHARRE",
+          "prenoms": "Marie Félicie Rosine",
+          "notes": "(Pierre Martin Casimir + Marie Euphrasie Jallat)"
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1900-03-01",
+          "sexe": "M",
+          "nom": "ARNAUD",
+          "prenoms": "Régis Adrien",
+          "notes": "(Louis + Victorine Bayle)"
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1900-03-11",
+          "sexe": "M",
+          "nom": "IMBERT",
+          "prenoms": "Charles Martin Gabriel",
+          "notes": "(Régis + Constance Courtial)"
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1900-04-09",
+          "sexe": "M",
+          "nom": "ARNAUD",
+          "prenoms": "Régis Joseph",
+          "notes": "(Jean François Régis + Louise Laffont)"
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1900-04-09",
+          "sexe": "F",
+          "nom": "PETIT",
+          "prenoms": "Virginie Adelle",
+          "notes": "(Jean François Régis + Félicité Curinier)"
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1900-04-15",
+          "sexe": "M",
+          "nom": "BLANCHARD",
+          "prenoms": "Adrien Louis Valentin",
+          "notes": "(Valentin + Judith Riffard)"
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1900-05-06",
+          "sexe": "F",
+          "nom": "FRAYSSE",
+          "prenoms": "Judith Maria",
+          "notes": "(Régis + Rosalie Fraysse)"
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1900-05-07",
+          "sexe": "F",
+          "nom": "RAVAUD",
+          "prenoms": "Louise Célestine",
+          "notes": "(Cyprien + Judith Dabrigeon)"
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1900-05-14",
+          "sexe": "F",
+          "nom": "LAFFONT",
+          "prenoms": "Marie Louise",
+          "notes": "(Henri + Judith Arnaud)"
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1900-05-21",
+          "sexe": "F",
+          "nom": "VIGNE",
+          "prenoms": "Eugénie Célestine Augustha",
+          "notes": "(Henri + Rosalie Curinier)"
+        },
+        {
+          "acte": 20,
+          "scan": 11,
+          "date": "1900-06-06",
+          "sexe": "M",
+          "nom": "VIGNE",
+          "prenoms": "Henri Marius",
+          "notes": "(André Elie + Judith Chaussinand)"
+        },
+        {
+          "acte": 21,
+          "scan": 12,
+          "date": "1900-06-16",
+          "sexe": "F",
+          "nom": "CHANÉAC",
+          "prenoms": "Ernestine Maria",
+          "notes": "(Augustin + Sophie Chareyre)"
+        },
+        {
+          "acte": 22,
+          "scan": 12,
+          "date": "1900-07-14",
+          "sexe": "F",
+          "nom": "DIDIER",
+          "prenoms": "Marie Philomaine Judith",
+          "notes": "(Ludovic + Judith Roux)"
+        },
+        {
+          "acte": 23,
+          "scan": 13,
+          "date": "1900-07-19",
+          "sexe": "F",
+          "nom": "BONHOMME",
+          "prenoms": "Marie Anne",
+          "notes": "(Henri Calixte + Marie Bonnaud)"
+        },
+        {
+          "acte": 24,
+          "scan": 13,
+          "date": "1900-08-12",
+          "sexe": "F",
+          "nom": "COTTA",
+          "prenoms": "Costance Joséphine Marie",
+          "notes": "(Régis Joseph + Costance Courtial)"
+        },
+        {
+          "acte": 25,
+          "scan": 14,
+          "date": "1900-08-25",
+          "sexe": "F",
+          "nom": "MARION",
+          "prenoms": "Emilie Léontine",
+          "notes": "(Henri + Marie Boyer)"
+        },
+        {
+          "acte": 26,
+          "scan": 14,
+          "date": "1900-08-26",
+          "sexe": "F",
+          "nom": "NOYER",
+          "prenoms": "Marie Augustha",
+          "notes": "(Henry + Eugénie Dabrigeon)"
+        },
+        {
+          "acte": 27,
+          "scan": 15,
+          "date": "1900-09-18",
+          "sexe": "F",
+          "nom": "BOURDELY",
+          "prenoms": "Louise Judith",
+          "notes": "(Régis + Judith Vinson)"
+        },
+        {
+          "acte": 28,
+          "scan": 15,
+          "date": "1900-09-28",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Louise Henria",
+          "notes": "(Henri + Marie Chanéac)"
+        },
+        {
+          "acte": 29,
+          "scan": 16,
+          "date": "1900-10-25",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Marie Victorine",
+          "notes": "(Célestin + Rosalie Ranc)"
+        },
+        {
+          "acte": 30,
+          "scan": 16,
+          "date": "1900-12-17",
+          "sexe": "F",
+          "nom": "MATHON",
+          "prenoms": "Marie Augustha",
+          "notes": "(Auguste + Victoire Chareyre)"
+        },
+        {
+          "acte": 31,
+          "scan": 17,
+          "date": "1900-12-20",
+          "sexe": "F",
+          "nom": "ROUX",
+          "prenoms": "Marie Emilie",
+          "notes": "(Julien + Sophie Teyssier)"
+        },
+        {
+          "acte": 32,
+          "scan": 17,
+          "date": "1900-12-21",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Noël Séraphin",
+          "notes": "(Adrien + Marie Chanéac)"
+        }
+      ]
+    },
+    {
+      "annee": 1901,
+      "complet": false,
+      "url": "https://archives.ardeche.fr/ark:/39673/vtafd71a38e24bf3ca2/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-28",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1901-01-30",
+          "sexe": "F",
+          "nom": "NURY",
+          "prenoms": "Berthe Emélie",
+          "notes": "(Adrien + Emélie Chareyre)"
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1901-02-05",
+          "sexe": "M",
+          "nom": "CRESPY",
+          "prenoms": "Régis Séraphin",
+          "notes": "(Louis + Judith Arnaud)"
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1901-02-06",
+          "sexe": "M",
+          "nom": "LÉVÊQUE",
+          "prenoms": "Henri Joseph Ferdinand",
+          "notes": "(Joseph + Victorine Vinson)"
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1901-03-02",
+          "sexe": "F",
+          "nom": "RINARD",
+          "prenoms": "Elise Charlotte",
+          "notes": "(Paul Henri + Marie Angèle Berthier)"
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1901-03-15",
+          "sexe": "M",
+          "nom": "PEYRONNET",
+          "prenoms": "Paul Régis",
+          "notes": "(Célestin + Marie Bourdely)"
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1901-03-22",
+          "sexe": "M",
+          "nom": "BÉAL",
+          "prenoms": "Joseph Philippe",
+          "notes": "(Régis + Marie Vialle)"
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1901-03-26",
+          "sexe": "F",
+          "nom": "VINSON",
+          "prenoms": "Joséphine Judith",
+          "notes": "(Régis + Judith Chanéac)"
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1901-04-10",
+          "sexe": "M",
+          "nom": "NOYER",
+          "prenoms": "Emile Louis",
+          "notes": "(Martin + Séraphie Dallard)"
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1901-04-14",
+          "sexe": "F",
+          "nom": "VINSON",
+          "prenoms": "Marie Louise",
+          "notes": "(Régis Pierre + Marie Jallat)"
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1901-04-25",
+          "sexe": "M",
+          "nom": "CHAREYRE",
+          "prenoms": "Régis Casimir Marius",
+          "notes": "(Alphonse Régis + Marie Constance Courtial)"
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1901-04-25",
+          "sexe": "M",
+          "nom": "FAURE",
+          "prenoms": "Joseph Régis",
+          "notes": "(Joseph + Agathe Fraysse)"
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1901-05-04",
+          "sexe": "M",
+          "nom": "CLAUZIER",
+          "prenoms": "Régis Camille",
+          "notes": "(Marcel + Judith Vinson)"
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1901-05-05",
+          "sexe": "M",
+          "nom": "CHANÉAC",
+          "prenoms": "Henri Philippe Casimir",
+          "notes": "(Régis + Reine Marie Moulin)"
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1901-05-17",
+          "sexe": "F",
+          "nom": "BLANCHARD",
+          "prenoms": "Noémie Emilie Marie",
+          "notes": "(Séraphin + Marie Teyssier)"
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1901-05-20",
+          "sexe": "F",
+          "nom": "FRAYSSE",
+          "prenoms": "Marie Louise",
+          "notes": "(Rémi + Victorine Ville)"
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1901-05-31",
+          "sexe": "F",
+          "nom": "FAURE",
+          "prenoms": "Judith Louise",
+          "notes": "(Louis + Judith Faure)"
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1901-06-07",
+          "sexe": "M",
+          "nom": "PETIT",
+          "prenoms": "Emile Jérémie",
+          "notes": "(Régis + Filomène Curinier)"
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1901-06-22",
+          "sexe": "F",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Louise Célie Victoria",
+          "notes": "(Henri + Marie Boissy)"
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1901-06-23",
+          "sexe": "M",
+          "nom": "CHASSON",
+          "prenoms": "Casimir Louis",
+          "notes": "(Louis + Eugénie Chareyre)"
+        },
+        {
+          "acte": 20,
+          "scan": 11,
+          "date": "1901-06-25",
+          "sexe": "M",
+          "nom": "BOURDELY",
+          "prenoms": "Ferdinand Auguste",
+          "notes": "(Célestin + Anastasie Riffard)"
+        },
+        {
+          "acte": 21,
+          "scan": 12,
+          "date": "1901-07-10",
+          "sexe": "F",
+          "nom": "CURINIER",
+          "prenoms": "Maria Eugénie",
+          "notes": "(Régis + Anaïs Chabal)"
+        },
+        {
+          "acte": 22,
+          "scan": 12,
+          "date": "1901-07-26",
+          "sexe": "M",
+          "nom": "LAFFONT",
+          "prenoms": "Gabriel Marius",
+          "notes": "(Henri + Judith Arnaud)"
+        },
+        {
+          "acte": 23,
+          "scan": 13,
+          "date": "1901-08-25",
+          "sexe": "F",
+          "nom": "ARNAUD",
+          "prenoms": "Maria Victoria",
+          "notes": "(Louis + Victorine Bayle)"
+        },
+        {
+          "acte": 24,
+          "scan": 13,
+          "date": "1901-08-26",
+          "sexe": "M",
+          "nom": "VIGNE",
+          "prenoms": "Régis Henri",
+          "notes": "(Henri + Rosalie Curinier)"
+        },
+        {
+          "acte": 25,
+          "scan": 14,
+          "date": "1901-08-26",
+          "sexe": "M",
+          "nom": "ARNAUD",
+          "prenoms": "Louis Régis",
+          "notes": "(Régis + Louise Laffont)"
+        },
+        {
+          "acte": 26,
+          "scan": 14,
+          "date": "1901-08-27",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Adrien Louis",
+          "notes": "(Henri + Marie Vigouroux)"
+        },
+        {
+          "acte": 27,
+          "scan": 15,
+          "date": "1901-09-10",
+          "sexe": "F",
+          "nom": "DALLARD",
+          "prenoms": "Marie Judith",
+          "notes": "(Pierre + Rosalie Eymard)"
+        },
+        {
+          "acte": 28,
+          "scan": 15,
+          "date": "1901-10-28",
+          "sexe": "M",
+          "nom": "DALLARD",
+          "prenoms": "Joseph Henri Gédéon",
+          "notes": "(Laurent + Marie Chareyre)"
+        },
+        {
+          "acte": 29,
+          "scan": 16,
+          "date": "1901-11-01",
+          "sexe": "M",
+          "nom": "COURTIAL",
+          "prenoms": "Daniel",
+          "notes": "(Louis Benjamin + Victorine Teissier)"
+        },
+        {
+          "acte": 30,
+          "scan": 16,
+          "date": "1901-11-10",
+          "sexe": "F",
+          "nom": "VIGOUROUX",
+          "prenoms": "Judith Louise",
+          "notes": "(Louis + Marie Arnaud)"
+        },
+        {
+          "acte": 31,
+          "scan": 17,
+          "date": "1901-12-03",
+          "sexe": "F",
+          "nom": "RATELLE",
+          "prenoms": "Victoria Félicia",
+          "notes": "(Sauveur + Agathe Cotat)"
+        },
+        {
+          "acte": 32,
+          "scan": 17,
+          "date": "1901-12-09",
+          "sexe": "M",
+          "nom": "FRAYSSE",
+          "prenoms": "Victor Henri Marius",
+          "notes": "(Régis + Rosalie Fraysse)"
+        },
+        {
+          "acte": 33,
+          "scan": 18,
+          "date": "1901-12-14",
+          "sexe": "F",
+          "nom": "RIFFARD",
+          "prenoms": "Marie Louise Lucie",
+          "notes": "(Pierre + Victoire Reyne)"
+        },
+        {
+          "acte": 34,
+          "scan": 18,
+          "date": "1901-12-14",
+          "sexe": "F",
+          "nom": "RAVAUD",
+          "prenoms": "Marie Selvie",
+          "notes": "(Cyprien + Judith Dabrigeon)"
+        }
+      ]
+    },
+    {
+      "annee": 1902,
+      "complet": false,
+      "url": "https://archives.ardeche.fr/ark:/39673/vta56182c1fb9749287/daogrp/0/1/",
+      "notes": "",
+      "modifieLe": "2026-12-28",
+      "naissances": [
+        {
+          "acte": 1,
+          "scan": 2,
+          "date": "1902-01-10",
+          "sexe": "M",
+          "nom": "BOURDELY",
+          "prenoms": "Auguste Gédéon",
+          "notes": "(Auguste + Judith Bonhomme)"
+        },
+        {
+          "acte": 2,
+          "scan": 2,
+          "date": "1902-02-05",
+          "sexe": "F",
+          "nom": "FRAYSSE",
+          "prenoms": "Agathe Louise",
+          "notes": "(Joseph + Léa Chanéac)"
+        },
+        {
+          "acte": 3,
+          "scan": 3,
+          "date": "1902-02-12",
+          "sexe": "M",
+          "nom": "LAFFONT",
+          "prenoms": "Louis Pierre",
+          "notes": "(Louis Célestin + Marie Victorine Faure)"
+        },
+        {
+          "acte": 4,
+          "scan": 3,
+          "date": "1902-03-03",
+          "sexe": "M",
+          "nom": "BESSON",
+          "prenoms": "Gaston Hippolyte",
+          "notes": "(Fortuné + Joséphine Dabrigeon)"
+        },
+        {
+          "acte": 5,
+          "scan": 4,
+          "date": "1902-03-07",
+          "sexe": "F",
+          "nom": "MARION",
+          "prenoms": "Marie Adrienne",
+          "notes": "(Rémy + Fany Besson)"
+        },
+        {
+          "acte": 6,
+          "scan": 4,
+          "date": "1902-03-15",
+          "sexe": "F",
+          "nom": "COTAT",
+          "prenoms": "Maria Eugénie Joséphine",
+          "notes": "(Joseph + Constance Courtial)"
+        },
+        {
+          "acte": 7,
+          "scan": 5,
+          "date": "1902-03-20",
+          "sexe": "M",
+          "nom": "CHABAL",
+          "prenoms": "Henri Jérémie Louis",
+          "notes": "(Henri + Victorine Charre)"
+        },
+        {
+          "acte": 8,
+          "scan": 5,
+          "date": "1902-04-02",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Joseph Daniel",
+          "notes": "(Adrien + Marie Chanéac)"
+        },
+        {
+          "acte": 9,
+          "scan": 6,
+          "date": "1902-04-06",
+          "sexe": "M",
+          "nom": "ROUX",
+          "prenoms": "Léon Henri Daniel",
+          "notes": "(Julien + Sophie Teyssier)"
+        },
+        {
+          "acte": 10,
+          "scan": 6,
+          "date": "1902-04-15",
+          "sexe": "M",
+          "nom": "ALEXIS",
+          "prenoms": "Pierre Régis Marius",
+          "notes": "(Pierre + Marie Cotat)"
+        },
+        {
+          "acte": 11,
+          "scan": 7,
+          "date": "1902-04-19",
+          "sexe": "M",
+          "nom": "VIGNE",
+          "prenoms": "Joseph Gabriel",
+          "notes": "(André Elie + Judith Chaussinand)"
+        },
+        {
+          "acte": 12,
+          "scan": 7,
+          "date": "1902-05-26",
+          "sexe": "F",
+          "nom": "MARION",
+          "prenoms": "Henriette Rosine",
+          "notes": "(Louis + Agathe Bonhomme)"
+        },
+        {
+          "acte": 13,
+          "scan": 8,
+          "date": "1902-06-02",
+          "sexe": "M",
+          "nom": "BLANC",
+          "prenoms": "Pierre Henri",
+          "notes": "(Pierre + Marie Vigne)"
+        },
+        {
+          "acte": 14,
+          "scan": 8,
+          "date": "1902-06-11",
+          "sexe": "M",
+          "nom": "VIGOUROUX",
+          "prenoms": "Louis",
+          "notes": "(Régis + Judith Arnaud)"
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1902-06-15",
+          "sexe": "F",
+          "nom": "PETIT",
+          "prenoms": "Marie Rosine",
+          "notes": "(Baptiste + Rosine Chanéac)"
+        },
+        {
+          "acte": 16,
+          "scan": 9,
+          "date": "1902-09-10",
+          "sexe": "M",
+          "nom": "HAOND",
+          "prenoms": "Jérémie",
+          "notes": "(Jacques + Marie Degrand)"
+        },
+        {
+          "acte": 17,
+          "scan": 10,
+          "date": "1902-09-18",
+          "sexe": "M",
+          "nom": "CLAUZIER",
+          "prenoms": "Clovis Marius",
+          "notes": "(Marcel + Judith Vinson)"
+        },
+        {
+          "acte": 18,
+          "scan": 10,
+          "date": "1902-09-20",
+          "sexe": "M",
+          "nom": "CHAREYRE",
+          "prenoms": "Gabriel Régis",
+          "notes": "(Régis + Constance Courtial)"
+        },
+        {
+          "acte": 19,
+          "scan": 11,
+          "date": "1902-09-22",
+          "sexe": "F",
+          "nom": "CHANUT",
+          "prenoms": "Hélaine Maria Noémie",
+          "notes": "(Louis + Séraphie Courtial)"
+        },
+        {
+          "acte": 20,
+          "scan": 11,
+          "date": "1902-09-23",
+          "sexe": "M",
+          "nom": "CHAUSSINAND",
+          "prenoms": "Henri Joseph",
+          "notes": "(Henri + Marie Boissy)"
+        },
+        {
+          "acte": 21,
+          "scan": 12,
+          "date": "1902-10-29",
+          "sexe": "M",
+          "nom": "COURTIAL",
+          "prenoms": "Henri Louis",
+          "notes": "(Adolphe Henri + Emilie Marie Rosalie Petit)"
+        },
+        {
+          "acte": 22,
+          "scan": 12,
+          "date": "1902-11-02",
+          "sexe": "M",
+          "nom": "FAURE",
+          "prenoms": "Prosper Daniel",
+          "notes": "(Joseph + Agathe Fraysse)"
+        },
+        {
+          "acte": 23,
+          "scan": 13,
+          "date": "1902-11-09",
+          "sexe": "F",
+          "nom": "CHANÉAC",
+          "prenoms": "Marie Emilie Séraphie",
+          "notes": "(Frédéric + Emilie Brioude)"
+        },
+        {
+          "acte": 24,
+          "scan": 13,
+          "date": "1902-11-09",
+          "sexe": "M",
+          "nom": "ARNAUD",
+          "prenoms": "Régis Joseph",
+          "notes": "(Régis + Sophie Nuel)"
+        },
+        {
+          "acte": 25,
+          "scan": 14,
+          "date": "1902-11-14",
+          "sexe": "F",
+          "nom": "CHANÉAC",
+          "prenoms": "Marie Anaïs Louise",
+          "notes": "(Emile + Anaïs Imbert)"
+        },
+        {
+          "acte": 26,
+          "scan": 14,
+          "date": "1902-12-17",
+          "sexe": "F",
+          "nom": "NOYER",
+          "prenoms": "Emilie Célestine",
+          "notes": "(Rémy + Eugénie Dabrigeon)"
+        },
+        {
+          "acte": 27,
+          "scan": 15,
+          "date": "1902-12-20",
+          "sexe": "F",
+          "nom": "CHASSON",
+          "prenoms": "Marie Eugénie Clémentine",
+          "notes": "(Louis + Eugénie Chareyre)"
+        },
+        {
+          "acte": 28,
+          "scan": 15,
+          "date": "1902-12-29",
+          "sexe": "M",
+          "nom": "BONHOMME",
+          "prenoms": "Henri Pierre",
+          "notes": "(Henri + Marie Bonnaud)"
+        }
+      ]
+    },
     {
       "annee": 1903,
       "complet": true,
