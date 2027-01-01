@@ -2603,7 +2603,7 @@
           "sexe": "F",
           "nom": "FAURE",
           "prenoms": "Marie Louise Anaïs",
-          "notes": ""
+          "notes": "(Pierre Louis Martin + Anaïs Fanny Faure)"
         },
         {
           "acte": 2,
@@ -2612,7 +2612,7 @@
           "sexe": "F",
           "nom": "DESCOURS",
           "prenoms": "Marie Louise",
-          "notes": ""
+          "notes": "(X + Maria Descours) Reconnue pas sa mère en 1928"
         },
         {
           "acte": 3,
@@ -2621,7 +2621,7 @@
           "sexe": "M",
           "nom": "DALLARD",
           "prenoms": "Aimé Joseph",
-          "notes": ""
+          "notes": "(Henri Régis + Noémie Louise Agathe Faure)"
         },
         {
           "acte": 4,
@@ -2630,7 +2630,7 @@
           "sexe": "F",
           "nom": "BOURG",
           "prenoms": "Marcelle Jeanne Ernestine",
-          "notes": ""
+          "notes": "(Emile Jacques + Victorine Boyer)"
         },
         {
           "acte": 5,
@@ -2639,7 +2639,7 @@
           "sexe": "F",
           "nom": "CHABAL",
           "prenoms": "Berthe Julia Judith",
-          "notes": ""
+          "notes": "(Henri Louis Julien + Judith Victorine Faure)"
         },
         {
           "acte": 6,
@@ -2648,7 +2648,7 @@
           "sexe": "M",
           "nom": "RAVAUD",
           "prenoms": "Roger Joseph",
-          "notes": ""
+          "notes": "(Louis + Eugénie Bourdely)"
         },
         {
           "acte": 7,
@@ -2657,7 +2657,7 @@
           "sexe": "F",
           "nom": "VIGNE",
           "prenoms": "Raymonde Elise Germaine",
-          "notes": ""
+          "notes": "(Joseph Régis + Marie Eugénie Besson)"
         },
         {
           "acte": 8,
@@ -2666,7 +2666,7 @@
           "sexe": "F",
           "nom": "VINSON",
           "prenoms": "Marthe Lucie Célestine",
-          "notes": ""
+          "notes": "(Marius + Célestine Ravaud)"
         },
         {
           "acte": 9,
@@ -2675,7 +2675,7 @@
           "sexe": "M",
           "nom": "CHAUSSINAND",
           "prenoms": "Joseph Daniel Henri",
-          "notes": ""
+          "notes": "(Joseph Jérémie + Marie Louise Judith Vinson)"
         },
         {
           "acte": 10,
@@ -2684,7 +2684,7 @@
           "sexe": "F",
           "nom": "DALLARD",
           "prenoms": "Marthe Yvonne Marie",
-          "notes": ""
+          "notes": "(Régis + Marie Soulier)"
         },
         {
           "acte": 11,
@@ -2693,7 +2693,7 @@
           "sexe": "F",
           "nom": "CHASSON",
           "prenoms": "Marie Louise Marguerite",
-          "notes": ""
+          "notes": "(Casimir Louis + Louise Marie Faure)"
         }
       ]
     },

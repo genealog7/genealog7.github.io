@@ -4,14 +4,14 @@
     "nom": "Dornas",
     "slug": "dornas"
   },
-  "misAJourLe": "2026-12-29",
+  "misAJourLe": "2027-01-01",
   "registres": [
     {
       "annee": 1903,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1088062/daogrp/0/1/",
-      "notes": "Reprise automatique => à relire",
-      "modifieLe": "2026-12-29",
+      "notes": "",
+      "modifieLe": "2026-12-31",
       "naissances": [
         {
           "acte": 1,
@@ -20,7 +20,7 @@
           "sexe": "M",
           "nom": "VOLLE",
           "prenoms": "Fortuné Germain",
-          "notes": "(Henri Rémy + Louisa Homme)"
+          "notes": "(Henri Rémy + Honorine Garcias)"
         },
         {
           "acte": 2,
@@ -92,7 +92,7 @@
           "sexe": "F",
           "nom": "PETIT",
           "prenoms": "Claire Marie",
-          "notes": "(Jean François Emile + Marie Fanie Déjour)"
+          "notes": "(Jean François Emile + Marie Fanie Dejoux)"
         },
         {
           "acte": 10,
@@ -101,7 +101,7 @@
           "sexe": "F",
           "nom": "SAGNIAL",
           "prenoms": "Fanny Eugénie Félicité Marie",
-          "notes": "(Pierre Emile + Marie Fanny Félicité Lacourt)"
+          "notes": "(Louis Emile + Marie Fanny Félicité Lacourt)"
         },
         {
           "acte": 11,
@@ -137,7 +137,7 @@
           "sexe": "F",
           "nom": "DALLARD",
           "prenoms": "Germaine Rosa",
-          "notes": "(Paul Germain + Louise Emélie Dessus)"
+          "notes": "(Paul Germain + Louise Amélie Dessus)"
         },
         {
           "acte": 15,
@@ -151,7 +151,7 @@
         {
           "acte": 16,
           "scan": 9,
-          "date": "1903-07-28",
+          "date": "1903-07-24",
           "sexe": "M",
           "nom": "PLANCHON",
           "prenoms": "Emile",
@@ -164,7 +164,7 @@
           "sexe": "F",
           "nom": "BATTANDIER",
           "prenoms": "Yvonne Fernande Marie",
-          "notes": "(Jean Noël Frédéric + Maria Augusta Nounet)"
+          "notes": "(Jean Noël Frédéric + Maria Augusta Mounier)"
         },
         {
           "acte": 18,
@@ -182,7 +182,7 @@
           "sexe": "M",
           "nom": "FERRATIER",
           "prenoms": "Jacques Régis",
-          "notes": "(Jean François Régis + Claire Reynaud)"
+          "notes": "(Jean François Régis + Claire Reinaud)"
         },
         {
           "acte": 20,
@@ -200,7 +200,7 @@
           "sexe": "M",
           "nom": "DALLARD",
           "prenoms": "Léon Marius",
-          "notes": "(Marius Louis + Marie Louise Gontard)"
+          "notes": "(Marius Louis + Marie Louise Gontard) 1er jumeau"
         },
         {
           "acte": 22,
@@ -209,12 +209,12 @@
           "sexe": "M",
           "nom": "DALLARD",
           "prenoms": "Emile Marius Edouard",
-          "notes": "(Marius Louis + Marie Louise Gontard)"
+          "notes": "(Marius Louis + Marie Louise Gontard) 2ème jumeau"
         },
         {
           "acte": 23,
           "scan": 13,
-          "date": "1903-09-14",
+          "date": "1903-09-15",
           "sexe": "F",
           "nom": "VIALLE",
           "prenoms": "Marie Valentine Lucie",
@@ -227,7 +227,7 @@
           "sexe": "M",
           "nom": "GUIGON",
           "prenoms": "Maurice Marcel",
-          "notes": "(Henri + Emilie Bon)"
+          "notes": "(Rémi + Emilie Bon)"
         },
         {
           "acte": 25,
@@ -259,7 +259,7 @@
         {
           "acte": 28,
           "scan": 15,
-          "date": "1903-11-03",
+          "date": "1903-11-02",
           "sexe": "M",
           "nom": "CHARRE",
           "prenoms": "Camille Eugène",
@@ -290,7 +290,7 @@
           "sexe": "F",
           "nom": "LACOURT",
           "prenoms": "Célestine Marie Célina",
-          "notes": "(Pierre Marius + Marie Julie Philomène Bourret)"
+          "notes": "(Pierre Marius + Marie Julie Philomène Bourmont)"
         },
         {
           "acte": 32,
@@ -307,8 +307,8 @@
       "annee": 1904,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1088063/daogrp/0/1/",
-      "notes": "Reprise automatique => à relire",
-      "modifieLe": "2026-12-29",
+      "notes": "",
+      "modifieLe": "2026-12-31",
       "naissances": [
         {
           "acte": 1,
@@ -317,7 +317,7 @@
           "sexe": "F",
           "nom": "VOLLE",
           "prenoms": "Célestine Eugénie",
-          "notes": "(Henri dit Rouget + Victorine Vigouroux)"
+          "notes": "(Henri dit Nouzet + Victorine Vigouroux)"
         },
         {
           "acte": 2,
@@ -362,7 +362,7 @@
           "sexe": "M",
           "nom": "TOUREL",
           "prenoms": "Léon Joseph Félix",
-          "notes": "(Ignace Elie + Marie Judith Rochebrune)"
+          "notes": "(Ignace Elie + Marie Judith Soubeyrand)"
         },
         {
           "acte": 7,
@@ -443,7 +443,7 @@
           "sexe": "F",
           "nom": "MARCON",
           "prenoms": "Marie Sophie Emilie",
-          "notes": "(Henri + Emélie Teissier)"
+          "notes": "(Henri + Amélie Teissier)"
         },
         {
           "acte": 16,
@@ -452,7 +452,7 @@
           "sexe": "M",
           "nom": "CHALANCON",
           "prenoms": "Léon Joseph",
-          "notes": "(Jean Pierre + Victoire Duchamp)"
+          "notes": "(Jean Pierre + Victorine Duchamp)"
         },
         {
           "acte": 17,
@@ -486,9 +486,9 @@
           "scan": 11,
           "date": "1904-06-20",
           "sexe": "M",
-          "nom": "ROURET",
+          "nom": "BOURRET",
           "prenoms": "Maurice Fernand Marcel",
-          "notes": "(Armand + Mélanie Marie Anne Eugénie Vialle)"
+          "notes": "(Armand + Mélanie Marie Anne Eugénie Valla)"
         },
         {
           "acte": 21,
@@ -538,7 +538,7 @@
         {
           "acte": 26,
           "scan": 14,
-          "date": "1904-11-22",
+          "date": "1904-11-23",
           "sexe": "F",
           "nom": "VIGOUROUX",
           "prenoms": "Emilie Maria",
@@ -568,13 +568,13 @@
       "annee": 1905,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1088064/daogrp/0/1/",
-      "notes": "Reprise automatique => à relire",
-      "modifieLe": "2026-12-29",
+      "notes": "",
+      "modifieLe": "2026-12-31",
       "naissances": [
         {
           "acte": 1,
           "scan": 2,
-          "date": "1905-01-12",
+          "date": "1905-02-12",
           "sexe": "F",
           "nom": "BOURG",
           "prenoms": "Fanie",
@@ -583,10 +583,10 @@
         {
           "acte": 2,
           "scan": 2,
-          "date": "1905-01-14",
+          "date": "1905-02-14",
           "sexe": "M",
           "nom": "RIOU",
-          "prenoms": "Paul Joseph",
+          "prenoms": "Paul Henri Joseph",
           "notes": "(Henri Marius + Marie Jeanne Fanie Nury)"
         },
         {
@@ -596,16 +596,16 @@
           "sexe": "M",
           "nom": "VOLLE",
           "prenoms": "Louis Marcel Emile",
-          "notes": "(Louis + Marie Chalancon) 1er jumeau"
+          "notes": "(Louis + Marie Chalancon) Jumeau"
         },
         {
           "acte": 4,
           "scan": 3,
           "date": "1905-03-05",
-          "sexe": "M",
+          "sexe": "F",
           "nom": "VOLLE",
-          "prenoms": "Félix Marie Gabriel",
-          "notes": "(Louis + Marie Chalancon) 2ème jumeau"
+          "prenoms": "Félicie Marie Gabrielle",
+          "notes": "(Louis + Marie Chalancon) Jumelle"
         },
         {
           "acte": 5,
@@ -614,16 +614,16 @@
           "sexe": "F",
           "nom": "PÉREL",
           "prenoms": "Emilie Joséphine",
-          "notes": "(Valentin Félix + Marie Félicie Dabrigeon)"
+          "notes": "(Valentin Félix + Marie Félicie d'Abrigeon)"
         },
         {
           "acte": 6,
           "scan": 4,
-          "date": "1905-03-12",
+          "date": "1905-03-13",
           "sexe": "M",
           "nom": "RIOU",
           "prenoms": "Reymond Camille Lucien",
-          "notes": "(Félix Marius + Euphémie Chanéac)"
+          "notes": "(Félix + Euphémie Chanéac)"
         },
         {
           "acte": 7,
@@ -655,7 +655,7 @@
         {
           "acte": 10,
           "scan": 6,
-          "date": "1905-04-01",
+          "date": "1905-04-02",
           "sexe": "M",
           "nom": "AYMARD",
           "prenoms": "Victorin Louis",
@@ -676,7 +676,7 @@
           "date": "1905-04-03",
           "sexe": "M",
           "nom": "CHANÉAC",
-          "prenoms": "Marcel Alcide",
+          "prenoms": "Marcel Henri",
           "notes": "(Emile + Marie Chalancon) 2ème jumeau"
         },
         {
@@ -704,7 +704,7 @@
           "sexe": "F",
           "nom": "NOHARET",
           "prenoms": "Victoria Marie Rosalie",
-          "notes": "(Victor + Victoire Quartier)"
+          "notes": "(Victor + Justine Issartel)"
         },
         {
           "acte": 16,
@@ -713,16 +713,16 @@
           "sexe": "F",
           "nom": "MARION",
           "prenoms": "Louise Lucie",
-          "notes": "(Régis + Victoire Eymard)"
+          "notes": "(Régis + Victorine Eymard)"
         },
         {
           "acte": 17,
           "scan": 10,
-          "date": "1905-07-12",
+          "date": "1905-07-13",
           "sexe": "F",
           "nom": "VOLLE",
           "prenoms": "Marie Eugénie",
-          "notes": "(Henri + Victorine Vigouroux)"
+          "notes": "(Henri Rémy + Victorine Vigouroux)"
         },
         {
           "acte": 18,
@@ -731,7 +731,7 @@
           "sexe": "F",
           "nom": "MAZOYER",
           "prenoms": "Augusta Marthe",
-          "notes": "(Louis + Victorine Carle)"
+          "notes": "(Louis + Victorine Maurel)"
         },
         {
           "acte": 19,
@@ -740,12 +740,12 @@
           "sexe": "M",
           "nom": "VOLLE",
           "prenoms": "Louis Rémy",
-          "notes": "(Louis + Félicité Marie Vigne)"
+          "notes": "(Louis + Félicité Marie Vignal)"
         },
         {
           "acte": 20,
           "scan": 11,
-          "date": "1905-08-21",
+          "date": "1905-08-26",
           "sexe": "F",
           "nom": "GIRAUD",
           "prenoms": "Léontine Marie",
@@ -754,11 +754,11 @@
         {
           "acte": 21,
           "scan": 12,
-          "date": "1905-09-03",
+          "date": "1905-09-28",
           "sexe": "F",
           "nom": "BATTANDIER",
           "prenoms": "Aimée Raymonde Fanie Marie",
-          "notes": "(Frédéric + Marie Augusta Nounet)"
+          "notes": "(Frédéric + Marie Augusta Mounier)"
         },
         {
           "acte": 22,
@@ -772,7 +772,7 @@
         {
           "acte": 23,
           "scan": 13,
-          "date": "1905-10-27",
+          "date": "1905-10-24",
           "sexe": "M",
           "nom": "DABRIGEON",
           "prenoms": "Félix Jean Marie",
@@ -785,7 +785,7 @@
           "sexe": "M",
           "nom": "ALCAÏS",
           "prenoms": "Marie Auguste Casimir",
-          "notes": "(Louis Gabriel Marie + Victorine Chalancon)"
+          "notes": "(Joseph Louis + Victorine Chalancon)"
         },
         {
           "acte": 25,
@@ -794,7 +794,7 @@
           "sexe": "M",
           "nom": "MARCON",
           "prenoms": "Henri Julien",
-          "notes": "(Pierre + Emilie Curinier)"
+          "notes": "(Pierre + Emilie Teyssier)"
         },
         {
           "acte": 26,
@@ -875,7 +875,7 @@
           "sexe": "F",
           "nom": "PARIS",
           "prenoms": "Eugénie Elise Fanie",
-          "notes": "(Elie + Anne Marie Fanie Ranc)"
+          "notes": "(Elie Pierre + Anne Marie Fanie Ranc)"
         }
       ]
     },
@@ -883,8 +883,8 @@
       "annee": 1906,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1088065/daogrp/0/1/",
-      "notes": "Reprise automatique => à relire",
-      "modifieLe": "2026-12-29",
+      "notes": "",
+      "modifieLe": "2026-12-31",
       "naissances": [
         {
           "acte": 1,
@@ -907,16 +907,16 @@
         {
           "acte": 3,
           "scan": 3,
-          "date": "1906-01-23",
-          "sexe": "M",
+          "date": "1906-01-21",
+          "sexe": "F",
           "nom": "CROZE",
-          "prenoms": "Henri Pierre Marie",
+          "prenoms": "Louise Octavie Marie",
           "notes": "(Régis + Félicité Besson)"
         },
         {
           "acte": 4,
           "scan": 3,
-          "date": "1906-02-25",
+          "date": "1906-02-24",
           "sexe": "F",
           "nom": "NICOLLET",
           "prenoms": "Germaine Maria",
@@ -929,7 +929,7 @@
           "sexe": "M",
           "nom": "PETIT",
           "prenoms": "Emile Aimé",
-          "notes": "(Emile + Fanie Déjour)"
+          "notes": "(Emile + Fanie Dejoux)"
         },
         {
           "acte": 6,
@@ -938,12 +938,12 @@
           "sexe": "F",
           "nom": "DABRIGEON",
           "prenoms": "Marie Joséphine Victoire",
-          "notes": "(Emile Marius + Léonie Vinson)"
+          "notes": "(Emile Marius + Sophie Marie Léonie Vinson)"
         },
         {
           "acte": 7,
           "scan": 5,
-          "date": "1906-03-18",
+          "date": "1906-03-19",
           "sexe": "F",
           "nom": "NOHARET",
           "prenoms": "Eugénie Marie Sophie",
@@ -955,7 +955,7 @@
           "date": "1906-03-26",
           "sexe": "F",
           "nom": "BOULON",
-          "prenoms": "Maria Lucie Léontine",
+          "prenoms": "Maria Lydie Séraphie",
           "notes": "(Pierre + Emilie Redonnet)"
         },
         {
@@ -979,7 +979,7 @@
         {
           "acte": 11,
           "scan": 7,
-          "date": "1906-04-07",
+          "date": "1906-04-08",
           "sexe": "M",
           "nom": "BESSON",
           "prenoms": "Joseph Jean André",
@@ -1010,7 +1010,7 @@
           "sexe": "F",
           "nom": "FERRATIER",
           "prenoms": "Marie Louise Henria",
-          "notes": "(Jean François Régis + Claire Reynaud)"
+          "notes": "(Jean François Régis + Claire Reinaud)"
         },
         {
           "acte": 15,
@@ -1060,7 +1060,7 @@
         {
           "acte": 20,
           "scan": 11,
-          "date": "1906-07-03",
+          "date": "1906-07-04",
           "sexe": "M",
           "nom": "BOURG",
           "prenoms": "Félix Jean",
@@ -1069,7 +1069,7 @@
         {
           "acte": 21,
           "scan": 12,
-          "date": "1906-07-22",
+          "date": "1906-07-23",
           "sexe": "F",
           "nom": "ANGLADE",
           "prenoms": "Berthe Maria Victoria",
@@ -1127,7 +1127,7 @@
           "sexe": "F",
           "nom": "RIOU",
           "prenoms": "Marthe Mélanie",
-          "notes": "(Félix Marius + Euphonie Chantac)"
+          "notes": "Félix Marius + Euphémie Chanéac"
         },
         {
           "acte": 28,
@@ -1145,7 +1145,7 @@
           "sexe": "M",
           "nom": "VALLIER",
           "prenoms": "Emile Régis Jacques",
-          "notes": "(Emile Marius + Marie Dussaud)"
+          "notes": "(Emile Marius + Marie Dussaut)"
         }
       ]
     },
@@ -1153,8 +1153,8 @@
       "annee": 1907,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1088066/daogrp/0/1/",
-      "notes": "Reprise automatique => à relire",
-      "modifieLe": "2026-12-29",
+      "notes": "",
+      "modifieLe": "2027-01-01",
       "naissances": [
         {
           "acte": 1,
@@ -1189,7 +1189,7 @@
           "date": "1907-01-28",
           "sexe": "M",
           "nom": "CHOLVY",
-          "prenoms": "Camille Marcel",
+          "prenoms": "Camile Marcel",
           "notes": "(Jean Louis + Mariette Louise Giffon)"
         },
         {
@@ -1235,7 +1235,7 @@
           "sexe": "F",
           "nom": "PARIS",
           "prenoms": "Marie Jeanne",
-          "notes": "(Pierre Elie + Anne Marie Fanie Ranc)"
+          "notes": "(Pierre Elie + Anne Marie Fannie Ranc)"
         },
         {
           "acte": 10,
@@ -1280,7 +1280,7 @@
           "sexe": "F",
           "nom": "DALLARD",
           "prenoms": "Justine Marie",
-          "notes": "(Paul Germain + Louise Emélie Dessus)"
+          "notes": "(Paul Germain + Louise Amélie Dessus)"
         },
         {
           "acte": 15,
@@ -1324,7 +1324,7 @@
           "date": "1907-08-21",
           "sexe": "F",
           "nom": "ALCAÏS",
-          "prenoms": "Fanie Marie Louise",
+          "prenoms": "Fanélie Marie Louise",
           "notes": "(Louis Joseph Marie + Mélanie Victorine Chalancon)"
         },
         {
@@ -1352,7 +1352,7 @@
           "sexe": "M",
           "nom": "PETIT",
           "prenoms": "Clovis Léon",
-          "notes": "(Jean François Emile + Marie Fanie Déjour)"
+          "notes": "(Jean François Emile + Marie Fanie Dejoux)"
         },
         {
           "acte": 23,
@@ -1414,8 +1414,8 @@
       "annee": 1908,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1088067/daogrp/0/1/",
-      "notes": "Reprise automatique => à relire",
-      "modifieLe": "2026-12-29",
+      "notes": "",
+      "modifieLe": "2027-01-01",
       "naissances": [
         {
           "acte": 1,
@@ -1702,8 +1702,8 @@
       "annee": 1909,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1088068/daogrp/0/1/",
-      "notes": "Reprise automatique => à relire",
-      "modifieLe": "2026-12-29",
+      "notes": "",
+      "modifieLe": "2027-01-01",
       "naissances": [
         {
           "acte": 1,
@@ -1972,8 +1972,8 @@
       "annee": 1910,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1088069/daogrp/0/1/",
-      "notes": "Reprise automatique => à relire",
-      "modifieLe": "2026-12-29",
+      "notes": "",
+      "modifieLe": "2027-01-01",
       "naissances": [
         {
           "acte": 1,
@@ -2198,7 +2198,7 @@
           "sexe": "F",
           "nom": "RIOU",
           "prenoms": "Maria Lucie",
-          "notes": "(Félix Marius + Marie Euphonie Chante)"
+          "notes": "(Félix Marius + Marie Euphémie Chanéac)"
         },
         {
           "acte": 26,
@@ -2233,8 +2233,8 @@
       "annee": 1911,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1088070/daogrp/0/1/",
-      "notes": "Reprise automatique => à relire",
-      "modifieLe": "2026-12-29",
+      "notes": "",
+      "modifieLe": "2027-01-01",
       "naissances": [
         {
           "acte": 1,
@@ -2450,7 +2450,7 @@
           "sexe": "F",
           "nom": "VALLIER",
           "prenoms": "Bernadette Marthe Marie",
-          "notes": "(Emile Marius + Marie Dussaud)"
+          "notes": "(Emile Marius + Marie Dussaut)"
         },
         {
           "acte": 25,
@@ -2503,8 +2503,8 @@
       "annee": 1912,
       "complet": true,
       "url": "https://archives.ardeche.fr/ark:/39673/1088071/daogrp/0/1/",
-      "notes": "Reprise automatique => à relire",
-      "modifieLe": "2026-12-29",
+      "notes": "",
+      "modifieLe": "2027-01-01",
       "naissances": [
         {
           "acte": 1,
@@ -2628,9 +2628,9 @@
           "scan": 8,
           "date": "1912-05-31",
           "sexe": "F",
-          "nom": "MARESSE",
+          "nom": "MARCESSE",
           "prenoms": "Germaine Henria",
-          "notes": "(Germain Henri + Eugénie Léa Fargier)"
+          "notes": "(Germain Henri + Eugénie Léa Argaud)"
         },
         {
           "acte": 15,
@@ -2711,7 +2711,7 @@
           "sexe": "M",
           "nom": "FAURE",
           "prenoms": "Edmond Emile Aristide",
-          "notes": "(Aristide Faure + Jeanne Marie Thérèse Vigouroux)"
+          "notes": "(Aristide + Jeanne Marie Thérèse Vigouroux)"
         },
         {
           "acte": 24,
@@ -2774,7 +2774,7 @@
           "sexe": "F",
           "nom": "VIGNE",
           "prenoms": "Germaine Henria",
-          "notes": "(Henri Joseph + Marie Victorine Teyssier)"
+          "notes": "(Henri Joseph + Marie Victorine Teyssier) 1ère jumelle"
         },
         {
           "acte": 31,
@@ -2783,7 +2783,7 @@
           "sexe": "F",
           "nom": "VIGNE",
           "prenoms": "Mélina Hélène",
-          "notes": "(Henri Joseph  + Marie Victorine Teyssier)"
+          "notes": "(Henri Joseph  + Marie Victorine Teyssier)  2ème jumelle"
         },
         {
           "acte": 32,
@@ -5114,7 +5114,7 @@
           "sexe": "F",
           "nom": "CURINIER",
           "prenoms": "Marie-Louise Adèle",
-          "notes": ""
+          "notes": "(Célestin Louis Henri + Marie Victorine Agathe Curinier)"
         },
         {
           "acte": 2,
@@ -5123,7 +5123,7 @@
           "sexe": "M",
           "nom": "PLANCHON",
           "prenoms": "Gaston Régis",
-          "notes": ""
+          "notes": "(Rémy Gaston + Marie Victoria Ferratier)"
         },
         {
           "acte": 3,
@@ -5132,7 +5132,7 @@
           "sexe": "M",
           "nom": "GUIGON",
           "prenoms": "Camille Pierre Rémy",
-          "notes": ""
+          "notes": "(Camille Louis + Régina Marthe Augusta Mourier)"
         },
         {
           "acte": 4,
@@ -5141,7 +5141,7 @@
           "sexe": "M",
           "nom": "PARIS",
           "prenoms": "Raoul Gabriel",
-          "notes": ""
+          "notes": "(X + Eugénie Élise Fannie Paris)"
         },
         {
           "acte": 5,
@@ -5150,7 +5150,7 @@
           "sexe": "F",
           "nom": "CHABANAS",
           "prenoms": "Jeanne Marguerite",
-          "notes": ""
+          "notes": "(Ernest Louis Émile + Marie Joséphine Philomène Vigne)"
         },
         {
           "acte": 6,
@@ -5159,7 +5159,7 @@
           "sexe": "M",
           "nom": "ROANE",
           "prenoms": "Marcel Louis",
-          "notes": ""
+          "notes": "(Henri Louis + Victorine Eugénie Reynaud)"
         },
         {
           "acte": 7,
@@ -5168,7 +5168,7 @@
           "sexe": "M",
           "nom": "COURTIAL",
           "prenoms": "Emile Henri",
-          "notes": ""
+          "notes": "(Célestin Denis + Célestine Maria Faure)"
         },
         {
           "acte": 8,
@@ -5177,7 +5177,7 @@
           "sexe": "F",
           "nom": "FRAYSSE",
           "prenoms": "Félicie Marie Thérèse",
-          "notes": ""
+          "notes": "(Louis Marius Eugène + Marie Louise Lacour)"
         },
         {
           "acte": 9,
@@ -5186,7 +5186,7 @@
           "sexe": "F",
           "nom": "REYNAUD",
           "prenoms": "Elise Victoria Marie",
-          "notes": ""
+          "notes": "(Henri Marius + Élise Marie Louise Fabre)"
         },
         {
           "acte": 10,
@@ -5195,7 +5195,7 @@
           "sexe": "F",
           "nom": "MATHON",
           "prenoms": "Marie Thérèse Yvette",
-          "notes": ""
+          "notes": "(Just François Émile + Ernestine Juliette Marthe Célina Planchon)"
         },
         {
           "acte": 11,
@@ -5204,7 +5204,7 @@
           "sexe": "F",
           "nom": "CHANEAC",
           "prenoms": "Georgette Augusta Andrée",
-          "notes": ""
+          "notes": "(Georges Victor Célestin + Judith Augusta Victoria Dessus)"
         },
         {
           "acte": 12,
@@ -5213,7 +5213,7 @@
           "sexe": "M",
           "nom": "BOURG",
           "prenoms": "Louis Victor Emile",
-          "notes": ""
+          "notes": "(Hippolyte Joachim Daniel + Maria Louise Arnaud)"
         },
         {
           "acte": 13,
@@ -5222,7 +5222,7 @@
           "sexe": "F",
           "nom": "FERRATIER",
           "prenoms": "Madeleine Marie Simonne",
-          "notes": ""
+          "notes": "(Marcel Victorin + Marie Félicie Grandidier)"
         },
         {
           "acte": 14,
@@ -5231,7 +5231,16 @@
           "sexe": "F",
           "nom": "ARISSOLLE",
           "prenoms": "Simonne Marie",
-          "notes": ""
+          "notes": "(Joseph Ferdinand + Rose Marie Victoire Eyssier)"
+        },
+        {
+          "acte": 15,
+          "scan": 9,
+          "date": "1925-06-07",
+          "sexe": "M",
+          "nom": "CHOLVY",
+          "prenoms": "François Louis",
+          "notes": "(Daniel Fernand + Marie Louise Fanny Volle) !! Reconnaissance par ses parents le 08/06/1925"
         },
         {
           "acte": 16,
@@ -5240,7 +5249,7 @@
           "sexe": "M",
           "nom": "COURTIAL",
           "prenoms": "Daniel Emile Marius",
-          "notes": ""
+          "notes": "(Joseph Marius + Camélie Marie Joséphine Besson)"
         },
         {
           "acte": 17,
@@ -5249,7 +5258,7 @@
           "sexe": "F",
           "nom": "BOURG",
           "prenoms": "Simone Jeanne Eugénie",
-          "notes": ""
+          "notes": "(Louis Joseph Benoît + Marie Louise Eugénie Riffard)"
         },
         {
           "acte": 18,
@@ -5258,7 +5267,7 @@
           "sexe": "M",
           "nom": "CHASSON",
           "prenoms": "Joseph Régis Henri",
-          "notes": ""
+          "notes": "(Joseph Romain Théobal + Marie Mélanie Euphrasie Besson)"
         }
       ]
     },
